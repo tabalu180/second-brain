@@ -38,9 +38,13 @@ Themen entstehen über Links und Tags.
 Zugangsdaten, API-Keys, TANs, Passwörter, Klarnamen-Daten Dritter, Personalakten.
 Originale von Verträgen bleiben physisch, hier steht nur der Fundort.
 
-## Sync
+## Zugriff
 
-Dieses Verzeichnis ist ein Git-Repository. Arbeitskopie auf dem PC klonen, Änderungen
-committen und pushen. Es gibt genau eine Regel: **vor dem Bearbeiten `git pull`, nach dem
-Bearbeiten `git push`** — sonst entstehen Konflikte in Dateien, die sich nicht automatisch
-zusammenführen lassen.
+Gepflegt wird der Vault ausschließlich über Hermes im Profil `default` (`/home/hermes/vault`
+auf dem Server). Kein Klon auf dem PC, keine zweite Arbeitskopie — es gibt genau eine Wahrheit.
+
+Das bedeutet auch: Änderungen kommen im Chat zustande („notiere …", „was steht in …"),
+nicht durch Dateibearbeitung am Rechner.
+
+Das Repo ist zusätzlich mit einem privaten Remote verbunden und wird alle 30 Minuten
+committet — als Versionsstand und Sicherung, nicht als Arbeitsweg.

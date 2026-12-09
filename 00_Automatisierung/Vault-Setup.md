@@ -12,8 +12,10 @@ Wie dieses zweite Gehirn technisch läuft. Bei Problemen zuerst hier nachsehen.
 
 - **Ort:** `/home/hermes/vault` auf dem Contabo-Server. Reines Markdown, ein Ordner pro
   Lebensbereich (00–10), Hub-Notiz je Ordner.
-- **Sync:** Git-Repository, Branch `main`, Remote `git@github.com:tabalu180/second-brain.git`
-  (privat). Arbeitskopie auf dem PC klonen, gleiche Konventionen.
+- **Arbeitsweise:** ausschließlich über Hermes im Profil `default`. Kein PC-Klon, kein Obsidian
+  auf dem Client — eine Arbeitskopie, ein Wahrheitsstand.
+- **Sicherung:** Git-Repository, Branch `main`, Remote `git@github.com:tabalu180/second-brain.git`
+  (privat). Das Remote ist Versionierung und Offsite-Kopie, nicht der Arbeitsweg.
 - **Auto-Commit:** `~/bin/vault-autocommit.sh`, User-Crontab alle 30 Minuten. Committet nur bei
   Änderung, pusht nur wenn `origin` existiert, rebased bei Divergenz mit `--autostash` und bricht
   bei echtem Konflikt ab, statt den Vault halbfertig zu hinterlassen.
@@ -34,7 +36,8 @@ kennt Pfad und Konventionen, Hermes kann also ohne Rückfrage lesen und schreibe
 
 ## Regeln
 
-- Vor dem Bearbeiten auf dem PC: `git pull`. Nach dem Bearbeiten: `git push`.
+- Änderungen laufen über den Chat und werden vom Auto-Commit gesichert; am Remote wird nicht
+  parallel gearbeitet, damit keine Konflikte entstehen.
 - Nie Secrets, Keys oder Klarnamen-Daten Dritter in den Vault.
 - Originale von Verträgen bleiben physisch, hier steht nur der Fundort.
 
