@@ -46,6 +46,7 @@ Hintergrundwissen steht in [[Telenotarzt]].
 
 ## Nächste Schritte
 
+- [ ] **TNA-Kurs DRK-Lerncampus (Teil 1) durcharbeiten** — siehe [[Telenotarzt-Kurs]]
 - [ ] Eigenen Rettungsdienstbereich bestätigen (Unterlagen deuten auf **RDB Landshut** — Dateiname
       `TNA_LK`, Schulung für den Kreisverband) und Termin der Präsenzschulung eintragen
 - [ ] Klären, wer im Kreisverband Multiplikator ist und ob es Unterlagen/E-Learning vorab gibt

@@ -1,0 +1,60 @@
+---
+type: project
+created: 2026-12-09
+tags: [job, rettungsdienst, telenotarzt, schulung, elearning]
+status: aktiv
+bereich: 03_Job
+faellig:
+---
+# TNA-Kurs DRK-Lerncampus (Teil 1: Theorieschulung Grundlagen)
+
+## Kurs
+
+- **Titel:** „TNA Telenotarzt Bayern – Teil 1 Theorieschulung Grundlagen"
+- **Plattform:** DRK-Lerncampus, <https://www.drk-lerncampus.de/kurse/tna-telenotarzt-bayern-teil-1-theorieschulung-grundlagen/>
+- **Zugang:** nur mit Kursfreischaltung/Login — ohne Anmeldung erscheint „Du hast keinen Zugriff auf
+  diesen Kurs". Der Inhalt ist öffentlich nicht einsehbar; Mitschrift entsteht deshalb aus meinen
+  eigenen Durchläufen, nicht aus automatisch gelesenem Text.
+- Im Shop existiert daneben der Eintrag „Schulung Telenotarzt Bayern (Kv Rosenheim)" — Hinweis darauf,
+  dass die Kurse pro Kreisverband freigeschaltet werden.
+- Der Titel „Teil 1" legt weitere Teile nahe (Technik/Praxis/Simulation). Wie viele und mit welchem
+  Namen: unbekannt, hier nachtragen, sobald im Lerncampus sichtbar.
+
+## Stand
+
+- [ ] Teil 1 durchgearbeitet
+- [ ] Teil 1 abgeschlossen/Zertifikat gesichert
+- [ ] weitere Teile bekannt und eingeplant
+
+Letzter Fortschritt: **2026-12-09 — Kurs läuft, Bearbeitung begonnen** (Angabe aus dem Chat).
+
+## Mitschrift
+
+Pro Lerneinheit eine Zeile: was war neu, was war schon bekannt, was will ich beim nächsten Einsatz
+anders machen. Nur Inhalte, die ich ohne Nachschlagen wiedergeben kann — der Rest gehört nicht hierher,
+sondern in die Kursunterlagen.
+
+### Grundlagen
+
+- (offen)
+
+### Recht und Rollen
+
+- Hintergrund steht in [[Telenotarzt]] (Delegation nach § 4 Abs. 2 NotSanG, § 2a NotSanG, Haftung)
+
+### Technik und Kommunikation
+
+- (offen)
+
+### Abrechnung
+
+- Siehe [[Telenotarzt-Abrechnung]] — ZAST-Onlineschulung 2025, passt zu diesem Kursteil
+
+## Offene Fragen
+
+- Welche Teile folgen auf Teil 1 und sind sie an dieselbe Freischaltung gebunden?
+- Gibt es im Lerncampus einen Abschlusstest, der für die Einweisung zählt?
+
+## Log
+
+- 2026-12-09 — Kursnotiz angelegt; Inhalt hinter Login, daher noch keine Zusammenfassung möglich.
