@@ -54,6 +54,11 @@ Differenzierung des bisherigen RD 2 – NA. 24/7 verfügbar, mehrere Einsätze p
 **Nicht** Aufgabe (bis auf Weiteres): Krankentransporte, Dispositionsunterstützung, Großschadenslagen,
 Berg-/Wasserrettung, Ersthelfergruppen, Kriseninterventionsteam.
 
+**Kassenärztlicher Bereitschaftsdienst** kann den TNA nicht selbst konsultieren — er ist eine Ressource
+des öffentlich-rechtlichen Rettungsdienstes. Möglich ist nur: Der Notdienst fordert über die ILS einen
+RTW an und übergibt den Patienten dann im Arzt-Arzt-Gespräch an den TNA (Transportbegleitung), wenn
+Notdienst, TNA und RTW-Team gleichermaßen einverstanden sind.
+
 **Grenzen:** Bei hochfrequentem Handlungsbedarf und wenn er mit seinen Mitteln nicht helfen kann,
 muss der TNA den Einsatz aktiv ablehnen/abbrechen und ein physischer Notarzt kommt.
 
@@ -268,6 +273,20 @@ Abweichungen der Kursfassung (ASB-Foliensatz) gegenüber DGINA/SINNHAFT 1.0:
 - **T**: ausdrücklich **in beide Richtungen** — Fragen des TNA an den NotSan und Fragen des NotSan an
   den TNA.
 
+## CRM im Kontext Telemedizin
+
+Crew Resource Management gilt unverändert — aber die Bedingungen ändern sich:
+
+| Herausforderung | Konsequenz für mich |
+|---|---|
+| Neues System = neue Situation und Stressfaktoren | Vorbereitung (C3T, Chat, Headset) vor dem Aufschalten senkt den Stress |
+| **Nicht alle Teammitglieder sind am gleichen Ort** | Der TNA ist Teammitglied ohne Körper — er sieht nur, was Kamera und Werte zeigen |
+| Kommunikation bekommt eine **technische Komponente** | Technikausfall ist ein Teamproblem: erst Patient, dann Technik |
+| **Keine Routine** im Rettungsdienst | Fehler sind erwartbar; Meldung ins QM statt Selbstvorwurf |
+| **Kurzfristiges „Nachschieben" von Informationen nur bedingt möglich** | Die Übergabe muss vollständig sein — es gibt kein „ach ja, noch was" später |
+| Grundsätze des CRM bleiben unberührt | Ansprechen, Antizipieren, Priorisieren, klare Ansagen gelten weiter |
+| **Closed-Loop-Kommunikation** gewinnt besondere Bedeutung | Zurücklesen lassen, bestätigen, Durchführung rückmelden |
+
 ## Qualitäts-, Sicherheits- und Fehlermanagement
 
 Drei Säulen des Qualitätsmanagements TNA Bayern:
@@ -314,6 +333,8 @@ einzige Weg, auf dem Technik, Abläufe und Curriculum überhaupt besser werden.
 - **DNR** — Do Not Resuscitate; Patientenverfügung und DNR-Status gehören bei SINNHAFT unter „A".
 - **IVENA** — webbasiertes Anmelde-/Zuweisungssystem für Kliniken (Interdisziplinärer
   Versorgungsnachweis); in Teilen Bayerns im Einsatz, sonst lokale Verfahren.
+- **CRM** — Crew Resource Management: nicht-technische Fähigkeiten im Team (Kommunikation, Führung,
+  Situationsbewusstsein, Fehlermanagement); gilt im TNA-System unverändert.
 - **cABCDE** — Priorisierungsschema (critical bleeding, Airway, Breathing, Circulation, Disability,
   Exposure); Grundlage des Punktes „Notfallpriorität" bei SINNHAFT.
 
