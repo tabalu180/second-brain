@@ -40,11 +40,13 @@ sondern in die Kursunterlagen.
 
 ### Recht und Rollen
 
-- Hintergrund steht in [[Telenotarzt]] (Delegation nach § 4 Abs. 2 NotSanG, § 2a NotSanG, Haftung)
+- Die drei Kompetenzstufen (2c / 2a / weitere Delegation durch den TNA) stehen als Tabelle in
+  [[Telenotarzt]] — dort auch die genauen Gesetzesstellen.
 
 ### Technik und Kommunikation
 
-- (offen)
+- Übergabe an den TNA läuft über SINNHAFT; die Tabelle mit den praktischen Hinweisen steht in
+  [[Telenotarzt]] unter „Übergabe an den TNA".
 
 ### Abrechnung
 

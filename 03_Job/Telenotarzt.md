@@ -75,6 +75,15 @@ muss der TNA den Einsatz aktiv ablehnen/abbrechen und ein physischer Notarzt kom
 - § 2a NotSanG bleibt bestehen (zeitkritische Einsätze, alle TNA ausgelastet) — es wird kein TNA
   alarmiert, wenn der NotSan den Einsatz über die Delegationskompetenz nach Nr. 2c) allein abwickeln
   kann.
+
+### Die drei Kompetenzstufen im Vergleich
+
+| Stufe | Grundlage | Wer entscheidet | Wirkung des TNA |
+|---|---|---|---|
+| **2c-Maßnahmen** | § 4 Abs. 2 Nr. 2c NotSanG: vom ÄLRD standardmäßig vorgegebene, überprüfte und verantwortete heilkundliche Maßnahmen bei bestimmten Zustandsbildern | NotSan allein, ohne Arztkontakt | **unberührt** — bleibt eigenverantwortlich, TNA ist dafür nicht nötig |
+| **2a-Maßnahmen** | § 2a NotSanG: in der Ausbildung erlernt und beherrscht, erforderlich zur Abwehr von Lebensgefahr oder wesentlichen Folgeschäden — bis zum Eintreffen des Notarztes **oder bis zum Beginn weiterer ärztlicher, auch teleärztlicher Versorgung** | NotSan; er bestimmt den Zeitpunkt der Übernahme durch den TNA | bleibt möglich; kein Automatismus, der TNA verdrängt die 2a nicht |
+| **Weitere Delegationen** | § 4 Abs. 2 Nr. 2b NotSanG über den TNA (Maßnahmen außerhalb 2a/2c) | **Indikation: TNA**, Durchführung: NotSan | erst hier wird der TNA gebraucht — er trägt die Anordnung, der NotSan die Durchführung |
+
 - Haftung: für die **Anordnung** haftet der TNA; für die **Durchführung** grundsätzlich der NotSan
   (Rückgriff nur bei Vorsatz/grober Fahrlässigkeit); für Schäden des Patienten haftet der jeweilige
   Zweckverband (Amtshaftung, je Standort).
@@ -90,6 +99,50 @@ aber noch nicht möglich. Bei Nachforderung: Übergabe der bisherigen Daten mün
 schriftlich per Messenger.
 
 ## Schulung — siehe [[Telenotarzt-Schulung]]
+
+## Übergabe an den TNA (SINNHAFT)
+
+Ablauf laut Einsatzkonzept: **Erst** Lagebeurteilung und Kategorisierung der Dringlichkeit an den TNA
+(rot/gelb/grün), dann Untersuchung/Versorgung (cABCDE, Anamnese, Diagnostik), dann Zuschaltung,
+Aufklärung/Information des Patienten und **Übergabe nach SINNHAFT**, danach Kommunikation TNA–Patient
+und TNA–NotSan mit Festlegung der weiteren Therapie.
+
+| Buchstabe | Inhalt | Für die TNA-Übergabe praktisch |
+|---|---|---|
+| **S** – Start | Ruhe, alle bereit, Face-to-Face, keine Manipulation am Patienten | Am Telefon: „Ich übergebe jetzt" — Kamera ruhig auf den Patienten, keine Handgriffe während der Übergabe |
+| **I** – Identifikation | Geschlecht, Nachname, Alter; pädiatrisch zusätzlich Gewicht | Der TNA hat kein Patientendokument vor sich |
+| **N** – Notfallereignis | Was? (Leitsymptom/Verdachtsdiagnose), Wie? (Ursache), Wann? (Zeitpunkt), optional Wo/Woher? | Drei W's in einem Satz, keine Vorgeschichte |
+| **N** – Notfallpriorität | Priorität nach cABCDE mit den **pathologischen** Befunden und Vitalwerten | Nur Auffälligkeiten nennen; unauffällig = „Vitalparameter unauffällig" |
+| **H** – Handlungen | Maßnahme, Dosis/Umfang/Zeitpunkt, Wirkung, ggf. bewusst unterlassene Maßnahmen | Direkt an das betroffene cABCDE-Problem gekoppelt |
+| **A** – Anamnese | Allergien, Medikation, Vorerkrankungen, Infektionen, Soziales/Besonderheiten | Weglassen, was für die nächsten Minuten irrelevant ist |
+| **F** – Fazit | Wiederholung durch die aufnehmende Person (closed loop) | Beim TNA: er wiederholt, ich korrigiere — Irrtümer fallen hier auf |
+| **T** – Teamfragen | Fragen des aufnehmenden Teams | Hier stelle ich meine konkrete Frage („Freigabe Analgesie? Zielklinik?") |
+
+Faustregel: Übergabe eines komplexen Notfallpatienten **maximal 120 Sekunden**. SINNHAFT ist in Bayern
+das landesweit empfohlene Übergabeschema und gilt auch für Übergaben zwischen Rettungsmitteln und an
+den TNA.
+
+## Glossar
+
+- **SOP / SAA** — Standard Operating Procedure / Standardarbeitsanweisung: vom ÄLRD vorab festgelegte
+  und verantwortete Handlungsanweisung für ein Zustandsbild; Grundlage der 2c-Maßnahmen.
+- **ÄLRD** — Ärztlicher Leiter Rettungsdienst: gibt SOPs vor, überprüft und verantwortet sie.
+- **2a / 2b / 2c** — Kompetenzstufen nach NotSanG, siehe Tabelle oben.
+- **NIDApad** — Dokumentationssystem der RTW-Besatzung (Einsatzprotokoll RD Bayern); getrennt vom
+  TNA-System, das das DIVI-Notarztprotokoll führt.
+- **RD 1 / RD 2** — Notfalleinsatz ohne / mit Notarztbeteiligung; RD 2 wird beim TNA zu
+  „RD 2 – TNA" und ist eine Differenzierung, keine Hochstufung des RD 1.
+- **1/30, 1/34** — Abrechnungsschlüssel Telenotarzteinsatz: 1/30 = Begleitung ohne physischen Notarzt,
+  1/34 = TNA neben/zusätzlich zum bodengebundenen Notarzt (Details: [[Telenotarzt-Abrechnung]]).
+- **ILS** — Integrierte Leitstelle; ihr Disponent entscheidet RD 1/RD 2 und alarmiert den TNA.
+- **Mobile Device** — smartphone-ähnliches Gerät der Besatzung mit Kamera für die Verbindung zum TNA
+  außerhalb des RTW.
+- **TNA-Standort** — Einsatzzentrale mit den Arbeitsplätzen der Telenotärzte; Bayern bekommt drei
+  (Ost/Bogen, Nord/Würzburg, dritter offen).
+- **SINNHAFT** — Übergabeschema (Start, Identifikation, Notfallereignis, Notfallpriorität, Handlungen,
+  Anamnese, Fazit, Teamfragen); in Bayern landesweit empfohlen, gilt auch für die TNA-Übergabe.
+- **cABCDE** — Priorisierungsschema (critical bleeding, Airway, Breathing, Circulation, Disability,
+  Exposure); Grundlage des Punktes „Notfallpriorität" bei SINNHAFT.
 
 ## Quelle / Herkunft
 
