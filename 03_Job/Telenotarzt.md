@@ -161,6 +161,11 @@ In beiden Fällen gilt: **aktiv aufschalten** durch die Besatzung (nie passiv, n
 **Zeitpunkt liegt im Einzelfall beim NotSan**. „Knapp" heißt nicht „unstrukturiert": cABCDE-Befund,
 bisherige Maßnahmen und die konkrete Frage müssen auch in 30 Sekunden sitzen.
 
+**Dringlichkeitsstufen:** **rot** = so schnell wie möglich, **gelb** = zeitnah, **grün** = hat Zeit,
+sobald er dazu kommt. Bei einer **Primäralarmierung** legt die Leitstelle die Stufe fest, bei einer
+**Nachalarmierung** die Besatzung. Die Stufe steuert nur, wann zugeschaltet wird — Monitoring und
+Datenübertragung (C3T) können bereits laufen, bevor das Gespräch beginnt.
+
 ## Vorbereitung vor dem Aufschalten
 
 Reihenfolge laut Einsatzkonzept — erst vorbereiten, dann live gehen:
@@ -186,6 +191,14 @@ alles steht, ist richtig; die Vorbereitung erst zu beginnen, wenn der TNA „dra
 - Praktisch für mich: Bild führen (Kamera auf Gesicht/Thorax, nah und ruhig), Ton freigeben, Patient
   ansprechen lassen, Umgebung beachten (Angehörige, Nachbarn, Bildschirm), und alles, was der TNA
   aufklärt oder verweigert bekommt, in meiner Dokumentation vermerken.
+- **Information statt Einwilligung:** Der Patient muss informiert werden (auch in privaten Räumen); die
+  Einwilligung gilt als mutmaßlich, er kann aber jederzeit ohne Angabe von Gründen ablehnen. Eine
+  zusätzliche Dokumentation der Information ist nicht vorgesehen. Lehnt er ab: Rückmeldung an die
+  Leitstelle, TNA abbestellen, physischen Notarzt anfordern.
+- **Angehörige**, die nicht im Bild sein wollen, müssen den Raum verlassen — gefilmt wird nur
+  übertragen, nicht gespeichert. Eine Aufzeichnung erfolgt nicht; eigene Handyaufnahmen sind davon
+  unberührt.
+- Bei rechtlicher Betreuung entscheidet der Betreuer im Rahmen seiner Befugnisse.
 
 ## Kommunikation TNA–NotSan
 
@@ -226,6 +239,14 @@ ansagen, was gerade passiert, statt stumm mit dem Arzt zu sprechen.
   entscheidet, ob er die Maßnahme übernimmt (erlernt, beherrscht, Situation passt), und trägt für die
   Durchführung die Verantwortung. Kann er sie nicht ausführen, muss er ablehnen und das zurückmelden.
 - Der TNA bleibt für die **Anordnung** verantwortlich, der NotSan für **Übernahme und Durchführung**.
+- **Vertrauensgrundsatz:** Der TNA darf davon ausgehen, dass ein NotSan die in der Ausbildungs- und
+  Prüfungsverordnung verlangten Maßnahmen beherrscht. „Das habe ich zuletzt vor drei Jahren gemacht" ist
+  kein Verhinderungsgrund — im konkreten Einzelfall bleibt die Übernahmeverantwortung aber beim NotSan.
+- **Widerspruch:** Hält der NotSan eine angeordnete Maßnahme für nicht verantwortbar, ist sie in diesem
+  Moment nicht delegierbar — er muss sie nicht durchführen und muss das zurückmelden.
+- **BTM:** Im Rahmen der Delegation dürfen NotSan auch Betäubungsmittel verabreichen; eine ärztliche
+  Unterschrift im BTM-Buch ist dafür nicht mehr erforderlich, die Dokumentationsform regelt der
+  Durchführende.
 
 ## Übergabe an den TNA (SINNHAFT)
 
@@ -301,6 +322,69 @@ Für mich praktisch: Der Weg vom Fehler zur Änderung ist institutionalisiert �
 Notfallregister, werden dort bewertet und kommen als Empfehlung zurück in QM-System und Curriculum.
 Das ist der Grund, warum eine Meldung nach einem TNA-Einsatz nicht „Anschwärzen" ist, sondern der
 einzige Weg, auf dem Technik, Abläufe und Curriculum überhaupt besser werden.
+
+## Personal, Kapazität und Betrieb
+
+Aus der Schulungsaufzeichnung (Multiplikatorenschulung, Testbetriebsstart 29.01.2025):
+
+- Standort Ost in Bogen: **sieben reguläre Arbeitsplätze**, dazu zwei weitere als Redundanz und als
+  Ausbildungsplätze.
+- Besetzung zu Beginn: Früh- und Spätdienst je zwei TNA, nachts einer. Endausbau: 3 bis 4 nachts, bis
+  zu 7 tagsüber.
+- Ein TNA begleitet **rund drei Einsätze parallel** (Ausnahmen vier, rechnerisch bis fünf; bei
+  kritischen Einsätzen weniger). Rechnerische Maximalkapazität am Standort: 7 × 3 = **21 parallele
+  TNA-Einsätze**.
+- Durchschnittliche Verweildauer eines TNA im Einsatz: **11 bis 12 Minuten** (Erfahrung aus elf Jahren
+  Telemedizin in Deutschland). Zum Vergleich: Alleinfahrt eines NEF oft ähnlich lang.
+- Standort Nord: Vergabeverfahren durch den **Zweckverband Würzburg**; dritter Standort (West/Südwest)
+  offen. **Überlauffunktion** zwischen den Standorten ist vorgesehen — bei Vollauslastung übernimmt der
+  nächste Standort.
+
+**Blinde Stelle zur Leitstelle:** Die ILS sieht nur, ob ein TNA **alarmierbar** ist (Kapazität frei),
+nicht, ob er den Einsatz übernommen hat oder im Einsatz ist — ein Status 4 ist im System nicht
+vorgesehen. Alarmierung dauert realistisch **30 Sekunden bis 3 Minuten**. Bleibt die Aufschaltung aus,
+hilft nur erneutes Nachfassen bei der Leitstelle; das ist die bekannte Schwachstelle des Systems.
+
+## Qualifikation der Telenotärzte
+
+- **Facharztstandard** in den relevanten Fachgebieten.
+- Mindestens **5 Jahre Tätigkeit im Rettungsdienst** und **500 nachgewiesene Einsätze**.
+- Führungserfahrung: LNA-Qualifikation oder Erfahrung in der innerklinischen Triage.
+- **144 Stunden in zwölf Monaten** (12 h/Monat) aktive Notarzttätigkeit — bayernspezifische
+  Verschärfung des BÄK-Curriculums.
+- Angestrebtes Verhältnis: rund **zwei Drittel Notarztdienst, ein Drittel TNA**.
+
+Kurz: Am anderen Ende sitzt jemand mit Straßenerfahrung, nicht ein Berufseinsteiger.
+
+## Rechtliche Verankerung (BayRDG)
+
+- Der Telenotarzt ist an mehreren Stellen des BayRDG verankert, nicht in einem eigenen Abschnitt:
+  Begriffsbestimmungen/Qualifikation, arztbegleiteter Patiententransport, strukturelle Ausstattung.
+- Über Anzahl und Kapazität der Standorte entscheidet die **oberste Rettungsdienstbehörde** (StMI),
+  wie bei der Luftrettung; die Zweckverbände setzen um (Vergabe, Betrieb).
+- **Ausnahme von Artikel 14:** Der Telenotarztdienst wird nicht durch die KVB sichergestellt, anders als
+  der Notarztdienst.
+
+## Grenzen — wann der physische Notarzt kommt
+
+Ergänzend zu den Grenzen oben:
+
+- **Reanimation** — im Erstangriff NotSan-Sache, im weiteren Verlauf braucht es die Fähigkeiten vor Ort.
+- **Todesfeststellung** — ärztliche Indikation, keine TNA-Indikation.
+- **Palliative Situationen** und Fälle, in denen die kommunikative Hürde größer ist als der Nutzen.
+- **Verlegungen** von intubierten, beatmeten oder katecholaminpflichtigen Patienten.
+- Wenn der NotSan an **manuelle Grenzen** stößt: Anleitung ersetzt keine Hände — „beherrschen" lässt
+  sich nicht virtuell abdecken.
+
+## Vor- und Nachteile
+
+**Vorteile:** ärztliche Expertise in Sekunden; arztfreies Intervall sinkt; NEF und RTH bleiben für die
+Einsätze übrig, die sie wirklich brauchen; die Endlosdiskussion „nachfordern oder selbst fahren"
+entfällt bei 2a; Zweitmeinung ohne Anfahrtszeit; EKG- und Diagnostik-Einschätzung auf Facharztniveau.
+
+**Nachteile:** **vier Hände fehlen** (Notarzt plus Fahrer); Einsatzzeiten können sich verlängern, wenn
+die neue Ressource erst ausprobiert wird; Abhängigkeit von der Netzqualität (Router mit zwei SIM-Karten,
+Antennen auf dem Dach); Technik als zusätzlicher Stressfaktor; keine Routine.
 
 ## Glossar
 

@@ -34,6 +34,10 @@ Pro Lerneinheit eine Zeile: was war neu, was war schon bekannt, was will ich bei
 anders machen. Nur Inhalte, die ich ohne Nachschlagen wiedergeben kann — der Rest gehört nicht hierher,
 sondern in die Kursunterlagen.
 
+Hinweis: Der Lerncampus-Kurs ist die **Endanwender-Theorieschulung (vier Unterrichtseinheiten)** —
+inhaltlich identisch mit der Theorie der zweitägigen Multiplikatorenschulung. Alles, was ich hier
+zusammentrage, ist damit auch Prüfungs- und Einweisungsstoff.
+
 ### Grundlagen
 
 - (offen)

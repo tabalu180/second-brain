@@ -115,6 +115,8 @@ Verstorbene Patienten: nur bei erfolgter Reanimation abrechenbar — dann im Inf
   transportiert 1/10; oder Klinikwechsel: 1/3X plus 1/10).
 - **RTH/ITH:** Neben dem Hubschrauberentgelt ist das bodengebundene Rettungsmittel immer zusätzlich
   abrechenbar. Im Feld „anweisender Arzt" Name und Nummer des RTH bzw. des NA Landrettung eintragen.
+  **Die 1/34 gilt nur neben einem bodengebundenen Notarzt** — kommt ein RTH/ITH hinzu, ist es keine
+  1/34.
 - **TNA zusammen mit RTH/ITH:** war der TNA tätig → 1/3X (nie 1/34); war nur der RTW tätig → 1/27,
   mit Transport 1/2X.
 - Ein TNA-Einsatz = ein Patient. Pro RTW und Session ist technisch nur ein Patient möglich, es gibt
