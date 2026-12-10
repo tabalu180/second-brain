@@ -92,11 +92,18 @@ muss der TNA den Einsatz aktiv ablehnen/abbrechen und ein physischer Notarzt kom
 
 ## Dokumentation
 
-Zwei getrennte Systeme: TNA-System mit DIVI-Notarztprotokoll, Besatzung mit **NIDApad**
-(Einsatzprotokoll RD Bayern). Kein gegenseitiger Einblick, kein füreinander Schreiben. Die Besatzung
-erhält am Ende das TNA-DIVI-Protokoll zum Ausdrucken; digitale Übergabe an die Klinik ist angestrebt,
-aber noch nicht möglich. Bei Nachforderung: Übergabe der bisherigen Daten mündlich per Audio oder
-schriftlich per Messenger.
+Zwei getrennte Systeme: TNA-System mit DIVI-Notarztprotokoll, Besatzung mit NIDApad (Einsatzprotokoll RD Bayern). Kein gegenseitiger Einblick, kein füreinander Schreiben.
+
+Aus der Schulung ergänzt:
+
+- **TNA dokumentiert im TNA-System, der RTW im NIDA** — die Grundsätze der medizinischen
+  Dokumentation bleiben gleich, nur die Systeme sind getrennt.
+- **Keine Schnittstelle zwischen beiden Systemen** ist aktuell vorgesehen.
+- **Patientendaten lassen sich von NIDA über C3 ins TNA-System übertragen** — das ist der Weg, den ich
+  vor dem Aufschalten nutze.
+- **Das TNA-Protokoll kann im RTW aus dem corpuls-System ausgedruckt werden.**
+
+Die Besatzung erhält am Ende das TNA-DIVI-Protokoll zum Ausdrucken; digitale Übergabe an die Klinik ist angestrebt, aber noch nicht möglich. Bei Nachforderung: Übergabe der bisherigen Daten mündlich per Audio oder schriftlich per Messenger.
 
 ## Schulung — siehe [[Telenotarzt-Schulung]]
 
@@ -164,6 +171,57 @@ Reihenfolge laut Einsatzkonzept — erst vorbereiten, dann live gehen:
 Praktisch: Die Schritte 1–4 kosten Zeit, also früh anfangen — die Verbindung erst zu aktivieren, wenn
 alles steht, ist richtig; die Vorbereitung erst zu beginnen, wenn der TNA „dran" ist, kostet Minuten.
 
+## Kommunikation TNA–Patient
+
+- **Alle Aufklärungen** für medizinische Maßnahmen und bei Verweigerungen übernimmt der **TNA selbst** —
+  nicht die Besatzung. Meine Aufgabe ist, den Patienten vorher über die Zuschaltung zu informieren.
+- Idealfall: **Video und Audio**. Nur Audio, wenn Video nicht möglich ist (dann wie ein Telefonat).
+- Für Video sind die Bedingungen im RTW am besten (feste Kamera, Beleuchtung, ruhiges Bild) — also
+  möglichst dort sprechen lassen, nicht im Treppenhaus.
+- Praktisch für mich: Bild führen (Kamera auf Gesicht/Thorax, nah und ruhig), Ton freigeben, Patient
+  ansprechen lassen, Umgebung beachten (Angehörige, Nachbarn, Bildschirm), und alles, was der TNA
+  aufklärt oder verweigert bekommt, in meiner Dokumentation vermerken.
+
+## Kommunikation TNA–NotSan
+
+Vier Regeln aus dem Einsatzkonzept:
+
+1. **Direkt.** Die Kommunikation läuft immer zwischen dem NotSan und dem TNA — nicht über die Leitstelle,
+   nicht über Dritte.
+2. **Keine „Flüsterpost".** Kein Weitergeben über ein anderes RTW-Teammitglied; wer mit dem TNA spricht,
+   ist der NotSan, und niemand dolmetscht dazwischen. Doppelte Weitergabe erzeugt Fehler.
+3. **Closed-Loop-Kommunikation.** Anweisung aufnehmen, **zurücklesen**, Bestätigung abwarten — bei jeder
+   Delegation, nicht nur beim Fazit. Der TNA muss wissen, dass ich verstanden habe, was er angeordnet hat.
+4. **Primär über das Headset**, Video situativ, wenn es die Situation verlangt (Befund zeigen,
+   Maßnahme demonstrieren).
+
+Praktisch: Mit Headset im Ohr bin ich für den Patienten akustisch „weg" — also dem Patienten kurz
+ansagen, was gerade passiert, statt stumm mit dem Arzt zu sprechen.
+
+## Therapie und Transport
+
+- Der weitere Therapieverlauf wird **im gegenseitigen Austausch** (NotSan – TNA – Patient) abgesprochen.
+- Die Entscheidung über die **Notwendigkeit eines Transports** trifft der **NotSan in Absprache mit dem
+  TNA** — nicht der TNA allein.
+- **Behandlung vor Ort oder Verweigerung** sind mögliche Ergebnisse; der TNA entscheidet nicht über den
+  Kopf der Besatzung hinweg.
+- **Anmeldung in der Klinik:** über IVENA bzw. die lokalen Gegebenheiten.
+- **Regelhaft findet keine Voranmeldung durch den TNA in der Zieleinrichtung statt** — das Anmelde-
+  verfahren läuft über NotSan / ILS / IVENA. Der TNA hilft bei der Zielwahl, er übernimmt nicht die
+  Anmeldung.
+- **Virtuelle Transportbegleitung** durch den TNA ist möglich; bei Bedarf kann er während des
+  Transports **wieder zugeschaltet** werden.
+
+## Delegation im TNA-System
+
+- Angeordnete Maßnahmen (z. B. Medikamentengaben) werden über die **Chat-Funktion des TNA-Systems**
+  delegiert — mit den erforderlichen **Rückmeldungen** (Dosis, Zeitpunkt, Wirkung). Das ist keine
+  Formalie: es entsteht ein schriftlicher Nachweis, wer wann was angeordnet und durchgeführt hat.
+- Mit der Delegation geht die **Übernahme- und Durchführungsverantwortung auf den NotSan über**: Er
+  entscheidet, ob er die Maßnahme übernimmt (erlernt, beherrscht, Situation passt), und trägt für die
+  Durchführung die Verantwortung. Kann er sie nicht ausführen, muss er ablehnen und das zurückmelden.
+- Der TNA bleibt für die **Anordnung** verantwortlich, der NotSan für **Übernahme und Durchführung**.
+
 ## Übergabe an den TNA (SINNHAFT)
 
 Ablauf laut Einsatzkonzept: **Erst** Lagebeurteilung und Kategorisierung der Dringlichkeit an den TNA
@@ -210,6 +268,21 @@ Abweichungen der Kursfassung (ASB-Foliensatz) gegenüber DGINA/SINNHAFT 1.0:
 - **T**: ausdrücklich **in beide Richtungen** — Fragen des TNA an den NotSan und Fragen des NotSan an
   den TNA.
 
+## Qualitäts-, Sicherheits- und Fehlermanagement
+
+Drei Säulen des Qualitätsmanagements TNA Bayern:
+
+| Säule | Träger | Inhalt |
+|---|---|---|
+| **QM-System** | TNA-Standortbetreiber, Durchführende des Rettungsdienstes, Integrierte Leitstellen | operatives QM vor Ort: Prozesse, Auswertung, Fortbildung |
+| **Notfallregister** | Registerstelle | Datenerhebung → Analyse → Bewertung → Empfehlung |
+| **Systemstelle TNA (StMI)** | Bayerisches Staatsministerium des Innern | zentrale Stelle für übergeordnete TNA-Themen, System-Weiterentwicklung |
+
+Für mich praktisch: Der Weg vom Fehler zur Änderung ist institutionalisiert — Daten gehen ins
+Notfallregister, werden dort bewertet und kommen als Empfehlung zurück in QM-System und Curriculum.
+Das ist der Grund, warum eine Meldung nach einem TNA-Einsatz nicht „Anschwärzen" ist, sondern der
+einzige Weg, auf dem Technik, Abläufe und Curriculum überhaupt besser werden.
+
 ## Glossar
 
 - **SOP / SAA** — Standard Operating Procedure / Standardarbeitsanweisung: vom ÄLRD vorab festgelegte
@@ -239,6 +312,8 @@ Abweichungen der Kursfassung (ASB-Foliensatz) gegenüber DGINA/SINNHAFT 1.0:
 - **qSOFA** — Schnellscore für Sepsisverdacht: AF ≥ 22/min, systolischer RR ≤ 100 mmHg, GCS < 15
   (je 1 Punkt; ≥ 2 Punkte auffällig).
 - **DNR** — Do Not Resuscitate; Patientenverfügung und DNR-Status gehören bei SINNHAFT unter „A".
+- **IVENA** — webbasiertes Anmelde-/Zuweisungssystem für Kliniken (Interdisziplinärer
+  Versorgungsnachweis); in Teilen Bayerns im Einsatz, sonst lokale Verfahren.
 - **cABCDE** — Priorisierungsschema (critical bleeding, Airway, Breathing, Circulation, Disability,
   Exposure); Grundlage des Punktes „Notfallpriorität" bei SINNHAFT.
 
