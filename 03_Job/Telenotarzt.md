@@ -100,6 +100,70 @@ schriftlich per Messenger.
 
 ## Schulung — siehe [[Telenotarzt-Schulung]]
 
+## Was der TNA von der Besatzung braucht
+
+Vor der Zuschaltung liefert die Besatzung das Bild, auf dem der TNA entscheidet — nach ABCDE, aber mit
+einem festen Datensatz:
+
+**Monitoring (live übertragen):** AF, HF, RR, Temperatur, BZ, EKG (Extremitäten- oder 12-Kanal-EKG).
+Dafür **C3T in Live-Übertragung aktivieren** (Telemetrie des corpuls3) — ohne aktivierte Übertragung
+sieht der TNA nur das, was ich ihm sage.
+
+**Anamnese (Patient und Fremdanamnese) nach SAMPLER:**
+
+- **S**ymptome
+- **A**llergien
+- **(Dauer-)M**edikation
+- **P**atientenvorgeschichte / Vorerkrankungen
+- **L**etzte Mahlzeit / Stuhlgang
+- **E**reignis und zeitlicher Verlauf
+- **R**isikofaktoren, häusliche Versorgungssituation
+- **S** … (in der Schulungsfolie offen gelassen — bereichsabhängig, hier ergänzen)
+
+## Notfallbild Apoplex (BE-FAST)
+
+| | Prüfung | Positiv |
+|---|---|---|
+| **B** – Balance | Stehen, Gehen, Romberg | Gangunsicherheit, Fallneigung, Schwindel |
+| **E** – Eyes | Blick, Gesichtsfeld, Doppelbilder | Sehverlust, Doppelbilder, Blickwendung, Nystagmus |
+| **F** – Face | Lächeln lassen, Augen zukneifen | Mundwinkel hängt, Auge bleibt offen |
+| **A** – Arms | 10 s Armvorhalte, Faustschluss, Beinvorhalte | ein Arm sinkt/driftet ab, Kraft seitendifferent |
+| **S** – Speech | Nachsprechen, benennen, verstehen | Dysarthrie, Aphasie |
+| **T** – Time | Zeitpunkt des Symptombeginns, sonst „last known well" | jede Angabe ist ein Befund |
+
+FAST deckt nur die vordere Strombahn ab; B und E fangen Kleinhirn-, Hirnstamm- und Okzipitalinfarkte.
+Preis dafür: mehr falsch Positive (Schwindel ist häufig unspezifisch) — der Test erhärtet keinen
+Verdacht, er schließt ihn nicht aus. Vor der Meldung BZ messen (Hypoglykämie als Nachahmer).
+
+## Zeitpunkt der Zuschaltung
+
+Nach Lagebeurteilung, Untersuchung und Anamnese steht die Entscheidung „brauche ich den TNA?" — und
+dann gibt es zwei Wege, die beide richtig sind:
+
+1. **Erst selbst versorgen** (2a/2c, SOP) → danach TNA mit **strukturierter Übergabe** (SINNHAFT
+   vollständig) aufschalten.
+2. **Sofort aufschalten** mit **knapp strukturierter Übergabe**, wenn die medikamentöse Therapie auf
+   Delegation des TNA nötig ist — dann kommt die ausführliche Information nach.
+
+In beiden Fällen gilt: **aktiv aufschalten** durch die Besatzung (nie passiv, nie unbemerkt), und der
+**Zeitpunkt liegt im Einzelfall beim NotSan**. „Knapp" heißt nicht „unstrukturiert": cABCDE-Befund,
+bisherige Maßnahmen und die konkrete Frage müssen auch in 30 Sekunden sitzen.
+
+## Vorbereitung vor dem Aufschalten
+
+Reihenfolge laut Einsatzkonzept — erst vorbereiten, dann live gehen:
+
+1. **Am Patienten:** Anamnese, Untersuchung, Monitoring, Diagnostik.
+2. **Aufklärung zum TNA** — der Patient wird informiert, bevor der TNA hörbar wird.
+3. **Patientenunterlagen und Medikationsplan in den Chat einstellen** (Messenger im TNA-System) — der
+   TNA liest mit, statt dass ich alles vorlese.
+4. **Patientendaten ans C3T übertragen** — damit die Live-Werte beim TNA dem richtigen Patienten
+   zugeordnet sind.
+5. **Dann:** Live-Verbindung zum TNA aktivieren, Übergabe nach SINNHAFT.
+
+Praktisch: Die Schritte 1–4 kosten Zeit, also früh anfangen — die Verbindung erst zu aktivieren, wenn
+alles steht, ist richtig; die Vorbereitung erst zu beginnen, wenn der TNA „dran" ist, kostet Minuten.
+
 ## Übergabe an den TNA (SINNHAFT)
 
 Ablauf laut Einsatzkonzept: **Erst** Lagebeurteilung und Kategorisierung der Dringlichkeit an den TNA
@@ -122,6 +186,30 @@ Faustregel: Übergabe eines komplexen Notfallpatienten **maximal 120 Sekunden**.
 das landesweit empfohlene Übergabeschema und gilt auch für Übergaben zwischen Rettungsmitteln und an
 den TNA.
 
+Hinweis zur Kursfolie: Dort ist **S** mit „Start – Gesprächsbeginn & Begrüßung" erläutert, also
+schmaler als die DGINA-Definition (Ruhe, alle bereit, Face-to-Face, keine Manipulation am Patienten).
+Praktisch beides mitnehmen: begrüßen, Bereitschaft abfragen, Ruhe herstellen — dann erst Inhalt.
+
+Abweichungen der Kursfassung (ASB-Foliensatz) gegenüber DGINA/SINNHAFT 1.0:
+
+- **S**: nur Gesprächsbeginn und Begrüßung (kein Ruhe-/Manipulationshinweis).
+- **I**: zusätzlich gegenseitige Vorstellung von TNA und RTW-Team; Patientenname, Alter (bei Kindern
+  Gewicht) — kein Geburtsdatum.
+- **N**: Leitsymptom/Verdachtsdiagnose, Zeitpunkt, Auffindesituation und Örtlichkeit — die Frage
+  **„Wie? (Ursache)" fehlt hier**, sie kann aber unter H (Handlungen) oder A (Anamnese) untergehen.
+  Für die Praxis: Ursache/Kinematik bewusst ansagen, wenn sie die Versorgung ändert.
+- **N (Notfallpriorität)**: ABCDE mit pathologischen Befunden und pathologischen Vitalparametern,
+  **ggf.** OPQRST, **ggf.** BE-FAST, **ggf.** qSOFA — die Zusatzinstrumente sind hier ausdrücklich
+  optional und fallbezogen.
+- **H**: durchgeführte Maßnahmen, Dosis und Zeitpunkt, Wirkung — **„bewusst unterlassene Maßnahmen"
+  steht in der Kursfassung nicht**, gehört nach DGINA aber dazu (z. B. „kein ASS wegen …").
+- **A**: dort steht **SAMPLE**, nicht SAMPLER — also ohne das Schluss-S (Schwangerschaft/Soziales);
+  zusätzlich Versorgungssituation vor Ort sowie Besonderheiten wie Patientenverfügung und DNR-Status.
+  Achtung: Die Monitoring-Folie derselben Schulung nennt SAMPLER — im Zweifel beides parat haben.
+- **F**: Wiederholung der wichtigsten Aspekte durch den TNA, Korrekturmöglichkeit für den NotSan.
+- **T**: ausdrücklich **in beide Richtungen** — Fragen des TNA an den NotSan und Fragen des NotSan an
+  den TNA.
+
 ## Glossar
 
 - **SOP / SAA** — Standard Operating Procedure / Standardarbeitsanweisung: vom ÄLRD vorab festgelegte
@@ -141,6 +229,16 @@ den TNA.
   (Ost/Bogen, Nord/Würzburg, dritter offen).
 - **SINNHAFT** — Übergabeschema (Start, Identifikation, Notfallereignis, Notfallpriorität, Handlungen,
   Anamnese, Fazit, Teamfragen); in Bayern landesweit empfohlen, gilt auch für die TNA-Übergabe.
+- **BE-FAST** — Schlaganfall-Screening: Balance, Eyes, Face, Arms, Speech, Time. Erweiterung von FAST
+  um Kleinhirn-/Hirnstamm-/Sehstörungen.
+- **SAMPLER** — Anamneseschema: Symptome, Allergien, (Dauer-)Medikation, Patientenvorgeschichte,
+  Letzte Mahlzeit/Stuhlgang, Ereignis und Verlauf, Risikofaktoren — plus Schluss-S (Schwangerschaft
+  bzw. Soziales, bereichsabhängig). Erhebung, nicht Übergabe: SINNHAFT ist die Weitergabe.
+- **SAMPLE** — Kurzform ohne Schluss-S; in der Kursfassung von SINNHAFT unter „A" genannt.
+- **OPQRST** — Symptomvertiefung: Onset, Provocation, Quality, Radiation, Severity, Time.
+- **qSOFA** — Schnellscore für Sepsisverdacht: AF ≥ 22/min, systolischer RR ≤ 100 mmHg, GCS < 15
+  (je 1 Punkt; ≥ 2 Punkte auffällig).
+- **DNR** — Do Not Resuscitate; Patientenverfügung und DNR-Status gehören bei SINNHAFT unter „A".
 - **cABCDE** — Priorisierungsschema (critical bleeding, Airway, Breathing, Circulation, Disability,
   Exposure); Grundlage des Punktes „Notfallpriorität" bei SINNHAFT.
 
