@@ -20,7 +20,7 @@ Anmeldungen landet man auf der Warteliste. Jede Anmeldung erzeugt einen eigenen 
 | Bereich | Antwort-ID | Paket im Formular | Stand |
 |---|---|---|---|
 | Notarztdienst (NEF/VEF) | **193** | „MPG Einweisung Notarztdienst" (Paketinhalt unten) | abgeschickt, Rückmeldung offen |
-| Notfallrettung | **194** | „MPG Einweisung Notfallrettung" — Paketinhalt nicht erfasst (offen) | abgeschickt, Rückmeldung offen |
+| Notfallrettung | **194** | „MPG Einweisung Notfallrettung" — Pakettext wortgleich mit Notarztdienst (Widerspruch zur Geräteliste, siehe unten) | abgeschickt, Rückmeldung offen |
 
 Antwortlinks (persönlich, enthalten je einen Zugriffstoken — nicht weitergeben):
 
@@ -42,7 +42,7 @@ Einweisungsbereiche. Wer auf zwei Bereiche angemeldet ist, hat entsprechend zwei
 | Anmelderolle | **offen** — zur Auswahl standen: Notarzt/Notärztin, Mitarbeiter Rettungsdienst Rgbg (Onboarding), Bundesfreiwilligendienst KTW, Rettungssanitäter/in zur Supervision Notfallrettung, Rettungsdienstmitarbeiter/in Supervision NEF/VEF, Intensivtransportmitarbeiter/in, Notfallsanitäter/in Ausbildung, T-Rettungssanitäter/in in Ausbildung, Ehrenamtlicher Mitarbeiter/in |
 | Einweisungsbereich | NEF/VEF (rid=193) und Notfallrettung (rid=194) — was daneben angehakt ist, über die Antwortlinks prüfen |
 
-## Geräteauswahl im Formular (alle Optionen)
+## Geräteauswahl Notarztdienst (alle Optionen)
 
 - Alle Geräte inkl. Fahrzeug-/Fahrerunterweisung
 - Alle Geräte
@@ -68,11 +68,45 @@ Also die Notarzt-/NEF-Standardausstattung — Beatmung, Spritzenpumpen, Monitor/
 mechanische Reanimation. McGrath und EZ-IO gehören **nicht** zum Paket und müssten einzeln gewählt
 werden, wenn sie gebraucht werden.
 
+## Geräteauswahl Notfallrettung (alle Optionen)
+
+Eigene Liste im Formular, nicht identisch mit der Notarztdienst-Auswahl:
+
+- Alle Geräte inkl. Fahrzeugunterweisung
+- Alle Geräte
+- MCM Fresenius Pilot A2
+- MCM Fresenius Injectomat Agilia
+- B. Braun Perfusor Space (neu)
+- AHT Babypod 20 + Viamed MX300
+- GS corpuls C3/C3T
+- Modul Oxygen
+- Stryker Fahrtrage M1
+- Stryker Fahrtrage Power-Pro XT inkl. Powerload/Hoverboard
+- Mefina Multi-Gerätehalter
+- Weinmann EMT Medumat Standard
+- Weinmann EMT Medumat Standard 2
+- Weinmann EMT Medumat Transport
+- Teleflex EZ-IO Power Driver
+
+Gegenüber NEF/VEF **nicht** in der Liste: Physio-Control Lifepak 15, Lucas 3, corpuls CPR, McGrath.
+Dafür zusätzlich: Babypod/Viamed (Kinder-RTW-Ausstattung), Stryker-Fahrtragen, Mefina-Halter.
+
 ## Paket „MPG Einweisung Notfallrettung"
 
-Im erfassten Formulartext ist nur das Notarzt-Paket ausgeschrieben; welches Geräteset hinter der
-Notfallrettung-Variante steht, ist **nicht belegt** — hier nachtragen, sobald es in der Bestätigung
-oder im Formular steht. RTW-Standard wäre zu erwarten, aber das ist eine Annahme, kein Befund.
+Pakettext im Formular: „Beinhaltet: Perfusor Pilot A2, Perfusor Agilia, Corpuls C3/C3T, Lifepak 15,
+Lucas 3, Weinmann Standard, Weinmann Standard 2, Weinmann Transport."
+
+**Widerspruch im Formular (nicht glätten):** Der Pakettext ist wortgleich mit dem Notarztdienst-Paket
+und nennt Lifepak 15 und Lucas 3 — beide fehlen aber in der Geräteauswahl Notfallrettung, ebenso
+corpuls CPR und McGrath. Umgekehrt stehen Babypod/Viamed, Stryker-Fahrtragen und Mefina-Halter in der
+Liste, aber nicht im Pakettext. Was am Schulungstag wirklich Gegenstand ist, ist damit offen — beim
+BRK erfragen, nicht annehmen.
+
+## Weitere Option im Formular
+
+- „Onboarding neue MA (intern)" — eigenes Angebot neben den beiden MPG-Paketen (steht zwischen
+  Notfallrettungs-Paket und der Warteliste des Notarztdienst-Pakets). Ob es für mich einschlägig ist:
+  offen.
 
 ## Onlineschulung corpuls — zwingende Voraussetzung
 
@@ -91,8 +125,9 @@ Für beide Bereiche relevant, sobald corpuls-Geräte (C3/C3T) im Paket sind:
 ## Warteliste
 
 „Bei genügend Anmeldungen erfolgt Rückmeldung per E-Mail" — es gibt also keinen festen
-Terminanspruch; die Präsenzschulung findet statt, wenn genug Teilnehmer zusammenkommen. Beide
-Anmeldungen hängen damit am selben Mechanismus.
+Terminanspruch; die Präsenzschulung findet statt, wenn genug Teilnehmer zusammenkommen. Der Hinweis
+steht im Formular **zweimal**, einmal je Paket (Notfallrettung und Notarztdienst) — beide Anmeldungen
+hängen damit am selben Mechanismus.
 
 ## Nächste Schritte
 
@@ -109,7 +144,8 @@ Anmeldungen hängen damit am selben Mechanismus.
 
 - ~~Welche Rolle und welcher Einweisungsbereich wurden im Formular angehakt?~~ → über die
   Antwortlinks nachlesbar, dort nachtragen
-- Welche Geräte umfasst das Paket „MPG Einweisung Notfallrettung"?
+- Welche Geräte sind bei „MPG Einweisung Notfallrettung" tatsächlich Schulungsgegenstand — Pakettext
+  (mit Lifepak 15, Lucas 3) oder Geräteliste (mit Babypod, Fahrtragen, ohne Lifepak/Lucas)?
 - Werden NEF/VEF und Notfallrettung gemeinsam geschult oder als getrennte Termine?
 - Wie lange gilt die Einweisung, und wann ist die nächste fällig (Turnus beim BRK erfragen)?
 
@@ -119,6 +155,9 @@ Anmeldungen hängen damit am selben Mechanismus.
 - 2026-12-14 — Antwortlink rid=193 (NEF/VEF) ergänzt.
 - 2026-12-14 — zweite Anmeldung Notfallrettung, Antwort rid=194, ergänzt; Notiz dafür von
   „MPG-Einweisung Notarztdienst" auf beide Bereiche erweitert.
+- 2026-12-14 — Formulartext Notfallrettung erfasst: eigene Geräteauswahl (u. a. Babypod/Viamed,
+  Stryker-Fahrtragen, Mefina), Pakettext identisch mit Notarztdienst → Widerspruch dokumentiert;
+  Option „Onboarding neue MA (intern)" ergänzt.
 
 ## Verwandt
 
