@@ -2,6 +2,8 @@
 
 **Zweck:** MPG-Einweisungen, Geräte- und Fahrzeugunterweisungen beim BRK Rettungsdienst
 (Regensburg) — was ich bedienen darf, wann es abläuft, welche Schulung dafür Voraussetzung ist.
+Dazu einsatzpraktische Nachschlage-Notizen (Direktnummern, Anmeldewege), die im Einsatz gebraucht
+werden.
 
 ## Gehört hierher
 
@@ -31,6 +33,8 @@ SORT created DESC
 ```
 
 - [[MPG-Einweisungen]] — Anmeldungen MPG Einweisung Notarztdienst (NEF/VEF) und Notfallrettung, Stand 2026-12
+- [[Fortbildungsnachweise]] — IMS-Formular des BRK zum Dokumentieren von Fortbildungsstunden (Link)
+- [[corpuls3 Delta-Einweisung 4.0]] — was Software 4.0 gegenüber 3.2 ändert, inkl. corpuls cpr und TM 023
 
 ## Verwandt
 
