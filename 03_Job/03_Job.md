@@ -20,6 +20,8 @@
 
 ## Notizen
 
+- [[BRK Rettungsdienst]] — MPG-Einweisungen, Geräte- und Fahrzeugunterweisungen beim BRK Regensburg
+
 ```dataview
 TABLE created AS Angelegt
 FROM "03_Job"

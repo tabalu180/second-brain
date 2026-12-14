@@ -1,0 +1,39 @@
+# BRK Rettungsdienst
+
+**Zweck:** MPG-Einweisungen, Geräte- und Fahrzeugunterweisungen beim BRK Rettungsdienst
+(Regensburg) — was ich bedienen darf, wann es abläuft, welche Schulung dafür Voraussetzung ist.
+
+## Gehört hierher
+
+- MPG-/Betreibereinweisungen (Anmeldung, Termin, Zertifikat, Gültigkeit)
+- Gerätepakete und deren Inhalt (Perfusor, corpuls, Lifepak, Lucas, Medumat …)
+- Pflicht-Onlineschulungen der Hersteller (z. B. corpuls elearning) samt Zugangshürde
+- Wartelisten- und Nachweisstand: welche Einweisung liegt vor, welche fehlt
+
+## Gehört nicht hierher
+
+- Einsatzdokumentation und Patientendaten (nur Fundstelle nennen)
+- Personalangelegenheiten und Klarnamen Dritter
+- Klinikinterne Abläufe (gehören zu [[Telenotarzt]], wenn sie die Telemedizin betreffen)
+
+## Leitfragen
+
+- Welche Geräte darf ich auf NEF/VEF aktuell bedienen — und bis wann gilt die Einweisung?
+- Welche Onlineschulung ist Voraussetzung, bevor die Präsenzschulung überhaupt zählt?
+
+## Notizen
+
+```dataview
+TABLE created AS Angelegt, status AS Stand, faellig AS Fällig
+FROM "03_Job/BRK Rettungsdienst"
+WHERE type != "hub" AND file.path != this.file.path
+SORT created DESC
+```
+
+- [[MPG-Einweisung-NEF]] — Anmeldung MPG Einweisung Notarztdienst (NEF/VEF), Stand 2026-12
+
+## Verwandt
+
+- [[03_Job]]
+- [[Telenotarzt]]
+- [[Telenotarzt-Merkkarte]]
