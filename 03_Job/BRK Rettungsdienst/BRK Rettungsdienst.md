@@ -30,7 +30,7 @@ WHERE type != "hub" AND file.path != this.file.path
 SORT created DESC
 ```
 
-- [[MPG-Einweisung-NEF]] — Anmeldung MPG Einweisung Notarztdienst (NEF/VEF), Stand 2026-12
+- [[MPG-Einweisungen]] — Anmeldungen MPG Einweisung Notarztdienst (NEF/VEF) und Notfallrettung, Stand 2026-12
 
 ## Verwandt
 
