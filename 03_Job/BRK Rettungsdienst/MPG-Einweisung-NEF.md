@@ -70,9 +70,19 @@ werden, wenn sie gebraucht werden.
 „Bei genügend Anmeldungen erfolgt Rückmeldung per E-Mail" — es gibt also keinen festen
 Terminanspruch; die Präsenzschulung findet statt, wenn genug Teilnehmer zusammenkommen.
 
+## Anmeldung / Nachweis
+
+- Formular: **Microsoft Forms** (`forms.cloud.microsoft`), Antwort **rid=193** — der Antwortdatensatz
+  existiert im System, die Anmeldung ist also abgeschickt (Datum hier nachtragen).
+- Antwortlink (persönlich, enthält einen Zugriffstoken — nicht weitergeben):
+  <https://forms.cloud.microsoft/Pages/ResponseDetailPage.aspx?id=hLhYvkW6Q0OyHgNhsqTUSxD6OWgog4JAhMPRUWjm12tUMUEyRVYzUEFOUURPVFg0Qk1OSVBHV041Qy4u&rid=193&GetResponseToken=N6_4JfZScvJjgZ8bIVKo1Ngn_E11byBmcz9jnZj38nE&origin=rc&prevsubpage=rcfre&d1obforrc=1&rcsidebar=0>
+- Über den Link lässt sich prüfen, welche Rolle, welcher Bereich und welche Geräte tatsächlich
+  angehakt sind — das ist die Antwort auf die offene Frage unten.
+
 ## Nächste Schritte
 
-- [ ] Anmeldung abgeschickt — Datum und Rückmeldung hier eintragen
+- [x] Anmeldung abgeschickt (Antwort rid=193 vorhanden; Datum nachtragen)
+- [ ] Antwortlink öffnen und Rolle/Bereich/Geräteauswahl hier eintragen
 - [ ] corpuls-elearning: Registrierung mit dem Sammelcode
 - [ ] Onlineschulungen bis Software 4.3 vollständig durchlaufen (C3/C3T)
 - [ ] Zertifikate gespeichert (Ablage: …) und für die Präsenzschulung griffbereit
@@ -81,14 +91,16 @@ Terminanspruch; die Präsenzschulung findet statt, wenn genug Teilnehmer zusamme
 
 ## Offene Fragen
 
-- Welche Rolle und welcher Einweisungsbereich wurden im Formular angehakt?
+- ~~Welche Rolle und welcher Einweisungsbereich wurden im Formular angehakt?~~ → über den Antwortlink
+  einsehbar, dort nachtragen
 - Gilt das Notarzt-Paket auch für KTW-Dienste, oder braucht es dafür eine eigene Anmeldung?
 - Wie lange gilt die Einweisung, und wann ist die nächste fällig (Turnus beim BRK erfragen)?
 
 ## Log
 
-- 2026-12-14 — Notiz aus dem Chat angelegt (Formulartext der Anmeldung). Ob die Anmeldung bereits
-  abgeschickt ist, ist nicht vermerkt.
+- 2026-12-14 — Notiz aus dem Chat angelegt (Formulartext der Anmeldung).
+- 2026-12-14 — Antwortlink (Microsoft Forms, rid=193) ergänzt; damit ist die Anmeldung als abgeschickt
+  belegt und die tatsächlich gewählten Optionen nachprüfbar.
 
 ## Verwandt
 
