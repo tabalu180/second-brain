@@ -158,8 +158,11 @@ hängen damit am selben Mechanismus.
 - 2026-12-14 — Formulartext Notfallrettung erfasst: eigene Geräteauswahl (u. a. Babypod/Viamed,
   Stryker-Fahrtragen, Mefina), Pakettext identisch mit Notarztdienst → Widerspruch dokumentiert;
   Option „Onboarding neue MA (intern)" ergänzt.
+- 2026-12-14 — Delta-Einweisung 3.1 → 4.0 als eigene Notiz angelegt
+  ([[corpuls3 Delta-Einweisung 4.0]]).
 
 ## Verwandt
 
+- [[corpuls3 Delta-Einweisung 4.0]] — was SW 4.0 gegenüber 3.1 ändert, inkl. TM 023 und Prüf-Checkliste
 - [[BRK Rettungsdienst]]
 - [[Telenotarzt]] — corpuls C3/C3T im RTW, Telemetrie/TNA-Technik
