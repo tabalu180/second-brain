@@ -10,35 +10,41 @@ faellig:
 
 ## Ziel
 
-Eine Hausübergabe, die belegbar abgesichert ist: Übergabegegenstand und Übergabeform
-festgelegt, Zahlungs- und Sicherungsweg dokumentiert, Versicherungsdeckung ab Übergabetag
-geklärt, Mängel-/Gewährleistungsfragen geregelt und ein vollständiger Dokumentenablauf.
-*(Rahmen hier gesetzt — vom User zu bestätigen, sobald die Eckpunkte im Chat geklärt sind.)*
+Hausübergabe und Pflegeabsicherung für das Zweifamilienhaus der Eltern fachlich belastbar
+vorbereiten: Pflegefinanzierung, Übergabeform (Schenkung, Wohnrecht, Ausgleich), Absicherung
+gegen Rückforderung und ein entscheidungsfähiges Grundsatzpapier für die Familie.
 
-## Bekannter Rahmen (Stand 12/2026)
+## Worum es geht (Fundstelle: Repo, nicht hier dupliziert)
 
-- Es existiert eine geschenkte Immobilie, die als zusätzliche Sicherheit für eine
-  Baufinanzierung dienen kann; Kaufabsicht ~500.000 € bei 0 € Eigenkapital.
-- Ob sich „Hausübergabe" auf die Übergabe **dieser** Immobilie bezieht, auf eine Übernahme
-  durch Dritte oder auf die Vorbereitung der eigenen Hausbesitzer-Rolle: **offen**, im Chat
-  zu klären — nicht als gegeben eintragen.
+- Leitthema ist die **Pflege der Eltern und die Übergabe des gemeinsam bewohnten
+  Zweifamilienhauses** (Osserstraße 3, Deuerling, Wertannahme 550.000 €, Stand 10/2026).
+  Alle Details, Zahlen und Quellen stehen im Repo `tabalu180/pflege-haus-prj`; hier nur der
+  Einstieg.
+- Offene Grundsatzentscheidung: **A** Eltern behalten das Haus (Testament + Vollmachten),
+  **B** WEG-Teilung + Schenkung + Pflegefonds, **C** Übergabe des ganzen Hauses mit
+  lebenslangem Wohnungsrecht, ggf. Leibrente und Ausgleich.
+- Mein früherer Eintrag hier („geschenkte Immobilie als Sicherheit für eine Baufinanzierung,
+  Kaufabsicht 500.000 €") gehört zum Hauskauf des Users und **nicht** zu diesem Projekt —
+  nicht verwechseln.
 
 ## Nächste Schritte
 
-- [ ] Übergabegegenstand benennen: welche Immobilie, welche Anteile, welcher Stichtag
-- [ ] Übergabeform festlegen: Schenkung, Kauf, vorweggenommene Erbfolge / Übergabevertrag
-- [ ] Absicherung belegen: Auflassungsvormerkung, Grundschuld, Treuhand, Zahlungsplan
-- [ ] Versicherung ab Übergabetag: Gebäude- und Haftpflichtdeckung, Übergang schriftlich
-- [ ] Steuerfolge prüfen: Schenkungsteuer-Freibeträge, Grunderwerbsteuer, Fristen
-- [ ] Bestehendes GitHub-Repository einbinden (Repo-URL und Zugriffsweg noch offen)
-- [ ] Hermes-Projekt `hausuebergabe-absicherung` als Arbeitsort bestätigen
+- [ ] Grundsatzentscheidung A / B / C voranbringen — Entscheidungsblatt ist noch nicht ausgefüllt
+- [ ] Offene Arbeitspakete aus dem Repo: Spezialisten-Check 2er-WEG, Pflegefinanzierung rechnen,
+      Checkliste Minimal-Dokumente (Testament, Vollmachten)
+- [x] Bestehendes GitHub-Repository einbinden (`tabalu180/pflege-haus-prj`)
+- [ ] Hermes-Projekt „Hausübergabe Absicherung" als Arbeitsort bestätigen
 
 ## Arbeitsort
 
-- Hermes-Projekt: `Hausübergabe Absicherung`, Ordner `/home/hermes/projects/hausuebergabe-absicherung`
-- Repository: `tabalu180/pflege-haus-prj` (privat) — noch nicht geklont; der Deploy-Key
-  (`~/.ssh/hausuebergabe_write`, Schreibrecht) muss erst in GitHub unter Settings → Deploy
-  keys hinterlegt werden. Ablauf in `README.md` im Arbeitsordner.
+- Hermes-Projekt: **Hausübergabe Absicherung**, Ordner
+  `/home/hermes/projects/hausuebergabe-absicherung`
+- Repository: `tabalu180/pflege-haus-prj` (privat), geklont unter `pflege-haus-prj/`,
+  Branch `dev` (einziger Branch), Stand `4b21228` vom 15.12.2026.
+- Zugriff: eigener Deploy-Key `~/.ssh/hausuebergabe_write` mit Schreibrecht, als lokale
+  `core.sshCommand` im Klon gesetzt; Schreibrecht per Test-Push belegt.
+- Regel im Repo: **nur auf Aufforderung committen oder pushen** — private Familien- und
+  Vermögensdaten, kein `main`-Branch. Details im `README.md` des Arbeitsordners.
 
 ## Entscheidungen
 
@@ -48,7 +54,10 @@ geklärt, Mängel-/Gewährleistungsfragen geregelt und ein vollständiger Dokume
 ## Log
 
 - 2026-12-15 — Projektnotiz angelegt; Hermes-Projekt und Arbeitsordner erstellt, Chat ins
-  Projekt verschoben. Deploy-Key erzeugt, Repo-Einbindung wartet auf die Repo-URL.
+  Projekt verschoben. Deploy-Key erzeugt und in GitHub hinterlegt, Repo geklont
+  (`dev`, `4b21228`), Schreibrecht per Test-Branch belegt und wieder entfernt. Inhalt des
+  Repos gesichtet (Input → Analyse → Output, Entscheidung A/B/C offen): Themeneinordnung
+  oben korrigiert.
 
 ## Verwandt
 
