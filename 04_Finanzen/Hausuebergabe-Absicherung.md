@@ -1,39 +1,70 @@
 ---
 type: project
 created: 2026-12-15
-tags: [finanzen, hausuebergabe, absicherung]
+tags: [finanzen, hausuebergabe, absicherung, schenkung]
 status: aktiv
 bereich: 04_Finanzen
 faellig:
 ---
 # Hausübergabe Absicherung
 
-## Ziel
+## Fokus (Stand 15.12.2026)
 
-Hausübergabe und Pflegeabsicherung für das Zweifamilienhaus der Eltern fachlich belastbar
-vorbereiten: Pflegefinanzierung, Übergabeform (Schenkung, Wohnrecht, Ausgleich), Absicherung
-gegen Rückforderung und ein entscheidungsfähiges Grundsatzpapier für die Familie.
+**Pflege-Thema gestoppt (pausiert).** Bearbeitet wird ausschließlich: **Schenkung des Hauses
+durch die Eltern an Katharina + Ausgleichszahlung an Anni** (Geschwisterausgleich).
 
-## Worum es geht (Fundstelle: Repo, nicht hier dupliziert)
+Nicht mehr im Fokus: Pflegefinanzierung, Pflegegrade, Sale & Lease Back, Teilverkauf,
+Seniorenkredit, Immobilienrente, WEG-Teilung. Bestehende Dateien dazu im Repo bleiben liegen
+und gelten nur als Historie — nichts löschen, nichts still darauf aufbauen.
 
-- Leitthema ist die **Pflege der Eltern und die Übergabe des gemeinsam bewohnten
-  Zweifamilienhauses** (Osserstraße 3, Deuerling, Wertannahme 550.000 €, Stand 10/2026).
-  Alle Details, Zahlen und Quellen stehen im Repo `tabalu180/pflege-haus-prj`; hier nur der
-  Einstieg.
-- Offene Grundsatzentscheidung: **A** Eltern behalten das Haus (Testament + Vollmachten),
-  **B** WEG-Teilung + Schenkung + Pflegefonds, **C** Übergabe des ganzen Hauses mit
-  lebenslangem Wohnungsrecht, ggf. Leibrente und Ausgleich.
-- Mein früherer Eintrag hier („geschenkte Immobilie als Sicherheit für eine Baufinanzierung,
-  Kaufabsicht 500.000 €") gehört zum Hauskauf des Users und **nicht** zu diesem Projekt —
-  nicht verwechseln.
+## Worum es geht (Fundstelle: Repo `tabalu180/pflege-haus-prj`, Branch `dev`)
 
-## Nächste Schritte
+- Zweifamilienhaus Osserstraße 3, Deuerling, Baujahr 1980, 944 m² Grundstück, 2 × 100,4 m²
+  Wohnfläche. Alleineigentümerin ist die Mutter (Familienangabe, Grundbuchauszug offen).
+- Wertannahme **550.000 €** (Marktwertindikation 500.000–625.000 €, Stand 20.10.2026, kein
+  Gutachten). Frühere Rechnungen mit 485.000 € bzw. 600.000 € sind überholt.
+- Familie bewohnt das Haus gemeinsam: Eltern in Wohnung 1, Katharina und Stefan unentgeltlich
+  in Wohnung 2.
 
-- [ ] Grundsatzentscheidung A / B / C voranbringen — Entscheidungsblatt ist noch nicht ausgefüllt
-- [ ] Offene Arbeitspakete aus dem Repo: Spezialisten-Check 2er-WEG, Pflegefinanzierung rechnen,
-      Checkliste Minimal-Dokumente (Testament, Vollmachten)
-- [x] Bestehendes GitHub-Repository einbinden (`tabalu180/pflege-haus-prj`)
-- [ ] Hermes-Projekt „Hausübergabe Absicherung" als Arbeitsort bestätigen
+## Kernfrage des neuen Fokus: welcher Betrag ist der Ausgleich?
+
+Der Ausgleich für Anni hängt an der Bemessungsgrundlage — das ist die erste zu klärende Frage,
+nicht die Nebenkosten.
+
+| Bemessung | Rechnung | Ausgleich an Anni |
+|---|---|---|
+| Hälfte des vollen Wertes | 550.000 € ÷ 2 | 275.000 € |
+| Hälfte nach Wohnrechtsabzug | (550.000 − 141.553) ÷ 2 | 204.223,50 € |
+| Pflichtteil vom vollen Wert | 25 % von 550.000 € | 137.500 € |
+| Pflichtteil nach Wohnrechtsabzug | 25 % von 408.447 € | ~102.112 € |
+
+Alle vier Werte sind Rechengrößen, keine Empfehlung. Welche Basis gilt (Vollwert, Restwert
+nach Wohnrecht, Pflichtteil statt Ausgleich), ist Rechtsfrage → Prüffrage Notar/Fachanwalt.
+
+## Offene Punkte (neu zugeschnitten)
+
+- [ ] **Ausgleichshöhe und Basis** festlegen (Tabelle oben), Notar/Fachanwalt prüfen lassen
+- [ ] **Verzichtssicherung**: Abschichtung / Pflichtteilsverzicht von Anni notariell — sonst
+      drohen später Pflichtteilsergänzung (§ 2325 BGB) und Rückforderung (§ 528 BGB, 10 Jahre)
+- [ ] **Wohnsituation der Eltern** regeln: Wohnungsrecht/Leibgeding im Grundbuch oder Mietvertrag
+      — das alte Analyseblatt vom 03.02.2026 ist hier widersprüchlich (mal Miete 1.300 €, mal
+      Wohnrecht)
+- [ ] **Herkunft des Ausgleichs**: Eigenkapital verfügbar oder Darlehen (dann Belastung des
+      geschenkten Hauses, Bankgespräch nötig)
+- [ ] **Steuerliche Folge** vorrechnen lassen: Freibetrag 400.000 € pro Kind (Katharina),
+      Schwiegerkind-Situation (Stefan, Steuerklasse II, Freibetrag 20.000 €), Schenkungsteuer
+      und Grunderwerbsteuerfrage bei der Ausgleichszahlung
+- [ ] **Alte Analyse einordnen**: `2-analysis/schenkung_erbschaft/analyse_schenkung_anni_ausgleich.md`
+      (03.02.2026) rechnet mit 420.000 € Hauswert, nennt den Ausgleich pauschal „Pflichtteil
+      105.000 €" und setzt Grunderwerbsteuer auf die Schenkung an — falsch: Grundstücks-
+      schenkungen unter Lebenden sind nach § 3 Nr. 2 GrEStG von der Grunderwerbsteuer
+      ausgenommen; bleibt die Auflage (z. B. Wohnrecht), ist deren abziehbarer Wert
+      grunderwerbsteuerpflichtig (§ 3 Nr. 2 Satz 2 GrEStG) — vor Wiederverwendung auf
+      550.000 € und den neuen Fokus neu rechnen, nicht fortschreiben
+- [ ] **Entscheidungsblatt** für die Familie als Output (die bestehende
+      `entscheidungsblatt_A_vs_B_2026-03-07.md` deckt den neuen Fokus nicht ab)
+- [ ] Fokuswechsel im Repo festhalten (nur nach Rückfrage — Repo-Regel: committen nur auf
+      Aufforderung)
 
 ## Arbeitsort
 
@@ -50,14 +81,16 @@ gegen Rückforderung und ein entscheidungsfähiges Grundsatzpapier für die Fami
 
 - 2026-12-15 — Repository-Zugriff über eigenen Deploy-Key mit Schreibrecht (nicht read-only,
   nicht Token) — Push aus dem Projekt heraus möglich.
+- 2026-12-15 — **Fokuswechsel**: Pflege gestoppt; bearbeitet wird die Schenkung der Eltern an
+  Katharina mit Ausgleichszahlung an Anni.
 
 ## Log
 
 - 2026-12-15 — Projektnotiz angelegt; Hermes-Projekt und Arbeitsordner erstellt, Chat ins
   Projekt verschoben. Deploy-Key erzeugt und in GitHub hinterlegt, Repo geklont
-  (`dev`, `4b21228`), Schreibrecht per Test-Branch belegt und wieder entfernt. Inhalt des
-  Repos gesichtet (Input → Analyse → Output, Entscheidung A/B/C offen): Themeneinordnung
-  oben korrigiert.
+  (`dev`, `4b21228`), Schreibrecht per Test-Branch belegt und wieder entfernt.
+- 2026-12-15 — Fokus auf Schenkung + Anni-Ausgleich gesetzt; Ausgleichsbasen durchgerechnet
+  (275.000 / 204.223,50 / 137.500 / ~102.112 €); Analyse vom 03.02.2026 als veraltet markiert.
 
 ## Verwandt
 
