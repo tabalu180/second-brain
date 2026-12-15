@@ -36,9 +36,9 @@ geklärt, Mängel-/Gewährleistungsfragen geregelt und ein vollständiger Dokume
 ## Arbeitsort
 
 - Hermes-Projekt: `Hausübergabe Absicherung`, Ordner `/home/hermes/projects/hausuebergabe-absicherung`
-- Repository: noch nicht verbunden — Repo-URL fehlt; Ablauf und Key-Stand in `README.md` im
-  Arbeitsordner. Zugriffsart entschieden: eigener Deploy-Key mit Schreibrecht
-  (`~/.ssh/hausuebergabe_write`, Public Key noch in GitHub einzutragen).
+- Repository: `tabalu180/pflege-haus-prj` (privat) — noch nicht geklont; der Deploy-Key
+  (`~/.ssh/hausuebergabe_write`, Schreibrecht) muss erst in GitHub unter Settings → Deploy
+  keys hinterlegt werden. Ablauf in `README.md` im Arbeitsordner.
 
 ## Entscheidungen
 
