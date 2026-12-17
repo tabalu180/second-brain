@@ -65,9 +65,25 @@ Stornostaffel PREMIUM nach AIDA-Reisebedingungen (Stand 15.07.2025) und aida.de/
 - **Einschiffungstag 21.03.:** vom Hotel nach Civitavecchia (Zug Termini → Civitavecchia, ca. 60–80 Min.). Bei individueller Anreise trägt man Verspätungen selbst – an diesem Tag lieber einen Zug früher nehmen.
 - **Check-in:** Zeitfenster steht nach der Buchung in myAIDA bzw. im AIDA-Ticket, in der Regel nachmittags. „Früher an Bord“ ist gegen Aufpreis buchbar.
 
+## Offene Klärung: Einschiffung schon am 13.03.2027
+
+Laut Optionsbestätigung beginnt die Reise am **21.03.2027**. Nach Stefans Angabe (17.12.2026) geht die Familie aber **schon am 13.03.2027 an Bord**. Das passt nur, wenn es eine **zweite, vorgeschaltete Buchung** gibt – die AIDAblu läuft in diesem Zeitraum tatsächlich passende Anschlussreisen, die am 21.03. in Civitavecchia enden:
+
+- **AIDAblu 14.–21.03.2027** (7 Nächte, „Italien & Malta"): Civitavecchia – Valletta – Sizilien/Catania – Palermo – Neapel – Olbia – Civitavecchia
+- **AIDAblu 13.–21.03.2027** (8 Nächte, „Westliches Mittelmeer", in Portalen gelistet) – genaue Route noch zu belegen
+
+Beides wäre eine **Back-to-Back-Reise**: 13.03. (oder 14.03.) einschiffen, am 21.03. in Civitavecchia bleiben und direkt in die gebuchte Woche 21.–28.03. übergehen.
+
+**Was dafür gebraucht wird:** die Buchungsbestätigung der ersten Etappe – Buchungsnummer, Schiff, Kabine, Tarif, Preis, Zahlungsziel. Wichtig zu prüfen:
+
+- **Gleiche Kabine oder Umzug?** Bei gleicher Kabine bleibt das Gepäck stehen, bei anderer Kabine muss am 21.03. gepackt und umgezogen werden.
+- **Ein durchgehender Aufenthalt oder zwei Verträge?** Zwei Buchungen bedeuten zwei Zahlungen, zwei Manifeste und getrennte Fristen; als „durchreisender Gast" gibt es am 21.03. keinen normalen Check-in.
+- **Auswirkung auf Rom:** Bei Einschiffung am 13.03. schrumpfen die Rom-Nächte von zehn auf **zwei** (11.–13.03.), das Hotelbudget fällt entsprechend.
+- **Rückflug:** bleibt 28.03.2027 (Ostersonntag), Gesamtreisedauer 11.–28.03.
+
 ## Vorprogramm Rom 11.–21.03.2027
 
-Zehn Nächte Rom vor der Kreuzfahrt – das ist ein eigener Urlaubsteil und braucht eigene Buchungen (Hotel, Eintritte, Geburtstag).
+Zehn Nächte Rom vor der Kreuzfahrt – das ist ein eigener Urlaubsteil und braucht eigene Buchungen (Hotel, Eintritte, Geburtstag). (Gilt, solange die Einschiffung am 21.03. bleibt – siehe Abschnitt darüber.)
 
 - **Hotel:** vier Personen, Familienzimmer/Suite oder zwei Doppelzimmer, möglichst Prati/Vatikan (ruhig, gute Metro-Anbindung) oder Centro Storico (alles zu Fuß, lauter). März ist Hauptsaison, Familienzimmer sind knapp → früh buchen. Richtwert 150–250 € pro Nacht → **1.500–2.500 €** für zehn Nächte.
 - **Geburtstag am 12.03.:** Theresas 16. Geburtstag, ein Freitag. Plan: Vormittag Vatikan/Petersdom, Nachmittag frei, Abend schön essen mit Tischreservierung im Voraus. Bei Bedarf Torte/kleine Überraschung vorab im Hotel oder Restaurant abstimmen.
