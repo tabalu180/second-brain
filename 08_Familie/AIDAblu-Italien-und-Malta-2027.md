@@ -20,7 +20,7 @@ Grundlage: Optionsbestätigung vom 14.01.2026 (Buchungsnummer 17228457), Reiseb�
 - **Reisepreis:** 4.090 € gesamt – 1.660 € (Katharina) + 1.660 € (Stefan) + je 385 € (Franziska, Theresa – Jugendtarif 16–24 Jahre)
 - **An-/Abreise:** individuell, **kein** AIDA-Flugpaket gebucht → Flüge und Transfers selbst organisieren
 - **Flüge:** Hinflug **Do 11.03.2027** nach Rom (MUC–FCO), Rückflug **So 28.03.2027**
-- **Vorprogramm:** 10 Nächte in Rom vom 11.03. bis zur Einschiffung am 21.03.2027; der **12.03.2027 ist der 16. Geburtstag** einer Tochter und wird in Rom verbracht
+- **Vorprogramm:** 10 Nächte in Rom vom 11.03. bis zur Einschiffung am 21.03.2027; der **12.03.2027 ist Theresas 16. Geburtstag** und wird in Rom verbracht
 
 ## Stand der Buchung
 
@@ -70,7 +70,8 @@ Stornostaffel PREMIUM nach AIDA-Reisebedingungen (Stand 15.07.2025) und aida.de/
 Zehn Nächte Rom vor der Kreuzfahrt – das ist ein eigener Urlaubsteil und braucht eigene Buchungen (Hotel, Eintritte, Geburtstag).
 
 - **Hotel:** vier Personen, Familienzimmer/Suite oder zwei Doppelzimmer, möglichst Prati/Vatikan (ruhig, gute Metro-Anbindung) oder Centro Storico (alles zu Fuß, lauter). März ist Hauptsaison, Familienzimmer sind knapp → früh buchen. Richtwert 150–250 € pro Nacht → **1.500–2.500 €** für zehn Nächte.
-- **Geburtstag am 12.03.:** Freitag. Plan: Vormittag Vatikan/Petersdom, Nachmittag frei, Abend schön essen mit Tischreservierung im Voraus. Bei Bedarf Torte/kleine Überraschung vorab im Hotel oder Restaurant abstimmen.
+- **Geburtstag am 12.03.:** Theresas 16. Geburtstag, ein Freitag. Plan: Vormittag Vatikan/Petersdom, Nachmittag frei, Abend schön essen mit Tischreservierung im Voraus. Bei Bedarf Torte/kleine Überraschung vorab im Hotel oder Restaurant abstimmen.
+- **Tarifhinweis Theresa:** Beim Einschiffen am 21.03.2027 ist sie 16 – die Buchung als Jugendliche (16–24 Jahre, 385 €) passt also. Wäre die Reise vor dem 12.03. gestartet, hätte sie als Kind gegolten; für diese Buchung ist das ohne Belang.
 - **Tagesbausteine:** Kolosseum + Forum (Zeitfenster-Ticket, Pflicht), Vatikanische Museen (früh morgens, 2–3 Std.), Pantheon/Piazza Navona, Trastevere am Abend, Villa Borghese und Galleria Borghese (Reservierung), Ostia Antica als halber Tag.
 - **Ausflüge ab Rom:** Florenz 1:30 mit dem Frecciarossa, Neapel 1:10, Orvieto 1:15 – je ein Tagesausflug, wenn die Rom-Tage sonst zu lang werden.
 - **Schule:** Die bayerischen Osterferien beginnen erst am 22.03.2027. Der 12.–19.03. ist demnach Schulzeit – für die 16-Jährige ist das eine beurlaubungspflichtige Abwesenheit, muss also vorher mit der Schule geklärt werden (Antrag auf Beurlaubung, nicht bloß Entschuldigung).
