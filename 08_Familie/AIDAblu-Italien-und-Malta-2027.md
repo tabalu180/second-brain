@@ -136,6 +136,8 @@ Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monre
 
 - 2026-12-17: Optionsbestätigung vom 14.01.2026 ausgewertet. Optionsfrist 17.01.2026 abgelaufen → Buchung verbindlich. Zahlungs- und Stornofristen nach AIDA-Reisebedingungen (Stand 15.07.2025) eingetragen, Hafenrecherche und Anreiseplan angelegt.
 
+- 2027-02-18: Zahlungserinnerung gesetzt. AIDA bietet keinen Ratenplan – es gibt nur Anzahlung (25 %) und Restzahlung.
+
 ## Verwandt
 
 - [[08_Familie]]
