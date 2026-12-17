@@ -19,6 +19,8 @@ Grundlage: Optionsbestätigung vom 14.01.2026 (Buchungsnummer 17228457), Reiseb�
 - **Tarif:** PREMIUM (Wunschkabine, einmalig kostenlose Umbuchung, Rail&Fly 2. Klasse bei Flugpaket über AIDA, Speisen in allen Restaurants außer À-la-carte, ausgewählte Getränke in den Buffet-Restaurants, Onboard-Chat, 2 Flaschen Wasser pro Tag)
 - **Reisepreis:** 4.090 € gesamt – 1.660 € (Katharina) + 1.660 € (Stefan) + je 385 € (Franziska, Theresa – Jugendtarif 16–24 Jahre)
 - **An-/Abreise:** individuell, **kein** AIDA-Flugpaket gebucht → Flüge und Transfers selbst organisieren
+- **Flüge:** Hinflug **Do 11.03.2027** nach Rom (MUC–FCO), Rückflug **So 28.03.2027**
+- **Vorprogramm:** 10 Nächte in Rom vom 11.03. bis zur Einschiffung am 21.03.2027; der **12.03.2027 ist der 16. Geburtstag** einer Tochter und wird in Rom verbracht
 
 ## Stand der Buchung
 
@@ -55,12 +57,25 @@ Stornostaffel PREMIUM nach AIDA-Reisebedingungen (Stand 15.07.2025) und aida.de/
 
 ## Anreise nach Rom / Civitavecchia
 
-- **Flüge:** München (MUC) → Rom Fiumicino (FCO), nonstop ca. 1:25 h. Hinflug **So 21.03.2027 früh**, Rückflug **So 28.03.2027 abends**.
-- **Terminlage ist teuer:** Osterferien Bayern 22.03.–02.04.2027, Ostersonntag ist der **28.03.2027** – also genau der Ausschiffungs- und Rückflugtag. Flüge früh buchen, Preise in der Osterwoche liegen deutlich über dem üblichen Nonstop-Niveau (regulär ab ca. 60–100 € Return, in den Ferien entsprechend höher).
+- **Flüge:** München (MUC) → Rom Fiumicino (FCO), nonstop ca. 1:25 h. Hinflug **Do 11.03.2027**, Rückflug **So 28.03.2027**. Abflug in 84 Tagen – Flüge kurzfristig nicht mehr günstiger, sondern nur noch teurer.
+- **Terminlage:** Hinflug am 11.03. liegt **vor** den bayerischen Osterferien (ab 22.03.2027) und ist damit deutlich günstiger als der Ferienbeginn. Der **Rückflug am Ostersonntag 28.03.2027** fällt dagegen in die teuerste Woche – für den Rückflug lohnt frühe Buchung, der Hinflug kann einige Wochen später folgen, wenn das Hotel steht.
 - **FCO → Rom:** Leonardo Express nach Roma Termini, 32 Min., ca. 14 € p. P.; alternativ Taxi/Shuttle.
 - **Rom → Civitavecchia:** Regionalzug Termini → Civitavecchia, ca. 60–80 Min., ca. 5 € p. P.; Civitavecchia Express (schneller, saisonal); vom Bahnhof Civitavecchia zum Terminal Shuttlebus oder zu Fuß ca. 20–25 Min. Alternativ Direktbus FCO → Civitavecchia.
-- **Variante mit Vorabend:** Samstag 20.03. nach Rom oder direkt nach Civitavecchia, eine Nacht Hotel, Sonntag entspannt zum Check-in. Kostet ca. 150–250 € für zwei Zimmer, senkt aber das Risiko eines verpassten Check-ins deutlich – bei individueller Anreise trägt man Verspätungen selbst.
+- **Anreisetag 11.03.:** FCO → Hotel in Rom, Leonardo Express bis Termini (32 Min., ca. 14 € p. P.) oder Taxi/Fahrservice für vier Personen mit Gepäck (ca. 50–60 € gesamt).
+- **Einschiffungstag 21.03.:** vom Hotel nach Civitavecchia (Zug Termini → Civitavecchia, ca. 60–80 Min.). Bei individueller Anreise trägt man Verspätungen selbst – an diesem Tag lieber einen Zug früher nehmen.
 - **Check-in:** Zeitfenster steht nach der Buchung in myAIDA bzw. im AIDA-Ticket, in der Regel nachmittags. „Früher an Bord“ ist gegen Aufpreis buchbar.
+
+## Vorprogramm Rom 11.–21.03.2027
+
+Zehn Nächte Rom vor der Kreuzfahrt – das ist ein eigener Urlaubsteil und braucht eigene Buchungen (Hotel, Eintritte, Geburtstag).
+
+- **Hotel:** vier Personen, Familienzimmer/Suite oder zwei Doppelzimmer, möglichst Prati/Vatikan (ruhig, gute Metro-Anbindung) oder Centro Storico (alles zu Fuß, lauter). März ist Hauptsaison, Familienzimmer sind knapp → früh buchen. Richtwert 150–250 € pro Nacht → **1.500–2.500 €** für zehn Nächte.
+- **Geburtstag am 12.03.:** Freitag. Plan: Vormittag Vatikan/Petersdom, Nachmittag frei, Abend schön essen mit Tischreservierung im Voraus. Bei Bedarf Torte/kleine Überraschung vorab im Hotel oder Restaurant abstimmen.
+- **Tagesbausteine:** Kolosseum + Forum (Zeitfenster-Ticket, Pflicht), Vatikanische Museen (früh morgens, 2–3 Std.), Pantheon/Piazza Navona, Trastevere am Abend, Villa Borghese und Galleria Borghese (Reservierung), Ostia Antica als halber Tag.
+- **Ausflüge ab Rom:** Florenz 1:30 mit dem Frecciarossa, Neapel 1:10, Orvieto 1:15 – je ein Tagesausflug, wenn die Rom-Tage sonst zu lang werden.
+- **Schule:** Die bayerischen Osterferien beginnen erst am 22.03.2027. Der 12.–19.03. ist demnach Schulzeit – für die 16-Jährige ist das eine beurlaubungspflichtige Abwesenheit, muss also vorher mit der Schule geklärt werden (Antrag auf Beurlaubung, nicht bloß Entschuldigung).
+- **Gepäck:** Koffer für zehn Tage Rom plus sieben Tage Schiff – Waschservice an Bord einplanen oder Gepäck für die Rom-Tage im Hotel lagern.
+
 
 ## Hafenplanung
 
@@ -109,8 +124,10 @@ Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monre
 | Posten | Schätzung |
 |---|---|
 | Kreuzfahrt (verbindlich) | 4.090 € |
-| Flüge 4 Personen MUC–FCO in der Osterwoche | 600–900 € |
-| Transfers FCO/Rom/Civitavecchia (hin und zurück) | 120–200 € |
+| Hotel Rom, 10 Nächte, 4 Personen | 1.500–2.500 € |
+| Flüge 4 Personen MUC–FCO (11.03. hin, 28.03. Ostersonntag zurück) | 600–900 € |
+| Transfers FCO/Rom/Civitavecchia | 150–250 € |
+| Rom-Verpflegung, Eintritte, Geburtstagsessen | 800–1.200 € |
 | Ausflüge (Mix aus AIDA und eigenständig) | 300–500 € |
 | Getränkepaket / Bordrechnung (4 Personen, 7 Tage) | offen – in myAIDA prüfen |
 | Reiserücktritt + Auslandskrankenversicherung | ca. 4–5 % des Reisepreises bzw. ca. 10–20 € p. P. |
@@ -119,8 +136,11 @@ Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monre
 
 - [ ] Buchungsbestätigung vom 18.01.2026 und Anzahlungsabbuchung (1.022,50 €) verifizieren
 - [ ] Gültigkeit der Ausweise für alle vier prüfen (mind. bis 28.09.2027)
-- [ ] Flüge MUC–FCO für 21.03. und 28.03.2027 buchen (Osterwoche, früh buchen)
-- [ ] Entscheiden: Direktanreise am 21.03. oder Vorabend-Hotel am 20.03.
+- [ ] Flüge MUC–FCO buchen: Hinflug **11.03.2027**, Rückflug **28.03.2027** (Ostersonntag – zuerst buchen)
+- [ ] Hotel in Rom für 10 Nächte buchen, 11.–21.03.2027, vier Personen
+- [ ] Geburtstag 12.03.2027 planen (Tisch reservieren, Vormittag Vatikan)
+- [ ] Beurlaubung für die 16-Jährige mit der Schule klären (12.–19.03.2027 ist Schulzeit)
+- [ ] Eintritte mit Zeitfenster reservieren: Kolosseum/Forum, Vatikanische Museen
 - [ ] Schiffsmanifest in myAIDA für alle vier ausfüllen (Pflicht)
 - [ ] Reiserücktritts- und Auslandskrankenversicherung prüfen/abschließen
 - [ ] Restzahlung 3.067,50 € bis 19.02.2027 kontrollieren
@@ -135,8 +155,8 @@ Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monre
 ## Log
 
 - 2026-12-17: Optionsbestätigung vom 14.01.2026 ausgewertet. Optionsfrist 17.01.2026 abgelaufen → Buchung verbindlich. Zahlungs- und Stornofristen nach AIDA-Reisebedingungen (Stand 15.07.2025) eingetragen, Hafenrecherche und Anreiseplan angelegt.
-
-- 2027-02-18: Zahlungserinnerung gesetzt. AIDA bietet keinen Ratenplan – es gibt nur Anzahlung (25 %) und Restzahlung.
+- 2026-12-17: Erinnerungen angelegt – 10.01.2027 Vorbereitung, 12.02.2027 Fristhinweis (Zahlung + Umbuchung), 15.02.2027 Konto decken für die Restzahlung, 07.03.2027 Reisecheck. AIDA bietet keinen Ratenplan – nur Anzahlung (25 %) und Restzahlung.
+- 2026-12-17: Planung erweitert – Flug **11.03.2027** statt 21.03., zehn Nächte Rom vor der Kreuzfahrt, 12.03.2027 als 16. Geburtstag. Abschnitt „Vorprogramm Rom" ergänzt, Budget und offene Punkte angepasst (Hotel, Eintritte, Beurlaubung Schule).
 
 ## Verwandt
 
