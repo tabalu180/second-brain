@@ -65,23 +65,9 @@ Stornostaffel PREMIUM nach AIDA-Reisebedingungen (Stand 15.07.2025) und aida.de/
 - **Einschiffungstag 21.03.:** vom Hotel nach Civitavecchia (Zug Termini → Civitavecchia, ca. 60–80 Min.). Bei individueller Anreise trägt man Verspätungen selbst – an diesem Tag lieber einen Zug früher nehmen.
 - **Check-in:** Zeitfenster steht nach der Buchung in myAIDA bzw. im AIDA-Ticket, in der Regel nachmittags. „Früher an Bord“ ist gegen Aufpreis buchbar.
 
-## Offene Klärung: Einschiffung schon am 13.03.2027
+## Stand nach Rückfrage (17.12.2026)
 
-Laut Optionsbestätigung beginnt die Reise am **21.03.2027**. Nach Stefans Angabe (17.12.2026) geht die Familie aber **schon am 13.03.2027 an Bord**.
-
-Das PDF wurde am 17.12.2026 noch einmal vollständig geprüft (8 Seiten, alle Textebenen ausgelesen): Es enthält **nur** die Reise 21.–28.03.2027 mit der Tagesroute Civitavecchia – Seetag – Valletta – Syrakus – Palermo – Neapel – Olbia – Civitavecchia. Eine Einschiffung am 13.03. oder eine zweite Etappe ist darin nicht enthalten. Der Widerspruch bleibt also offen, bis eine zweite Buchungsbestätigung vorliegt.
-
-- **AIDAblu 14.–21.03.2027** (7 Nächte, „Italien & Malta"): Civitavecchia – Valletta – Sizilien/Catania – Palermo – Neapel – Olbia – Civitavecchia (recherchiert, nicht gebucht)
-- **AIDAblu 13.–21.03.2027** (8 Nächte, „Westliches Mittelmeer", in Portalen gelistet) – genaue Route noch zu belegen
-
-Beides wäre eine **Back-to-Back-Reise**: 13.03. (oder 14.03.) einschiffen, am 21.03. in Civitavecchia bleiben und direkt in die gebuchte Woche 21.–28.03. übergehen.
-
-**Was dafür gebraucht wird:** die Buchungsbestätigung der ersten Etappe – Buchungsnummer, Schiff, Kabine, Tarif, Preis, Zahlungsziel. Wichtig zu prüfen:
-
-- **Gleiche Kabine oder Umzug?** Bei gleicher Kabine bleibt das Gepäck stehen, bei anderer Kabine muss am 21.03. gepackt und umgezogen werden.
-- **Ein durchgehender Aufenthalt oder zwei Verträge?** Zwei Buchungen bedeuten zwei Zahlungen, zwei Manifeste und getrennte Fristen; als „durchreisender Gast" gibt es am 21.03. keinen normalen Check-in.
-- **Auswirkung auf Rom:** Bei Einschiffung am 13.03. schrumpfen die Rom-Nächte von zehn auf **zwei** (11.–13.03.), das Hotelbudget fällt entsprechend.
-- **Rückflug:** bleibt 28.03.2027 (Ostersonntag), Gesamtreisedauer 11.–28.03.
+Die Angabe „Einschiffung am 13.03.2027" war ein Versehen. **Maßgeblich sind die Daten der Optionsbestätigung:** Einschiffung **So 21.03.2027** in Civitavecchia, Ausschiffung **So 28.03.2027**, 7 Nächte, Kabine 8259. Route: Civitavecchia – Seetag – Valletta – Syrakus – Palermo – Neapel – Olbia – Civitavecchia. Damit bleibt es bei zehn Nächten Rom (11.–21.03.) und beim Rückflug am Ostersonntag.
 
 ## Vorprogramm Rom 11.–21.03.2027
 
