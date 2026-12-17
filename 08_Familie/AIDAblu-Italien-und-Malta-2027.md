@@ -84,45 +84,82 @@ Zehn Nächte Rom vor der Kreuzfahrt – das ist ein eigener Urlaubsteil und brau
 
 ## Hafenplanung
 
-Liegezeiten stehen noch nicht fest – sie kommen mit der Buchungsbestätigung bzw. in myAIDA. Die folgenden Zeiten sind Erfahrungswerte und müssen gegen die echten Liegezeiten geprüft werden. Für jeden Hafen gilt: Rückkehr mindestens 45–60 Min. vor „alle an Bord“.
+Liegezeiten stehen noch nicht fest – sie kommen mit der Buchungsbestätigung bzw. in myAIDA. Die Uhrzeiten unten sind **Erfahrungswerte**, an denen sich der Tagesrhythmus orientiert; sobald die echten Liegezeiten da sind, werden sie darübergelegt. Grundregel für alle Häfen: Rückkehr **45–60 Min. vor „alle an Bord"**, und bei eigener Anreise keine Ausflüge mit knapper Rückfahrt ohne Puffer.
 
-**21.03. Rom/Civitavecchia** – Einschiffung. Kein Landausflug; Termin ist Anreisetag.
+Eintrittspreise Stand 2026, vor der Reise prüfen. **Wichtig für Theresa:** In Italien ist der Eintritt in staatliche archäologische Stätten für **unter 18-Jährige frei** (Ausweis mitnehmen) – Neapolis, Pompeji und Herculaneum kosten für sie also nichts.
 
-**22.03. Erholung auf See** – Seetag. Bordprogramm, Spa, Kinder-/Teens-Angebot; guter Tag für Ausflugsbuchungen und Restaurantreservierung.
+### So 21.03. Rom/Civitavecchia – Einschiffung
+Kein Landausflug. Vom Hotel in Rom mit dem Zug nach Civitavecchia (Termini → Civitavecchia, 60–80 Min.), dann Shuttle oder 20–25 Min. zu Fuß zum Terminal. Check-in-Fenster aus myAIDA; Koffer abgeben, danach an Deck zum Auslaufen.
 
-**23.03. Valletta, Malta** (typisch 08:00–20:00)
-- Terminal an der Pinto Wharf unterhalb der Bastionen. **Barrakka-Lift** bringt in unter einer Minute in die Oberstadt (Upper Barrakka Gardens), zu Fuß 15–20 Min. serpentinenartig bergauf.
-- Zu Fuß machbar: St. John's Co-Cathedral (Caravaggio), Großmeisterpalast, Republic Street. Fähre zu den Three Cities (Birgu) in 8–12 Min.
-- Für Kinder/Teens attraktiv: Malta 5D oder die Bootstour durch den Grand Harbour.
+### Mo 22.03. Seetag
+Bordprogramm, Spa, Teens-Angebot. Praktisch: heute die AIDA-Ausflüge in myAIDA final buchen (falls nicht vorher), Restaurant für Theresas Geburtstagsnachfeier oder ein Spezialitätenrestaurant reservieren, Bordrechnung/Kabine einrichten.
 
-**24.03. Syrakus, Sizilien**
-- Liegeplatz Porto Grande, von dort **10 Min. topfeben** über die Brücke nach Ortigia – einer der besten Spazierhäfen im Mittelmeer. Bei Reede-Liegeplätzen Tenderboot.
-- Ortigia: Piazza Duomo (Kathedrale mit antiken griechischen Säulen, ca. 2 €), Fonte Aretusa, Ortigia-Markt (Mo–Sa bis ca. 13:30).
-- Archäologiepark Neapolis (griechisches Theater, Ohr des Dionysios) ca. 25 Min. zu Fuß bzw. Shuttle, ca. 17 €.
-- Ausflugsalternative: Noto (Barockstadt), 35 Min. mit dem Zug.
+### Di 23.03. Valletta, Malta (Erfahrungswert 08:00–20:00)
+Alles zu Fuß, kein Ausflug nötig – der entspannteste Hafen der Route.
 
-**25.03. Palermo, Sizilien**
-- Terminal Stazione Marittima direkt an der Altstadt, Zentrum ab ca. 100 m hinter dem Hafenausgang. Teatro Massimo ca. 1,6 km, Quattro Canti ca. 2,3 km, Kathedrale ca. 2,5 km.
-- Zu Fuß gut machbar: Quattro Canti, Ballarò-Markt, Kathedrale, Palazzo dei Normanni.
-- Ausflugsalternativen: **Monreale** (Dom mit Goldmosaiken, ca. 20–30 Min. Fahrt) oder Mondello (Strand). Cefalù ist mit ca. 70 km eine Ganztagestour.
+- **08:30** von Bord, **Barrakka-Lift** (unter 1 Min.) hinauf zu den Upper Barrakka Gardens, Blick über den Grand Harbour auf die Three Cities.
+- **09:15** **St. John's Co-Cathedral** – 15 € Erwachsene, Mo–Sa 9:00–16:45 (letzter Einlass 16:00), sonntags geschlossen; Caravaggios „Enthauptung Johannes des Täufers", 60–75 Min.
+- **11:00** Republic Street, Großmeisterpalast (Innenhof frei zugänglich), Kaffee in einer der Barockgassen.
+- **12:30** Mittagessen in Valletta.
+- **14:00** Fähre über den Grand Harbour nach **Birgu/Vittoriosa** (8–12 Min., Ticket am Steg) – Vittoriosa Waterfront, Fort St. Angelo von außen, ruhige Gassen, kaum Kreuzfahrtpublikum.
+- **16:30** zurück nach Valletta, **17:45** an Bord. Puffer reichlich.
+- **Wenn die Liegezeit kurz ist:** nur Valletta zu Fuß, St. John's plus Barrakka-Gardens, keine Fähre.
+- **Mdina** (mittelalterliche Festungsstadt) ist per Bus machbar, aber 40–60 Min. pro Strecke – nur bei langer Liegezeit und wenn Valletta links liegen bleiben darf.
 
-**26.03. Neapel**
-- Schiff liegt an der Stazione Marittima am Molo Angioino, Altstadt und Piazza Municipio zu Fuß.
-- **Pompeji auf eigene Faust:** Metro Line 1 Municipio → Garibaldi (3 Stationen, 15 Min.), dann Circumvesuviana nach Pompei Scavi, 36 Min., ca. 3,30 € – insgesamt ca. 1 Std. 15 Min. pro Strecke. Realistisch ca. 2,5 Std. vor Ort, Rückfahrt spätestens 2,5 Std. vor „alle an Bord“.
-- **Herculaneum** ist die entspanntere Alternative bei kürzerer Liegezeit (näher, kompakter, 2–3 Std. reichen).
-- Bleibt der Tag kurz: Spaccanapoli, Cappella Sansevero, Castel Nuovo. AIDA-Ausflug Pompeji ist teurer, dafür ohne Umstiegsrisiko.
+### Mi 24.03. Syrakus, Sizilien
+Liegeplatz Porto Grande, **10 Min. topfeben** über die Brücke nach Ortigia. Bei Reede-Liegeplatz Tenderboot einplanen (kostet 20–30 Min. Zeit).
 
-**27.03. Olbia, Sardinien** (typisch 09:00–17:00)
-- Kai Isola Bianca, ca. 2,5 km vom Zentrum: Shuttle (kostenpflichtig) 10–15 Min., Taxi 10 Min., zu Fuß 30–40 Min.
-- Innerstädtisch: Basilica di San Simplicio, Archäologiemuseum mit den römischen Wracks.
-- **Costa Smeralda / Porto Cervo** (32 km): Mietwagen die vernünftigste Wahl, Busse fahren selten, Taxi teuer. Strand statt Porto Cervo: Pittulongu, ca. 15 Min. mit dem Taxi – bei 17:00 Ablegen gut machbar.
-- Bei vier Personen: Mietwagen ab Hafen (vorab buchen) ist günstiger als vier AIDA-Ausflugtickets.
+- **08:30** **Ortigia-Markt** (Mo–Sa bis ca. 13:30) – Frühstück, Cannoli, Panini bei den bekannten Ständen.
+- **09:45** Piazza Duomo mit der Kathedrale (ca. 2 €) – barocke Fassade um antike Athene-Tempelsäulen; drei Minuten weiter die Fonte Aretusa mit Papyrus.
+- **11:00** Spaziergang über die Uferpromenade zum Castello Maniace (von außen), danach Mittagessen am Wasser.
+- **13:30** zu Fuß oder mit Shuttle (ca. 2 €) zum **Archäologiepark Neapolis** – 14 € Erwachsene, unter 18 frei, im März bis 17:00 geöffnet; griechisches Theater und „Ohr des Dionysios", 1,5–2 Std.
+- **16:15** zurück, **16:45** an Bord.
+- **Alternative bei langer Liegezeit:** statt Neapolis mit dem Zug nach **Noto** (35 Min.) – Barockstadt, aber dann kein Neapolis.
 
-**28.03. Rom/Civitavecchia** – Ausschiffung, Rücktransfer zum Flughafen. Bei Rückflug am Abend bleibt Zeit für einen Abstecher, Gepäck aber vorher klären (Terminal-Gepäckservice).
+### Do 25.03. Palermo, Sizilien
+Terminal Stazione Marittima direkt an der Altstadt, Zentrum ab ca. 100 m. Zwei Varianten, die sich gut kombinieren lassen:
+
+- **Vormittag Monreale:** **Bus 389** ab Piazza Indipendenza (neben dem Normannenpalast), ca. alle 40 Min., Fahrt 20–30 Min. **Dom** mit den Goldmosaiken 6 €, **Kreuzgang** 8 €, **Kombiticket 12 €** – Kreuzgang online über CoopCulture, weil der Einlass begrenzt ist. Dom Mo–Sa 9–13 und 14–17 Uhr. Inkl. Rückfahrt 2,5–3 Std.
+- **Nachmittag Palermo zu Fuß:** Quattro Canti, Kathedrale, Ballarò-Markt (vormittags am besten, hält bis in den frühen Nachmittag), Palazzo dei Normanni mit **Cappella Palatina** (Eintritt prüfen, Zeitfenster sinnvoll).
+- **Reihenfolge-Empfehlung:** 08:45 Bus nach Monreale, 12:30 zurück, Mittag in Palermo, danach Stadtrundgang bis 17:00 an Bord.
+- **Wenn die Liegezeit kurz ist:** Monreale streichen, dafür Cappella Palatina und Quattro Canti in Ruhe.
+- **Für Strand:** Mondello per Bus, ca. 30 Min. – im März aber nur bei schönem Wetter sinnvoll.
+
+### Fr 26.03. Neapel
+Schiff an der Stazione Marittima am Molo Angioino, Piazza Municipio zu Fuß. Drei Varianten – hier entscheidet die Liegezeit.
+
+**A) Pompeji auf eigene Faust** (der Klassiker)
+- **08:45** von Bord, Metro Line 1 Municipio → Garibaldi (3 Stationen, 15 Min., 1,50 €), dann **Circumvesuviana** nach Pompei Scavi (36 Min., 3,30 €), Ankunft ca. 09:45.
+- **Eintritt 20 €** (Express-Ticket, Stand 2026; für 2027 ist eine Preisanpassung angekündigt – vorher prüfen), online über Vivaticket, Theresa unter 18 frei.
+- 2,5–3 Std. vor Ort, **Rückfahrt spätestens 2,5 Std. vor „alle an Bord"** – die Circumvesuviana fährt alle 30 Min. und ist oft voll.
+- Mit AIDA-Ausflug statt eigener Anreise: teurer, aber Rückkehrgarantie – bei dieser Distanz die Überlegung wert.
+
+**B) Herculaneum** (die entspanntere Wahl)
+- Circumvesuviana nach Ercolano Scavi, ca. 20 Min.; **16 €**, EU 18–25 Jahre 2 €, unter 18 frei; im März bis 19:30 geöffnet, letzter Einlass 18:00.
+- 1,5–2 Std. reichen, die Stadt ist kompakt und besser erhalten als Pompeji. Danach bleibt Zeit für Neapel selbst.
+
+**C) Neapel ohne Ausflug**
+Spaccanapoli, Cappella Sansevero (Cristo Velato), Castel Nuovo, Pizza an der Via dei Tribunali. Bei kurzer Liegezeit die vernünftigste Variante.
+
+**Empfehlung:** Herculaneum plus Altstadt am Nachmittag – Pompeji ist mit vier Personen und unbekannter Liegezeit der zeitkritischere Plan.
+
+### Sa 27.03. Olbia, Sardinien (Erfahrungswert 09:00–17:00)
+Kai Isola Bianca, 2,5 km vom Zentrum: Shuttle 10–15 Min. (kostenpflichtig), Taxi 10 Min., zu Fuß 30–40 Min. an der Hafenstraße.
+
+- **Variante A – Costa Smeralda mit Mietwagen** (32 km, 40 Min. bis Porto Cervo): Mietwagen am Terminal oder Flughafen **vorab buchen**, bei vier Personen deutlich günstiger als vier AIDA-Tickets. Route: Porto Rotondo – Porto Cervo – Baja Sardinia, Rückgabe bis 16:00.
+- **Variante B – Strand Pittulongu:** 15 Min. mit dem Taxi, flacher Sandstrand, bei 17:00 Ablegen gut machbar. Wasser im März ca. 14–15 °C – eher Spaziergang als Baden.
+- **Variante C – Olbia selbst:** Basilica di San Simplicio und das Archäologiemuseum mit den römischen Wracks – zwei Stunden, danach Kaffee in der Corso Umberto.
+- **Empfehlung:** Mietwagen (Variante A), weil die Insel sonst hinter dem Industriekai verborgen bleibt; ohne Mietwagen Variante B.
+
+### So 28.03. Rom/Civitavecchia – Ausschiffung
+Früh von Bord, Zug nach Rom oder Direktbus zum Flughafen FCO. Bei Rückflug am Abend: Gepäck am Terminal abgeben oder Schließfach Roma Termini, dann drei bis vier Stunden Rom. Wegen Ostersonntag an diesem Tag **keine knappen Umstiege** planen – volle Züge, volle Autobahnen.
 
 ## Ausflugsstrategie
 
-Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monreale, Pompeji/Herculaneum, Costa Smeralda), alles andere auf eigene Faust – bei vier Personen spart das pro Hafen schnell 100–200 €. AIDA-Ausflüge sind buchbar über myAIDA; bei Ausflügen mit knapper Rückfahrt (Pompeji, Costa Smeralda) ist der AIDA-Ausflug die Versicherung gegen verspätete Rückkehr.
+- **Eigenständig:** Valletta, Syrakus, Palermo mit Monreale (Bus 389), Olbia mit Mietwagen. Überall kurze Wege, häufige Verbindungen, Preise weit unter den AIDA-Tickets.
+- **Über AIDA nur bei Pompeji** – dort ist der Preis die Rückkehrgarantie, und die Circumvesuviana ist der Schwachpunkt des Tages.
+- **Pauschal gilt:** AIDA-Ausflug = Preis für Rückkehrgarantie, eigenständig = günstiger und flexibler. Bei vier Personen liegt die Ersparnis über die Woche bei mehreren hundert Euro.
+
 
 ## Budget (Schätzung, Ist-Werte nachtragen)
 
@@ -134,6 +171,7 @@ Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monre
 | Transfers FCO/Rom/Civitavecchia | 150–250 € |
 | Rom-Verpflegung, Eintritte, Geburtstagsessen | 800–1.200 € |
 | Ausflüge (Mix aus AIDA und eigenständig) | 300–500 € |
+| Hafenausgaben (Eintritte, Züge, Fähren, Mietwagen Olbia) für vier Personen | 250–350 € |
 | Getränkepaket / Bordrechnung (4 Personen, 7 Tage) | offen – in myAIDA prüfen |
 | Reiserücktritt + Auslandskrankenversicherung | ca. 4–5 % des Reisepreises bzw. ca. 10–20 € p. P. |
 
@@ -162,6 +200,8 @@ Grundsatz: Zwei bis drei AIDA-Ausflüge für die Ziele mit weiter Anfahrt (Monre
 - 2026-12-17: Optionsbestätigung vom 14.01.2026 ausgewertet. Optionsfrist 17.01.2026 abgelaufen → Buchung verbindlich. Zahlungs- und Stornofristen nach AIDA-Reisebedingungen (Stand 15.07.2025) eingetragen, Hafenrecherche und Anreiseplan angelegt.
 - 2026-12-17: Erinnerungen angelegt – 10.01.2027 Vorbereitung, 12.02.2027 Fristhinweis (Zahlung + Umbuchung), 15.02.2027 Konto decken für die Restzahlung, 07.03.2027 Reisecheck. AIDA bietet keinen Ratenplan – nur Anzahlung (25 %) und Restzahlung.
 - 2026-12-17: Planung erweitert – Flug **11.03.2027** statt 21.03., zehn Nächte Rom vor der Kreuzfahrt, 12.03.2027 als 16. Geburtstag. Abschnitt „Vorprogramm Rom" ergänzt, Budget und offene Punkte angepasst (Hotel, Eintritte, Beurlaubung Schule).
+- 2026-12-17: Klärung – PDF-Daten sind maßgeblich, Einschiffung 21.03.2027 (Angabe „13.03." war ein Versehen).
+- 2026-12-17: Hafenplan Tag für Tag ausgearbeitet (Uhrzeiten, Eintrittspreise Stand 2026, Alternativen bei kurzer Liegezeit). Empfehlung: Pompeji über AIDA, alles andere eigenständig; Olbia mit Mietwagen.
 
 ## Verwandt
 
