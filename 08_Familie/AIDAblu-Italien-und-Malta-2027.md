@@ -154,6 +154,57 @@ Kai Isola Bianca, 2,5 km vom Zentrum: Shuttle 10–15 Min. (kostenpflichtig), Ta
 ### So 28.03. Rom/Civitavecchia – Ausschiffung
 Früh von Bord, Zug nach Rom oder Direktbus zum Flughafen FCO. Bei Rückflug am Abend: Gepäck am Terminal abgeben oder Schließfach Roma Termini, dann drei bis vier Stunden Rom. Wegen Ostersonntag an diesem Tag **keine knappen Umstiege** planen – volle Züge, volle Autobahnen.
 
+## GetYourGuide-Optionen je Hafen (Stand 17.12.2026)
+
+Preise sind „ab"-Preise pro Person (Gruppenangebote gekennzeichnet), in Euro, aus den GetYourGuide-Städtelisten gezogen. Für die Reisetage 23.–27.03.2027 muss die Verfügbarkeit beim Buchen im Kalender geprüft werden – die Liste zeigt, **was es gibt**, nicht was am Tag garantiert frei ist.
+
+**Valletta (23.03.)**
+- Three Fortified Cities Tour inkl. Bootsfahrt – 4 Std., ab 40 €, 4,5 (3.300) · Abholung, startet St. Paul's Bay
+- Cruise Around Malta's Harbours & Creeks – 1,5 Std., ab 20 €, 4,6 (3.217)
+- Grand Master's Palace: Eintritt + Audioguide, ohne Anstehen – ab 32–35 €
+- Valletta 3-Stunden-Stadtführung – ab 22 €, 4,8 (2.972)
+- Street Food Tour mit Einheimischem – 3 Std., ab 59–65 €
+- Kloster & Geheimer Garten, Eintritt – ab 8 €
+- Highlights Malta & Mdina Ganztag mit Mittagessen – 8 Std., ab 69 € (kollidiert mit Valletta zu Fuß)
+
+**Syrakus (24.03.)**
+- Führung Neapolis & Griechisches Theater, ohne Anstehen – 2 Std., ab 30 €, 4,6
+- Ortigia & Meereshöhlen Bootstour – 1–1,5 Std., ab 20–25 €, 4,7 (3.204)
+- Bootstour Kapitän Mirko mit Schnorcheln – 1,5 Std., ab 30 €, 4,7 (1.155)
+- Tuk-Tuk-Tour Syrakus & Ortigia – 2–8 Std., ab 119 € **pro Gruppe bis 4 Personen**, 4,9
+- Rikscha Ortigia – 1–3 Std., ab 72 € pro Gruppe
+- Street-Food-Rundgang Ortigia – 3 Std., ab 62 €, 4,9
+- Ortigia im Halb-U-Boot – 75 Min., ab 35 €
+
+**Palermo (25.03.)**
+- „No Mafia" Walking Tour – 3 Std., ab 34 €, 4,7 (3.626)
+- Street-Food-Walking-Tour – 2,5 Std., ab 44–49 €, 4,8
+- Cappella Palatina & Palazzo dei Normanni, Führung – 2 Std., ab 39 €
+- Palazzo dei Normanni + Cappella Palatina, Führung mit Eintritt – ab 47 €
+- Monreale & Cefalù Halbtagestour – 6 Std., ab 60 €, 4,3 (1.799)
+- Monreale, Katakomben & Mondello mit Verpflegung – 5 Std., ab 85 €
+- Hop-on/Hop-off 24 Std. – ab 15 €
+
+**Neapel (26.03.)**
+- **Herculaneum: Skip-the-Line mit Archäologen** – ab 45–55 €, 4,8 (4.478)
+- **Landausflug nach Pompeji für Kreuzfahrtgäste mit Guide** – 5 Std., ab 75–94 € (Rückkehrgarantie-Format)
+- Ab Neapel: Pompeji Fast-Track mit Guide – 3,5 Std., ab 57–70 €
+- Pompeji + Vesuv mit Pizza – 3,5–8 Std., ab 56–75 €
+- Pompeji + Herculaneum Archäologentour – 7 Std., ab 119–140 €
+- Vesuv-Tour mit Ticket – 4 Std., ab 41 €
+- Cappella Sansevero „Verschleierter Christus" – ab 20–33 €
+- Neapel Underground – 1,5–2 Std., ab 18 €
+- Pizza-/Tiramisu-Kochkurs – ab 14–28 €
+
+**Olbia (27.03.)**
+- Tavolara Bootstour mit Schnorcheln – 4 Std., ab 65 €, 4,9 (1.297) · **Start Porto San Paolo, ca. 20 km vom Kai**
+- Tavolara & Molara Bootstour – 4 Std., ab 80 €
+- Delfinbeobachtung ab Olbia – 2 Std., ab 39 €; im Schlauchboot 1,5–2 Std., ab 35 €
+- Costa Smeralda Quad-Tour – 3,5 Std., ab 220 € **pro Gruppe bis 2 Personen**
+- Katamaran Tavolara mit Mittagessen – 7,5 Std. (zu lang für diesen Hafen)
+
+**Bewertung:** Sinnvoll sind vor allem Herculaneum/Pompeji in Neapel (Guide schlägt Audioguide deutlich) und die Bootstour in Syrakus. In Valletta, Palermo und Olbia ist GetYourGuide meist teurer als der eigene Weg – Palermo/Monreale per Bus 389, Olbia per Mietwagen. Bei Olbia gilt: Tavolara-Bootstouren starten in **Porto San Paolo**, rund 20 km entfernt – bei 17:00 Ablegen nur mit Puffer oder als AIDA-Ausflug.
+
 ## Ausflugsstrategie
 
 - **Eigenständig:** Valletta, Syrakus, Palermo mit Monreale (Bus 389), Olbia mit Mietwagen. Überall kurze Wege, häufige Verbindungen, Preise weit unter den AIDA-Tickets.
