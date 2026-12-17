@@ -67,9 +67,11 @@ Stornostaffel PREMIUM nach AIDA-Reisebedingungen (Stand 15.07.2025) und aida.de/
 
 ## Offene Klärung: Einschiffung schon am 13.03.2027
 
-Laut Optionsbestätigung beginnt die Reise am **21.03.2027**. Nach Stefans Angabe (17.12.2026) geht die Familie aber **schon am 13.03.2027 an Bord**. Das passt nur, wenn es eine **zweite, vorgeschaltete Buchung** gibt – die AIDAblu läuft in diesem Zeitraum tatsächlich passende Anschlussreisen, die am 21.03. in Civitavecchia enden:
+Laut Optionsbestätigung beginnt die Reise am **21.03.2027**. Nach Stefans Angabe (17.12.2026) geht die Familie aber **schon am 13.03.2027 an Bord**.
 
-- **AIDAblu 14.–21.03.2027** (7 Nächte, „Italien & Malta"): Civitavecchia – Valletta – Sizilien/Catania – Palermo – Neapel – Olbia – Civitavecchia
+Das PDF wurde am 17.12.2026 noch einmal vollständig geprüft (8 Seiten, alle Textebenen ausgelesen): Es enthält **nur** die Reise 21.–28.03.2027 mit der Tagesroute Civitavecchia – Seetag – Valletta – Syrakus – Palermo – Neapel – Olbia – Civitavecchia. Eine Einschiffung am 13.03. oder eine zweite Etappe ist darin nicht enthalten. Der Widerspruch bleibt also offen, bis eine zweite Buchungsbestätigung vorliegt.
+
+- **AIDAblu 14.–21.03.2027** (7 Nächte, „Italien & Malta"): Civitavecchia – Valletta – Sizilien/Catania – Palermo – Neapel – Olbia – Civitavecchia (recherchiert, nicht gebucht)
 - **AIDAblu 13.–21.03.2027** (8 Nächte, „Westliches Mittelmeer", in Portalen gelistet) – genaue Route noch zu belegen
 
 Beides wäre eine **Back-to-Back-Reise**: 13.03. (oder 14.03.) einschiffen, am 21.03. in Civitavecchia bleiben und direkt in die gebuchte Woche 21.–28.03. übergehen.
