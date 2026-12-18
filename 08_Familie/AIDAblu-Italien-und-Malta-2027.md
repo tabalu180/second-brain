@@ -130,33 +130,28 @@ Bordprogramm, Spa, Teens-Angebot. Praktisch: heute die AIDA-Ausflüge in myAIDA 
 - **Alternative für Schlechtwetter:** Cappella Palatina & Palazzo dei Normanni (Führung ab 39 €) statt Stadtbummel.
 
 
-### Fr 26.03. Neapel
-Schiff an der Stazione Marittima am Molo Angioino, Piazza Municipio zu Fuß. Drei Varianten – hier entscheidet die Liegezeit.
+### Fr 26.03. Neapel – mit der Fähre nach Capri, halber Tag
+**Vorgabe: öffentliche Fähre nach Capri, dort einen halben Tag.** Wichtig zum Ablauf: Das Schiff liegt am **Molo Angioino**, die Schnellfähren nach Capri fahren vom **Molo Beverello** – das ist der Nachbarkai, 5 Min. zu Fuß. Caremar (Fähre, langsamer, 60–85 Min.) fährt von **Calata Porta di Massa**, ca. 15 Min. zu Fuß.
 
-**A) Pompeji auf eigene Faust** (der Klassiker)
-- **08:45** von Bord, Metro Line 1 Municipio → Garibaldi (3 Stationen, 15 Min., 1,50 €), dann **Circumvesuviana** nach Pompei Scavi (36 Min., 3,30 €), Ankunft ca. 09:45.
-- **Gilt die 10-Uhr-Regel auch hier**, verschiebt sich alles um gut 75 Minuten: Ankunft in Pompeji gegen 11:00, drei Stunden vor Ort, Rückfahrt 15:00 – das wird knapp und spricht dann für Herculaneum (Variante B).
-- **Eintritt 20 €** (Express-Ticket, Stand 2026; für 2027 ist eine Preisanpassung angekündigt – vorher prüfen), online über Vivaticket, Theresa unter 18 frei.
-- 2,5–3 Std. vor Ort, **Rückfahrt spätestens 2,5 Std. vor „alle an Bord"** – die Circumvesuviana fährt alle 30 Min. und ist oft voll.
-- Mit AIDA-Ausflug statt eigener Anreise: teurer, aber Rückkehrgarantie – bei dieser Distanz die Überlegung wert.
+- **Tickets:** keine Reservierung nötig, Tickets am Schalter oder online (Caremar, NLG, Snav). Hin- und Rückfahrt am besten **zusammen** kaufen, sonst ist abends das Wunschboot voll. Preis ca. 26–29 € pro Person für die Schnellfähre, einfache Fahrt; Caremar-Fähre ab ca. 16–20 €. Kinder/Jugendliche oft ermäßigt – am Schalter mit Ausweis.
+- **Plan mit 10-Uhr-Regel:** **10:00** von Bord, 5 Min. zum Beverello, **10:40–11:00 Schnellfähre** (50 Min.), **Ankunft Marina Grande ca. 11:45**. Halber Tag auf der Insel bis **15:30**, Rückfähre **16:00–16:30** (50 Min.), **17:20** wieder in Neapel, **18:00** an Bord – bei typischer Liegezeit bis 19:00 oder 20:00 reicht das komfortabel.
+- **Auf Capri (4 Std.):** Marina Grande → **Funicolare** (2,40 €) oder Bus nach Capri-Stadt, Piazzetta, Via Krupp. Dann Bus nach **Anacapri** oder Seggiovia auf den **Monte Solaro** (15 € hin und zurück, 12 € einfach). Wer die **Blaue Grotte** will: Bootstour ab Marina Grande (ca. 25 € plus Eintritt) – bei Seegang geschlossen, dann Faraglioni-Bootstour als Ersatz.
+- **Meine Empfehlung für vier Personen in vier Stunden:** Funicolare hoch, Piazzetta, Aussicht an den Gardens of Augustus mit den Faraglioni, Bus nach Anacapri und Seggiovia auf den Solaro – danach zurück. Blaue Grotte nur, wenn die Warteschlange am Bootssteg kurz ist.
+- **Achtung Rückweg:** Die letzte sinnvolle Fähre hängt von der echten Liegezeit ab – **die Rückfahrtzeiten am Morgen beim Ticketkauf fixieren** und zwei Fähren vor „alle an Bord" als Sicherheitsnetz einplanen. Capri-Besuch bei knapper Liegezeit ist der heikelste Punkt der ganzen Route.
+- **Capri-Hinweis:** Auf der Insel ist alles teuer (Espresso 5 €, Taxi 20 €+). Proviant und Wasser am Marina Grande mitnehmen, das spart bei vier Personen schnell 40–60 €.
+- **Alternativen am Kai, falls Fähren ausfallen:** Castel Nuovo, Galleria Umberto I, Spaccanapoli und Pizza an der Via dei Tribunali.
 
-**B) Herculaneum** (die entspanntere Wahl)
-- Circumvesuviana nach Ercolano Scavi, ca. 20 Min.; **16 €**, EU 18–25 Jahre 2 €, unter 18 frei; im März bis 19:30 geöffnet, letzter Einlass 18:00.
-- 1,5–2 Std. reichen, die Stadt ist kompakt und besser erhalten als Pompeji. Danach bleibt Zeit für Neapel selbst.
+### Sa 27.03. Olbia, Sardinien – Tenderhafen, Zeit ungewiss
+**Vorgabe: Tender, also keine verlässliche Landgangzeit.** AIDA veröffentlicht Tenderzeiten erst am Vorabend (Ticketvergabe/Zeitfenster je Kabine). Wer früh runter will, nimmt das erste Ticket – wer sich treiben lassen will, geht nach der Rush Hour. Erfahrungswert bei Tenderhäfen: 20–30 Min. pro Richtung inkl. Warten, bei Wellengang fällt der Tender auch mal aus.
 
-**C) Neapel ohne Ausflug**
-Spaccanapoli, Cappella Sansevero (Cristo Velato), Castel Nuovo, Pizza an der Via dei Tribunali. Bei kurzer Liegezeit die vernünftigste Variante.
+**Konsequenz für die Planung:** kein vorab gebuchter Mietwagen mit Abholzeit, kein Ausflug mit festem Start – sondern **zwei Ziele nach Zeitbudget**. Taxis stehen am Tenderanleger, gemietet wird spontan nur, wenn es sich lohnt.
 
-**Empfehlung:** Herculaneum plus Altstadt am Nachmittag – Pompeji ist mit vier Personen und unbekannter Liegezeit der zeitkritischere Plan.
-
-### Sa 27.03. Olbia, Sardinien (Erfahrungswert 09:00–17:00)
-Kai Isola Bianca, 2,5 km vom Zentrum: Shuttle 10–15 Min. (kostenpflichtig), Taxi 10 Min., zu Fuß 30–40 Min. an der Hafenstraße.
-
-- **Variante A – Costa Smeralda mit Mietwagen** (32 km, 40 Min. bis Porto Cervo): Mietwagen am Terminal oder Flughafen **vorab buchen**, bei vier Personen deutlich günstiger als vier AIDA-Tickets. Route: Porto Rotondo – Porto Cervo – Baja Sardinia, Rückgabe bis 16:00.
-- **Variante B – Strand Pittulongu:** 15 Min. mit dem Taxi, flacher Sandstrand, bei 17:00 Ablegen gut machbar. Wasser im März ca. 14–15 °C – eher Spaziergang als Baden.
-- **Variante C – Olbia selbst:** Basilica di San Simplicio und das Archäologiemuseum mit den römischen Wracks – zwei Stunden, danach Kaffee in der Corso Umberto.
-- **Empfehlung:** Mietwagen (Variante A), weil die Insel sonst hinter dem Industriekai verborgen bleibt; ohne Mietwagen Variante B.
-
+- **Kurz (2–3 Std. Landgang):** Nur Olbia selbst. Tenderanleger → Corso Umberto zu Fuß ca. 20 Min. oder Taxi 5 Min., Basilica di San Simplicio (11./12. Jh., romanisch, frei), Archäologiemuseum mit den römischen Schiffswracks, Espresso und Seadas in der Altstadt. Zurück mit Puffer.
+- **Mittel (4–5 Std.):** **Pittulongu** per Taxi (10–15 Min., hin und zurück ca. 30–40 € für vier) – flacher Sandstrand mit Blick auf die Insel Tavolara. Im März 14–15 °C Wasser: Strandtag mit Pullover, nicht mit Badeanzug. Wer will, nimmt von dort die kleine Fähre nach **Tavolara** (nur bei ruhiger See, Rückfahrtzeiten vorher am Steg erfragen).
+- **Lang (6–7 Std., nur bei frühem Tender):** Costa Smeralda mit Mietwagen ab Hafen oder Flughafen (10 Min. Taxi) – Porto Rotondo, Porto Cervo, Baja Sardinia, ca. 100 km Runde. Nur buchen, wenn das Tenderticket vor 09:30 liegt; sonst bleibt zu wenig Zeit für die Rückfahrt zum Tender.
+- **Kreativ und tenderfest:** **Markt und Fischhalle am Corso Umberto** am Samstagvormittag, danach **Museo Archeologico** und ein Spaziergang am **Molo Brin**; oder mit dem **Linienbus** (ASP) nach **Golfo Aranci** (ca. 20 km, 25–30 Min.) – Fischerdorf, Strand, deutlich näher als Porto Cervo.
+- **Wichtig:** Rückkehr zum Tender **60 Min. vor „alle an Bord"**, weil die Tenderboote Schlangen bilden. AIDA-Ausflüge haben bei Tenderhäfen den Vorteil, dass die Rückfahrt abgesichert ist – bei eigener Planung trägt man das selbst.
+- **Wetter-Ausweich:** Bei Regen oder starkem Wind: Museum, Basilika, Corso Umberto, ein langes Mittagessen – Olbia ist dafür groß genug.
 ### So 28.03. Rom/Civitavecchia – Ausschiffung
 Früh von Bord, Zug nach Rom oder Direktbus zum Flughafen FCO. Bei Rückflug am Abend: Gepäck am Terminal abgeben oder Schließfach Roma Termini, dann drei bis vier Stunden Rom. Wegen Ostersonntag an diesem Tag **keine knappen Umstiege** planen – volle Züge, volle Autobahnen.
 
@@ -260,6 +255,7 @@ Preise sind „ab"-Preise pro Person (Gruppenangebote gekennzeichnet), in Euro, 
 - 2026-12-17: Klärung – PDF-Daten sind maßgeblich, Einschiffung 21.03.2027 (Angabe „13.03." war ein Versehen).
 - 2026-12-17: Hafenplan Tag für Tag ausgearbeitet (Uhrzeiten, Eintrittspreise Stand 2026, Alternativen bei kurzer Liegezeit). Empfehlung: Pompeji über AIDA, alles andere eigenständig; Olbia mit Mietwagen.
 - 2026-12-18: Familienvorgaben aus Sprachnachrichten eingearbeitet – nie vor 10:00 von Bord, Valletta und Syrakus ausschließlich zu Fuß, Syrakus mit Strandwunsch (Sand nur in Arenella/Fontane Bianche per Bus, Ortigia nur Fels), Palermo mit Halbtages-Food-Tour und Nachmittags-Stadtbummel (Monreale entfällt).
+- 2026-12-18: Neapel komplett umgestellt – statt Pompeji/Herculaneum jetzt **Capri mit öffentlicher Fähre** (Molo Beverello, ca. 50 Min., halber Tag). Olbia als **Tenderhafen** neu geplant: keine Vorausbuchungen, drei Varianten nach Zeitbudget, Rückkehr 60 Min. vor „alle an Bord".
 
 ## Verwandt
 
