@@ -84,6 +84,8 @@ Zehn Nächte Rom vor der Kreuzfahrt – das ist ein eigener Urlaubsteil und brau
 
 ## Hafenplanung
 
+**Grundregeln der Familie (Stand 18.12.2026):** **nie vor 10:00 vom Schiff**, in **Valletta und Syrakus ausschließlich zu Fuß** (kein Mietwagen, keine Bus-Ausflüge in die Ferne), Syrakus mit Wunsch nach Strandzeit, Palermo mit Halbtages-Food-Tour am Vormittag und Stadtbummel am Nachmittag.
+
 Liegezeiten stehen noch nicht fest – sie kommen mit der Buchungsbestätigung bzw. in myAIDA. Die Uhrzeiten unten sind **Erfahrungswerte**, an denen sich der Tagesrhythmus orientiert; sobald die echten Liegezeiten da sind, werden sie darübergelegt. Grundregel für alle Häfen: Rückkehr **45–60 Min. vor „alle an Bord"**, und bei eigener Anreise keine Ausflüge mit knapper Rückfahrt ohne Puffer.
 
 Eintrittspreise Stand 2026, vor der Reise prüfen. **Wichtig für Theresa:** In Italien ist der Eintritt in staatliche archäologische Stätten für **unter 18-Jährige frei** (Ausweis mitnehmen) – Neapolis, Pompeji und Herculaneum kosten für sie also nichts.
@@ -95,41 +97,45 @@ Kein Landausflug. Vom Hotel in Rom mit dem Zug nach Civitavecchia (Termini → C
 Bordprogramm, Spa, Teens-Angebot. Praktisch: heute die AIDA-Ausflüge in myAIDA final buchen (falls nicht vorher), Restaurant für Theresas Geburtstagsnachfeier oder ein Spezialitätenrestaurant reservieren, Bordrechnung/Kabine einrichten.
 
 ### Di 23.03. Valletta, Malta (Erfahrungswert 08:00–20:00)
-Alles zu Fuß, kein Ausflug nötig – der entspannteste Hafen der Route.
+**Stefans Vorgabe: nur zu Fuß, und nie vor 10:00 vom Schiff.** Alles unten verschiebt sich entsprechend – Valletta liegt direkt über dem Kai, das ist ohne Zeitdruck machbar.
 
-- **08:30** von Bord, **Barrakka-Lift** (unter 1 Min.) hinauf zu den Upper Barrakka Gardens, Blick über den Grand Harbour auf die Three Cities.
-- **09:15** **St. John's Co-Cathedral** – 15 € Erwachsene, Mo–Sa 9:00–16:45 (letzter Einlass 16:00), sonntags geschlossen; Caravaggios „Enthauptung Johannes des Täufers", 60–75 Min.
-- **11:00** Republic Street, Großmeisterpalast (Innenhof frei zugänglich), Kaffee in einer der Barockgassen.
-- **12:30** Mittagessen in Valletta.
-- **14:00** Fähre über den Grand Harbour nach **Birgu/Vittoriosa** (8–12 Min., Ticket am Steg) – Vittoriosa Waterfront, Fort St. Angelo von außen, ruhige Gassen, kaum Kreuzfahrtpublikum.
-- **16:30** zurück nach Valletta, **17:45** an Bord. Puffer reichlich.
-- **Wenn die Liegezeit kurz ist:** nur Valletta zu Fuß, St. John's plus Barrakka-Gardens, keine Fähre.
-- **Mdina** (mittelalterliche Festungsstadt) ist per Bus machbar, aber 40–60 Min. pro Strecke – nur bei langer Liegezeit und wenn Valletta links liegen bleiben darf.
+- **10:00** von Bord, **Barrakka-Lift** (unter 1 Min.) hinauf zu den Upper Barrakka Gardens – Blick über den Grand Harbour auf die Three Cities. Um 12:00 und 16:00 feuert dort die Saluting Battery (kostenlos von oben zu sehen).
+- **10:45** **St. John's Co-Cathedral** – 15 € Erwachsene, Mo–Sa 9:00–16:45 (letzter Einlass 16:00); Caravaggios „Enthauptung Johannes des Täufers", 60–75 Min. Theresa und Franziska je nach Alter ermäßigt, Ausweis mitnehmen.
+- **12:15** Republic Street, Großmeisterpalast (Innenhof frei zugänglich), Kaffee in einer Barockgasse.
+- **13:00** Mittagessen in Valletta – an einem Markttag Fisch, sonst Pastizzi an der Strait Street.
+- **14:30** optional **Fähre nach Birgu/Vittoriosa** (8–12 Min. über den Grand Harbour) – Vittoriosa Waterfront, Fort St. Angelo von außen, ruhige Gassen.
+- **17:00** zurück in Valletta, **17:45** an Bord – Puffer zwei Stunden.
+- **Wenn die Liegezeit kurz ist:** nur Barrakka-Gardens, St. John's und Republic Street, keine Fähre.
+- **Mdina** nur bei sehr langer Liegezeit und per Bus – passt nicht zum „alles zu Fuß"-Wunsch.
 
 ### Mi 24.03. Syrakus, Sizilien
-Liegeplatz Porto Grande, **10 Min. topfeben** über die Brücke nach Ortigia. Bei Reede-Liegeplatz Tenderboot einplanen (kostet 20–30 Min. Zeit).
+**Vorgabe wie in Valletta: zu Fuß und nicht vor 10:00 von Bord.** Dazu der Strandwunsch – beides zusammen geht nur mit einem Kompromiss, die Karte entscheidet:
 
-- **08:30** **Ortigia-Markt** (Mo–Sa bis ca. 13:30) – Frühstück, Cannoli, Panini bei den bekannten Ständen.
-- **09:45** Piazza Duomo mit der Kathedrale (ca. 2 €) – barocke Fassade um antike Athene-Tempelsäulen; drei Minuten weiter die Fonte Aretusa mit Papyrus.
-- **11:00** Spaziergang über die Uferpromenade zum Castello Maniace (von außen), danach Mittagessen am Wasser.
-- **13:30** zu Fuß oder mit Shuttle (ca. 2 €) zum **Archäologiepark Neapolis** – 14 € Erwachsene, unter 18 frei, im März bis 17:00 geöffnet; griechisches Theater und „Ohr des Dionysios", 1,5–2 Std.
-- **16:15** zurück, **16:45** an Bord.
-- **Alternative bei langer Liegezeit:** statt Neapolis mit dem Zug nach **Noto** (35 Min.) – Barockstadt, aber dann kein Neapolis.
+- **Sand gibt es nicht in Ortigia.** Ortigia ist Fels und Stadtstrand: **Cala Rossa** (Kies/Fels, 5 Min. vom Dom, kostenlos) und die Badebuchten am Castello Maniace. Wer Sand will, muss raus aus der Stadt: **Arenella** (ca. 12 km, Bus 123 ab Corso Umberto) oder **Fontane Bianche** (ca. 13 km, Bus 20–40 Min.).
+- **17:00-Ablegen realistisch gerechnet:** Bus zur Küste ca. 30 Min. pro Strecke, dazu Wartezeit – bei 10:00 von Bord bleiben von 11:00 bis 15:00 gut drei Stunden Strand, danach 45 Min. zurück und eine Stunde Ortigia. Machbar, aber der Tag ist dann Strand, nicht Stadt.
+- **Variante A – Strandtag (Sand):** **10:00** von Bord, Bus 123 oder Linie nach **Arenella/Fontane Bianche**, 11:00–15:00 Strand, **15:30** Rückfahrt, **16:15** Ortigia-Kurzfassung (Dom, Fonte Aretusa, ein Gelato), **17:15** an Bord.
+- **Variante B – Stadt und Baden ohne Bus:** **10:00** von Bord, Ortigia zu Fuß (Markt bis 13:30, Dom 2 €, Fonte Aretusa), Mittag am Wasser, **14:00** Neapolis-Park (14 €, unter 18 frei) oder stattdessen **Bootstour mit Badestopp** (Ortigia & Meereshöhlen, 1–1,5 Std., ab 20–25 €) – schwimmen im Meer, ohne Busfahrt.
+- **Variante C – beides halb:** Vormittag Ortigia zu Fuß, **12:30** mit dem Bus nach Arenella, 13:00–15:30 Strand, 16:15 zurück, 17:15 an Bord. Kein Neapolis.
+- **Ehrlich zum Wasser:** Ende März hat das Meer vor Syrakus etwa 15 °C. Baden ist für Hartgesottene, die Kinder werden eher Steine werfen und in der Sonne sitzen – Strand ist trotzdem richtig, nur nicht mit Badewetter-Erwartung.
+- **Wenn getendert wird:** alles 20–30 Min. später, dann Variante B.
 
 ### Do 25.03. Palermo, Sizilien
-Terminal Stazione Marittima direkt an der Altstadt, Zentrum ab ca. 100 m. Zwei Varianten, die sich gut kombinieren lassen:
+**Vorgabe: vormittags eine Halbtages-Food-Tour, nachmittags mit den Kindern durch die Stadt.** Monreale fällt damit weg – bewusst, sonst wird der Tag zu voll.
 
-- **Vormittag Monreale:** **Bus 389** ab Piazza Indipendenza (neben dem Normannenpalast), ca. alle 40 Min., Fahrt 20–30 Min. **Dom** mit den Goldmosaiken 6 €, **Kreuzgang** 8 €, **Kombiticket 12 €** – Kreuzgang online über CoopCulture, weil der Einlass begrenzt ist. Dom Mo–Sa 9–13 und 14–17 Uhr. Inkl. Rückfahrt 2,5–3 Std.
-- **Nachmittag Palermo zu Fuß:** Quattro Canti, Kathedrale, Ballarò-Markt (vormittags am besten, hält bis in den frühen Nachmittag), Palazzo dei Normanni mit **Cappella Palatina** (Eintritt prüfen, Zeitfenster sinnvoll).
-- **Reihenfolge-Empfehlung:** 08:45 Bus nach Monreale, 12:30 zurück, Mittag in Palermo, danach Stadtrundgang bis 17:00 an Bord.
-- **Wenn die Liegezeit kurz ist:** Monreale streichen, dafür Cappella Palatina und Quattro Canti in Ruhe.
-- **Für Strand:** Mondello per Bus, ca. 30 Min. – im März aber nur bei schönem Wetter sinnvoll.
+- **Vormittag, ca. 10:00–13:00: Street-Food-Tour durch Palermo.** Bei GetYourGuide zwei passende Formate: „Originale Streetfood- und Markttour – alles inklusive" (3 Std., ab 69 €, 4,9) oder „Street Food Walking Tour mit lokalem Guide & Verkostung" (2,5 Std., ab 44–49 €, 4,8). Beide führen über Ballarò und durch die Altstadt, Startzeiten meist 10:00 oder 10:30 – **Startzeit bei der Buchung fix prüfen**, sie muss nach 10:00 liegen.
+- **13:00–14:00** Pause, die Verkostungen ersetzen das Mittagessen weitgehend.
+- **Nachmittag mit den Kindern:** Quattro Canti, Fontana Pretoria, Kathedrale (Dach gegen Gebühr), **Museo delle Marionette** (Sizilianische Puppen, klein und für Teenager kurzweilig), Foro Italico am Meer, Gelato. Alles im Umkreis von 2 km, zu Fuß.
+- **17:30** an Bord, Puffer reichlich.
+- **Wenn die Food-Tour später endet oder länger dauert:** Kathedrale und Quattro Canti reichen als Nachmittag, das Puppenmuseum fällt dann weg.
+- **Alternative für Schlechtwetter:** Cappella Palatina & Palazzo dei Normanni (Führung ab 39 €) statt Stadtbummel.
+
 
 ### Fr 26.03. Neapel
 Schiff an der Stazione Marittima am Molo Angioino, Piazza Municipio zu Fuß. Drei Varianten – hier entscheidet die Liegezeit.
 
 **A) Pompeji auf eigene Faust** (der Klassiker)
 - **08:45** von Bord, Metro Line 1 Municipio → Garibaldi (3 Stationen, 15 Min., 1,50 €), dann **Circumvesuviana** nach Pompei Scavi (36 Min., 3,30 €), Ankunft ca. 09:45.
+- **Gilt die 10-Uhr-Regel auch hier**, verschiebt sich alles um gut 75 Minuten: Ankunft in Pompeji gegen 11:00, drei Stunden vor Ort, Rückfahrt 15:00 – das wird knapp und spricht dann für Herculaneum (Variante B).
 - **Eintritt 20 €** (Express-Ticket, Stand 2026; für 2027 ist eine Preisanpassung angekündigt – vorher prüfen), online über Vivaticket, Theresa unter 18 frei.
 - 2,5–3 Std. vor Ort, **Rückfahrt spätestens 2,5 Std. vor „alle an Bord"** – die Circumvesuviana fährt alle 30 Min. und ist oft voll.
 - Mit AIDA-Ausflug statt eigener Anreise: teurer, aber Rückkehrgarantie – bei dieser Distanz die Überlegung wert.
@@ -253,6 +259,7 @@ Preise sind „ab"-Preise pro Person (Gruppenangebote gekennzeichnet), in Euro, 
 - 2026-12-17: Planung erweitert – Flug **11.03.2027** statt 21.03., zehn Nächte Rom vor der Kreuzfahrt, 12.03.2027 als 16. Geburtstag. Abschnitt „Vorprogramm Rom" ergänzt, Budget und offene Punkte angepasst (Hotel, Eintritte, Beurlaubung Schule).
 - 2026-12-17: Klärung – PDF-Daten sind maßgeblich, Einschiffung 21.03.2027 (Angabe „13.03." war ein Versehen).
 - 2026-12-17: Hafenplan Tag für Tag ausgearbeitet (Uhrzeiten, Eintrittspreise Stand 2026, Alternativen bei kurzer Liegezeit). Empfehlung: Pompeji über AIDA, alles andere eigenständig; Olbia mit Mietwagen.
+- 2026-12-18: Familienvorgaben aus Sprachnachrichten eingearbeitet – nie vor 10:00 von Bord, Valletta und Syrakus ausschließlich zu Fuß, Syrakus mit Strandwunsch (Sand nur in Arenella/Fontane Bianche per Bus, Ortigia nur Fels), Palermo mit Halbtages-Food-Tour und Nachmittags-Stadtbummel (Monreale entfällt).
 
 ## Verwandt
 
