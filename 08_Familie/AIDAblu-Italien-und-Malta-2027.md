@@ -131,6 +131,7 @@ Bordprogramm, Spa, Teens-Angebot. Praktisch: heute die AIDA-Ausflüge in myAIDA 
 
 
 ### Fr 26.03. Neapel – mit der Fähre nach Capri, halber Tag
+**Liegezeit lt. Stefan: 09:00–17:30** (also „alle an Bord" 17:00).
 **Vorgabe: öffentliche Fähre nach Capri, dort einen halben Tag.** Wichtig zum Ablauf: Das Schiff liegt am **Molo Angioino**, die Schnellfähren nach Capri fahren vom **Molo Beverello** – das ist der Nachbarkai, 5 Min. zu Fuß. Caremar (Fähre, langsamer, 60–85 Min.) fährt von **Calata Porta di Massa**, ca. 15 Min. zu Fuß.
 
 - **Tickets:** keine Reservierung nötig, Tickets am Schalter oder online (Caremar, NLG, Snav). Hin- und Rückfahrt am besten **zusammen** kaufen, sonst ist abends das Wunschboot voll. Preis ca. 26–29 € pro Person für die Schnellfähre, einfache Fahrt; Caremar-Fähre ab ca. 16–20 €. Kinder/Jugendliche oft ermäßigt – am Schalter mit Ausweis.
@@ -140,6 +141,16 @@ Bordprogramm, Spa, Teens-Angebot. Praktisch: heute die AIDA-Ausflüge in myAIDA 
 - **Achtung Rückweg:** Die letzte sinnvolle Fähre hängt von der echten Liegezeit ab – **die Rückfahrtzeiten am Morgen beim Ticketkauf fixieren** und zwei Fähren vor „alle an Bord" als Sicherheitsnetz einplanen. Capri-Besuch bei knapper Liegezeit ist der heikelste Punkt der ganzen Route.
 - **Capri-Hinweis:** Auf der Insel ist alles teuer (Espresso 5 €, Taxi 20 €+). Proviant und Wasser am Marina Grande mitnehmen, das spart bei vier Personen schnell 40–60 €.
 - **Alternativen am Kai, falls Fähren ausfallen:** Castel Nuovo, Galleria Umberto I, Spaccanapoli und Pizza an der Via dei Tribunali.
+
+**Rechnung bei 09:00–17:30 Liegezeit (Stand 18.12.2026):**
+- „Alle an Bord" ist 30 Min. vor Ablegen = **17:00**; wer auf Nummer sicher geht, rechnet mit 16:30.
+- **Hin:** 09:00 von Bord, 09:40er Schnellfähre, auf Capri **10:30** (die 08:05er und frühere fallen durch die 10-Uhr-Regel weg).
+- **Rückfähren:** 13:45 („nur" NLG), 15:25 (Snav), 15:38 (Caremar). Die 16:30er ist zu spät: 17:20 in Neapel plus 10 Min. Fußweg = 17:30, also nach „alle an Bord".
+- **Variante 15:25er:** 4 Std. 55 auf der Insel, 16:15 in Neapel, 16:25 am Schiff – 35 Min. Puffer. **Machbar, aber knapp:** eine Verspätung der Fähre (Seegang, Andrang) kippt den Plan. Der letzte Bus/Funicolare von Anacapri zum Hafen muss um 14:30 genommen werden.
+- **Variante 13:45er:** gut 3 Stunden auf der Insel, 14:45 am Schiff, 2 Std. 15 Puffer. Ruhig, aber Capri bleibt ein Kurzbesuch: Marina Grande, Funicolare, Piazzetta, Gardens of Augustus – Anacapri/Solaro entfällt.
+- **Empfehlung:** **13:45 zurück** und dabei entspannt bleiben; wer mehr will, nimmt die 15:25er und bleibt auf Capri-Stadt statt nach Anacapri zu fahren, sodass der Rückweg vom Piazzetta/Hafen in 15 Min. machbar ist. Die 16:30er Rückfähre ist **keine** Option.
+- **Hinweis:** Fährt AIDA einen Capri-Ausflug an, ist das bei dieser Liegezeit die einzige Variante ohne Rückkehrrisiko – dort bringt die Reederei die Gäste gesammelt zurück.
+
 
 ### Sa 27.03. Olbia, Sardinien – Tenderhafen, Zeit ungewiss
 **Vorgabe: Tender, also keine verlässliche Landgangzeit.** AIDA veröffentlicht Tenderzeiten erst am Vorabend (Ticketvergabe/Zeitfenster je Kabine). Wer früh runter will, nimmt das erste Ticket – wer sich treiben lassen will, geht nach der Rush Hour. Erfahrungswert bei Tenderhäfen: 20–30 Min. pro Richtung inkl. Warten, bei Wellengang fällt der Tender auch mal aus.
