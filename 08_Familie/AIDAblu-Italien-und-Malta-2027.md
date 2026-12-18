@@ -131,6 +131,7 @@ Bordprogramm, Spa, Teens-Angebot. Praktisch: heute die AIDA-Ausflüge in myAIDA 
 
 
 ### Fr 26.03. Neapel – mit der Fähre nach Capri, halber Tag
+**Status: offen – AIDA-Ausflug Capri wird geprüft (Stand 18.12.2026).** Stefan informiert sich in myAIDA über die AIDA-Capri-Ausflüge und meldet sich zurück; der AIDA-Ausflug hat bei der knappen Liegezeit den Vorteil der Rückkehrgarantie. Der Plan unten ist die eigenständige Variante und gilt als Alternative, falls AIDA nichts Passendes anbietet.
 **Liegezeit lt. Stefan: 09:00–17:30** (also „alle an Bord" 17:00).
 **Vorgabe: öffentliche Fähre nach Capri, dort einen halben Tag.** Wichtig zum Ablauf: Das Schiff liegt am **Molo Angioino**, die Schnellfähren nach Capri fahren vom **Molo Beverello** – das ist der Nachbarkai, 5 Min. zu Fuß. Caremar (Fähre, langsamer, 60–85 Min.) fährt von **Calata Porta di Massa**, ca. 15 Min. zu Fuß.
 
@@ -267,6 +268,7 @@ Preise sind „ab"-Preise pro Person (Gruppenangebote gekennzeichnet), in Euro, 
 - 2026-12-17: Hafenplan Tag für Tag ausgearbeitet (Uhrzeiten, Eintrittspreise Stand 2026, Alternativen bei kurzer Liegezeit). Empfehlung: Pompeji über AIDA, alles andere eigenständig; Olbia mit Mietwagen.
 - 2026-12-18: Familienvorgaben aus Sprachnachrichten eingearbeitet – nie vor 10:00 von Bord, Valletta und Syrakus ausschließlich zu Fuß, Syrakus mit Strandwunsch (Sand nur in Arenella/Fontane Bianche per Bus, Ortigia nur Fels), Palermo mit Halbtages-Food-Tour und Nachmittags-Stadtbummel (Monreale entfällt).
 - 2026-12-18: Neapel komplett umgestellt – statt Pompeji/Herculaneum jetzt **Capri mit öffentlicher Fähre** (Molo Beverello, ca. 50 Min., halber Tag). Olbia als **Tenderhafen** neu geplant: keine Vorausbuchungen, drei Varianten nach Zeitbudget, Rückkehr 60 Min. vor „alle an Bord".
+- 2026-12-18: Liegezeit Neapel 09:00–17:30. Capri mit öffentlicher Fähre nur als Kurzbesuch realistisch (13:45 zurück = 2 Std. Puffer, 15:25 zurück = 35 Min.). **Entscheidung offen:** Familie prüft AIDA-Capri-Ausflug in myAIDA und meldet sich zurück.
 
 ## Verwandt
 
