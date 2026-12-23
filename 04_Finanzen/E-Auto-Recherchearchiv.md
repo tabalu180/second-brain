@@ -1,0 +1,33 @@
+---
+type: note
+created: 2026-12-23
+tags: [finanzen, eauto, kleinwagen, archiv, tochter]
+status: aktiv
+---
+# E-Auto-Recherchearchiv
+
+Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich Angebote und Kosten über die Zeit vergleichen lassen — Raten und Preise sind Momentaufnahmen, ohne Archiv ist „ist es teurer geworden?" nicht beantwortbar.
+
+## Wo
+
+- **Berichte:** `~/.hermes/reports/eauto/<datum>_<thema>.md`
+- **Kennzahlen:** `~/.hermes/reports/eauto/vergleich.csv` — Langformat: `datum, thema, modell, kennzahl, wert, einheit, quelle`
+
+## Stand
+
+- **02.12.2026** – Kaufvergleich, 8 Jahre, 10.000 km/Jahr, PV 40 %, Versicherung Elternvertrag SF15. Ergebnis: Dacia Spring 0,37 €/km, Twingo E-Tech 0,38, Aygo X 0,40, Sandero 0,43, BMW 116 0,58.
+- **23.12.2026** – Leasingangebote E-Kleinwagen. Günstigste Raten: Leapmotor T03 73,49 €, Hyundai Inster 87,44 €, Twingo E-Tech 88,99 €; bei 10.000 km/Jahr realistisch Twingo 228 €, Spring 179 €.
+
+## Bedienung
+
+```
+~/.hermes/scripts/eauto-vergleich.py                      # alle Kennzahlen über die Zeit
+~/.hermes/scripts/eauto-vergleich.py --kennzahl kosten_pro_km
+~/.hermes/scripts/eauto-vergleich.py --modell "Dacia Spring"
+~/.hermes/scripts/eauto-vergleich.py --berichte           # archivierte Berichte
+```
+
+## Verwandt
+
+- [[04_Finanzen]]
+- [[08_Familie]]
