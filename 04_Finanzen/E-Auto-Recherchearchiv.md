@@ -18,6 +18,10 @@ Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich An
 - **02.12.2026** – Kaufvergleich, 8 Jahre, 10.000 km/Jahr, PV 40 %, Versicherung Elternvertrag SF15. Ergebnis: Dacia Spring 0,37 €/km, Twingo E-Tech 0,38, Aygo X 0,40, Sandero 0,43, BMW 116 0,58.
 - **23.12.2026** – Leasingangebote E-Kleinwagen. Günstigste Raten: Leapmotor T03 73,49 €, Hyundai Inster 87,44 €, Twingo E-Tech 88,99 €; bei 10.000 km/Jahr realistisch Twingo 228 €, Spring 179 €.
 
+## Anzahlung
+
+Jede Rate wird mit ihren Bedingungen abgelegt (`laufzeit_monate`, `anzahlung`, `ueberfuehrung`) und auf die effektive Monatsrate umgelegt: (Rate × Monate + Anzahlung + Überführung) ÷ Monate. Beispiel aus dem Lauf vom 23.12.: Fiat 500e 156,88 € mit 1.290 € Überführung über 36 Monate = 192,71 €/Monat; das gleiche Modell bei Dünnes 247,50 € mit 4.500 € Sonderzahlung und 890 € Überführung über 48 Monate = 359,79 €/Monat. Fehlt eine Angabe in der Quelle, steht sie leer – nicht 0.
+
 ## Bedienung
 
 ```
