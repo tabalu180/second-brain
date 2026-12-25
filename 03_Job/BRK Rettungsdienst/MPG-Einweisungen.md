@@ -2,7 +2,7 @@
 type: project
 created: 2026-12-14
 tags: [job, rettungsdienst, brk, mpg, nef, notfallrettung, einweisung, corpuls]
-status: offen
+status: erledigt
 bereich: 03_Job
 faellig:
 ---
@@ -160,6 +160,7 @@ hängen damit am selben Mechanismus.
   Option „Onboarding neue MA (intern)" ergänzt.
 - 2026-12-14 — Delta-Einweisung 3.1 → 4.0 als eigene Notiz angelegt
   ([[corpuls3 Delta-Einweisung 4.0]]).
+- 2026-12-25 — Einweisungen erledigt (Angabe Stefan); Notiz auf `erledigt` gesetzt.
 
 ## Verwandt
 

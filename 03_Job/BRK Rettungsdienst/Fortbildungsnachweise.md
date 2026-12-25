@@ -27,6 +27,7 @@ Fundstelle zum **Dokumentieren von Fortbildungsstunden** beim BRK Rettungsdienst
 
 ## Offene Punkte
 
+- GTD-Karte auf `hermes-priv`: `t_7d8de2c8` („BRK-Fortbildungsnachweise sammeln und einreichen“, angelegt 2026-12-25)
 - [ ] Formular einmal öffnen: Welche Felder (Datum, Stunden, Thema, Referent, Unterschrift/Nachweis)?
 - [ ] Gilt die Meldung für MPG-Einweisungen und Fortbildungen gemeinsam oder nur für Fortbildungsstunden?
 - [ ] Abgabefrist/Turnus klären (jährlich? je Einsatzjahr?) und in `faellig` eintragen

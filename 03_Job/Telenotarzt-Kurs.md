@@ -2,7 +2,7 @@
 type: project
 created: 2026-12-09
 tags: [job, rettungsdienst, telenotarzt, schulung, elearning]
-status: aktiv
+status: erledigt
 bereich: 03_Job
 faellig:
 ---
@@ -22,11 +22,11 @@ faellig:
 
 ## Stand
 
-- [ ] Teil 1 durchgearbeitet
-- [ ] Teil 1 abgeschlossen/Zertifikat gesichert
+- [x] Teil 1 durchgearbeitet (erledigt 2026-12-25, Angabe Stefan)
+- [x] Teil 1 abgeschlossen/Zertifikat gesichert (erledigt 2026-12-25, Angabe Stefan)
 - [ ] weitere Teile bekannt und eingeplant
 
-Letzter Fortschritt: **2026-12-09 — Kurs läuft, Bearbeitung begonnen** (Angabe aus dem Chat).
+Letzter Fortschritt: **2026-12-25 — Teil 1 abgeschlossen, Zertifikat gesichert** (Angabe aus dem Chat).
 
 ## Mitschrift
 
@@ -64,3 +64,4 @@ zusammentrage, ist damit auch Prüfungs- und Einweisungsstoff.
 ## Log
 
 - 2026-12-09 — Kursnotiz angelegt; Inhalt hinter Login, daher noch keine Zusammenfassung möglich.
+- 2026-12-25 — Teil 1 abgeschlossen und Zertifikat gesichert (Angabe Stefan); Notiz auf `erledigt` gesetzt. Offen bleibt nur, ob es weitere Teile gibt.

@@ -246,9 +246,9 @@ Preise sind „ab"-Preise pro Person (Gruppenangebote gekennzeichnet), in Euro, 
 
 - [ ] Buchungsbestätigung vom 18.01.2026 und Anzahlungsabbuchung (1.022,50 €) verifizieren
 - [ ] Gültigkeit der Ausweise für alle vier prüfen (mind. bis 28.09.2027)
-- [ ] Flüge MUC–FCO buchen: Hinflug **19.03.2027**, Rückflug **28.03.2027** (Ostersonntag – zuerst buchen)
-- [ ] Hotel in Rom für 2 Nächte buchen, 19.–21.03.2027, vier Personen
-- [ ] Beurlaubung/Entschuldigung für Freitag, 19.03.2027, klären (einziger Schultag, der wegfällt)
+- [x] Flüge MUC–FCO gebucht: Hinflug **19.03.2027**, Rückflug **28.03.2027** (erledigt 2026-12-25, Angabe Stefan)
+- [x] Unterkunft in Rom für 2 Nächte (19.–21.03.2027, vier Personen) vorhanden – Ferienwohnung statt Hotel (erledigt 2026-12-25, Angabe Stefan)
+- [x] Beurlaubung/Entschuldigung für Freitag, 19.03.2027 entfällt – Abreise erst nach der Schule (entschieden 2026-12-25, Angabe Stefan)
 - [ ] Eintritte mit Zeitfenster reservieren: Vatikanische Museen (Sa 20.03.), Kolosseum optional
 - [ ] Schiffsmanifest in myAIDA für alle vier ausfüllen (Pflicht)
 - [ ] Reiserücktritts- und Auslandskrankenversicherung prüfen/abschließen
@@ -272,6 +272,7 @@ Preise sind „ab"-Preise pro Person (Gruppenangebote gekennzeichnet), in Euro, 
 - 2026-12-18: Neapel komplett umgestellt – statt Pompeji/Herculaneum jetzt **Capri mit öffentlicher Fähre** (Molo Beverello, ca. 50 Min., halber Tag). Olbia als **Tenderhafen** neu geplant: keine Vorausbuchungen, drei Varianten nach Zeitbudget, Rückkehr 60 Min. vor „alle an Bord".
 - 2026-12-18: Liegezeit Neapel 09:00–17:30. Capri mit öffentlicher Fähre nur als Kurzbesuch realistisch (13:45 zurück = 2 Std. Puffer, 15:25 zurück = 35 Min.). **Entscheidung offen:** Familie prüft AIDA-Capri-Ausflug in myAIDA und meldet sich zurück.
 - 2026-12-18: Flugplan geändert – Hinflug **Fr 19.03.2027**, Rückflug **So 28.03.2027**. Rom damit nur **2 Nächte** (19.–21.03.) statt zehn; Geburtstagsfeier in Rom entfällt, nur Freitag 19.03. ist Schultag. Budget, Nächste Schritte und Abschnitt Anreise angepasst.
+- 2026-12-25: Stand von Stefan durchgegeben – Flüge gebucht, Unterkunft in Rom vorhanden (Ferienwohnung), keine Beurlaubung nötig (Abreise nach der Schule). Offene Karten auf dem GTD-Board `hermes-priv`: Ausweise (`t_8876b16a`), Schiffsmanifest (`t_80312b1b`), Ausflüge (`t_1bba8e32`), Reiseversicherung (`t_d91519f1`), Capri-Entscheidung (`t_50cf51ed`).
 
 ## Verwandt
 

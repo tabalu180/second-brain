@@ -2,7 +2,7 @@
 type: briefing
 created: 2026-12-20
 tags: [job, rettungsdienst, brk, corpuls, corpuls1, fortbildung, medizinprodukt, masimo]
-status: offen
+status: erledigt
 bereich: 03_Job
 faellig:
 ---
@@ -317,6 +317,10 @@ Seitenangaben unten sind **Druckseiten der GA 2.1.3 DE**; Whitepaper-Seiten sind
 - GA corpuls1 EN V2.2.1 (05130.02), SW 2.2.0, 2024-02-20 — knowledge.theortusgroup.com
 - Technisches Bulletin Nr. 031 (11.02.2026), BfArM-Kundeninfo 06814/26 — bfarm.de
 - Feld-Sicherheitshinweis corPatch easy (08.07.2024), BfArM-Kundeninfo 21724/24 — bfarm.de
+
+## Log
+
+- 2026-12-25 — Fortbildung erledigt (Angabe Stefan); Notiz auf `erledigt` gesetzt.
 
 ## Verwandt
 

@@ -2,7 +2,7 @@
 type: briefing
 created: 2026-12-14
 tags: [job, rettungsdienst, brk, corpuls, einweisung, delta, medizinprodukt]
-status: offen
+status: erledigt
 bereich: 03_Job
 faellig:
 ---
@@ -139,6 +139,10 @@ Gerätebedienung (hausinterne Studie, REVIEW-Auswertung) — als Einordnung, nic
 - GA corpuls cpr GER V1.2 A (09130.01), 07/2020 — `.hermes/attachments/200828_GAN_cpr_v1.2A_DEU_A_print-2.pdf`
 - Sicherheitshinweis Technisches Bulletin Nr. 023, 20.02.2023 — `corpuls/TM023.pdf`
 - SYNCHRONISATION von corpuls3 und corpuls cpr, DE, 22.07.2022 — `corpuls/sync_de.pdf`
+
+## Log
+
+- 2026-12-25 — Delta-Einweisung 4.0 erledigt (Angabe Stefan); Notiz auf `erledigt` gesetzt.
 
 ## Verwandt
 

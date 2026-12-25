@@ -2,7 +2,7 @@
 type: project
 created: 2026-12-09
 tags: [job, rettungsdienst, telenotarzt, brk, schulung]
-status: offen
+status: erledigt
 bereich: 03_Job
 faellig:
 ---
@@ -114,3 +114,4 @@ Ort selbstverständlich ist, muss aus der Schlüssellochperspektive erst benannt
 - 2026-12-10 — Gesamttranskript der Aufzeichnung 1_1 bis 1_4 eingearbeitet (Azure Fast Transcription):
   Ausbildungswege, Kapazitäten, Qualifikation der TNA, Grenzen, Vor-/Nachteile in [[Telenotarzt]];
   Fallbeispiel hier ergänzt. Aufzeichnung datiert auf 29./30.01.2025.
+- 2026-12-25 — Abschluss gemeldet (Angabe Stefan): Schulung erledigt, Notiz auf `erledigt` gesetzt. Die Einzelpunkte der Checkliste oben wurden nicht Punkt für Punkt bestätigt und bleiben deshalb unverändert stehen.
