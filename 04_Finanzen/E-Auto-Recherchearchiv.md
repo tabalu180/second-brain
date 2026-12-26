@@ -23,6 +23,8 @@ Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich An
 
 - **26.12.2026** – Videoanalyse Akkudoktor (11.11.2026) + Nachrechnung 10.000 km/Jahr, 230 V: E-Vorteil 590–794 €/Jahr je nach PV-Anteil (0–40 %), Break-even-Aufpreis 4.100–5.600 € über 7 Jahre. Gebraucht 26.12.: Aygo X 2023 ab 11.990 €, Fiat 500e 2022 ab 13.870 €, Corsa Electric 2022 16.950 €. Tenor: bei 10 Tkm kein klarer E-Sieg, Benziner gleichauf. → [[Benziner-vs-E-Kleinwagen-10Tkm]]
 
+- **26.12.2026** – Benzin-Kleinwagen bei Dörfler Hemau (Renault/Dacia), Ederer Nittendorf und Platzer Regensburg (Toyota): Aygo X Hybrid 189 €/Monat (0 € Anzahlung, 48 M., 10 Tkm, Toyota-Aktion bis 31.12.2026), Yaris Hybrid 199 €, Clio VI ab 19.594 €, Sandero UPE 13.790 € (2★ ausgeschlossen); kein gebrauchter Benziner-Kleinwagen im Bestand. In den Wochen-Cronjob aufgenommen. → [[Benziner-Kleinwagen-Doerfler-Ederer-Platzer]]
+
 ## Anzahlung
 
 Jede Rate wird mit ihren Bedingungen abgelegt (`laufzeit_monate`, `anzahlung`, `ueberfuehrung`) und auf die effektive Monatsrate umgelegt: (Rate × Monate + Anzahlung + Überführung) ÷ Monate. Beispiel aus dem Lauf vom 23.12.: Fiat 500e 156,88 € mit 1.290 € Überführung über 36 Monate = 192,71 €/Monat; das gleiche Modell bei Dünnes 247,50 € mit 4.500 € Sonderzahlung und 890 € Überführung über 48 Monate = 359,79 €/Monat. Fehlt eine Angabe in der Quelle, steht sie leer – nicht 0.
