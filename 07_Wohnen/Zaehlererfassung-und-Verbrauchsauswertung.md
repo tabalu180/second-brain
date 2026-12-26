@@ -44,6 +44,11 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 
 ### B – PV-Daten (SMA / Sunny Portal)
 
+**Portal (26.12.2026):** Anlage liegt in **SUNNY PORTAL powered by ennexOS** (Anlagenkennung `093d31da-ddd0-0d5a-ac07-fb77175c80b7`, PLZ 93180 Deuerling, 49,0305 / 11,9027, 9 m Höhe). Menüpunkte u. a. Anlagenlogbuch (4 Einträge), String-Konfiguration, Datenfreigaben.
+
+**Weg für Server-seitige Daten (passt zu Hermes):** SMA hat offizielle REST-APIs (developer.sma.de): **SMA Monitoring API** (OAuth2, Pflanzen-/Geräte-/Messdaten aus Sunny Portal und ennexOS, ~5-Min-Takt) und **SMA Live API** (near-realtime EnergyBalance für WebConnect-Anlagen). Voraussetzung: Betreiber-Rolle/Owner-Flag. Für Statistik, Eigenverbrauchsquote und Abrechnung geeignet – **nicht** für die Sekunden-Regelung der Wallbox (dafür Shelly Pro 3EM bzw. lokaler Modbus).
+
+
 **Anlagensteckbrief (Bild 26.12.2026):** Standort Deuerling, Inbetriebnahme 30.05.2011, 8,600 kWp, ca. 8.600 kWh/Jahr (1.000 kWh/kWp), CO2-Vermeidung ca. 2,4 t/Jahr; Module Schüco MPE 210 PS 05; Kommunikation **Sunny WebBox mit Bluetooth**; Wechselrichter **2 x Sunny Boy 4000TL-20** (kein Sunny Home Manager 2.0 → Shelly Pro 3EM bleibt gesetzt).
 
 1. **Lokales Modbus TCP** vom Wechselrichter ist erste Wahl (Sekundentakt, EVCC/HA/RedMatic-fähig).
