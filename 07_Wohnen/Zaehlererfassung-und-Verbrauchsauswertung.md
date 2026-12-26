@@ -44,6 +44,8 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 
 ### B – PV-Daten (SMA / Sunny Portal)
 
+**Anlagensteckbrief (Bild 26.12.2026):** Standort Deuerling, Inbetriebnahme 30.05.2011, 8,600 kWp, ca. 8.600 kWh/Jahr (1.000 kWh/kWp), CO2-Vermeidung ca. 2,4 t/Jahr; Module Schüco MPE 210 PS 05; Kommunikation **Sunny WebBox mit Bluetooth**; Wechselrichter **2 x Sunny Boy 4000TL-20** (kein Sunny Home Manager 2.0 → Shelly Pro 3EM bleibt gesetzt).
+
 1. **Lokales Modbus TCP** vom Wechselrichter ist erste Wahl (Sekundentakt, EVCC/HA/RedMatic-fähig).
 2. **Sunny Home Manager 2.0**, falls vorhanden, misst am Netzübergang lokal → ersetzt A4.
 3. **Sunny Portal** nur für historische Erträge/CSV; keine offizielle API, Portal ist zu träge für Steuerung.
@@ -65,7 +67,8 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 ## Offene Punkte
 
 - [ ] Wasserzählermodell / Foto (entscheidet A3 vs. Alternative)
-- [ ] SMA-Wechselrichter-Modell + Sunny Home Manager 2.0 vorhanden? (Sunny Portal → Anlageneigenschaften)
+- [x] SMA-Wechselrichter-Modell und SHM: 2 x Sunny Boy 4000TL-20, Sunny WebBox mit Bluetooth, kein SHM2 (Steckbrief 26.12.2026)
+- [ ] PV-Zugang lokal prüfen: SMA-Modbus TCP/Speedwire an den beiden 4000TL-20 oder WebBox-RPC auslesbar?
 - [ ] Funkmodul RPI-RF-MOD in der RaspberryMatic vorhanden?
 - [ ] Aufteilung nach Verbrauch oder nach Fläche/Personen?
 - [ ] Eigene Zuleitung/Unterverteilung je Wohnung im Verteiler?
