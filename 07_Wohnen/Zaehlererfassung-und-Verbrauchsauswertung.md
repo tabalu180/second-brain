@@ -51,7 +51,7 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 
 ### C – Datenfluss
 
-- RaspberryMatic → MQTT (RedMatic/Node-RED-Addon) → Broker auf Pi (A5) → **WireGuard-Tunnel** zum Contabo-Server → Hermes.
+- RaspberryMatic → MQTT (RedMatic/Node-RED-Addon) → Broker auf Pi (A5) → **WireGuard-Tunnel** zum Contabo-Server → Hermes. Stand und nächste Schritte der Tunnel-Einrichtung: [[Neustart-WireGuard-Heimnetzanbindung]].
 - Einstiegspunkte je Messpunkt fest vergeben: `strom_eg`, `strom_og`, `wasser_eg`, `wasser_og`, `pv_erzeugung`, `netz_bezug`, `netz_einspeisung`; Felder: Einheit, Impulsfaktor, Flag `geeicht`, Eichdatum, Einbaudatum.
 - Hermes-Cronjob monatlich: Zählerstände, Verbrauch, Eigenverbrauchsquote, interne Abrechnung als PDF.
 
