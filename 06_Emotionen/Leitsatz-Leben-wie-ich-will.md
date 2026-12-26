@@ -20,5 +20,6 @@ quelle: Axel Hacke, "Über die Heiterkeit in schwierigen Zeiten" (DuMont 2023); 
 
 ## Verwandt
 
+- [[Leitsatz-Aendern-oder-akzeptieren]]
 - [[02_Lebenssinn]]
 - [[06_Emotionen]]
