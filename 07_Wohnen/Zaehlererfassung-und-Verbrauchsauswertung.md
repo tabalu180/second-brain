@@ -1,0 +1,79 @@
+---
+type: note
+created: 2026-12-26
+tags: [wohnen, strom, wasser, zaeller, pv, homematic, automatisierung]
+status: offen
+---
+
+# Zählererfassung und Verbrauchsauswertung
+
+**Ziel:** Strom- und Wasserzähler automatisch erfassen, Verbrauch auswerten, Homematic/RaspberryMatic einbinden, PV-Überschussladen fürs E-Auto vorbereiten, Nebenkostenaufteilung Zweifamilienhaus ermöglichen.
+
+Stand: 26.12.2026. Planung, noch keine Hardware bestellt.
+
+## Zählerbestand
+
+| Nr. | Zähler | Typ / Schnittstelle | Rolle |
+|---|---|---|---|
+| Z1 | Einspeise-/Eingenzähler PV-Erzeugung | S0-Impulsausgang | PV-Erzeugung (Impulszählung) |
+| Z2 | Eingenzähler Gesamtverbrauch | S0-Impulsausgang | Hausverbrauch gesamt |
+| Z3 | Offizieller Stromzähler PV-Erzeugung | Smartmeter (optisch), **soll bald getauscht werden** | Abrechnung PV-Erzeugung; nach Tausch evtl. PIN-gesperrt |
+| Z4 | Zweirichtungszähler neu | Smartmeter mit GSM-Anbindung an Bayernwerk | Netzbezug/Einspeisung, offizielle Abrechnung; optische Kundenschnittstelle prüfen (oft PIN-gesperrt) |
+| Z5 | Wasserzähler | analog | Verbrauch Wasser |
+
+PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und Einspeisung.
+
+## Vorhandene Infrastruktur
+
+- **RaspberryMatic** vorhanden (klassisches Homematic + HmIP nutzbar, sofern Funkmodul **RPI-RF-MOD** verbaut – noch prüfen).
+- **PV-Anlage in Sunny Portal** → SMA-Wechselrichter; Modell und evtl. vorhandener **Sunny Home Manager 2.0** noch klären.
+- E-Auto-Laden später über 230-V-Steckdose, keine Wallbox (siehe [[E-Auto-Anforderungsprofil]]).
+
+## Plan
+
+### A – Hardware (abgestimmt auf RaspberryMatic)
+
+| Nr. | Gerät | Wofür | Hinweis |
+|---|---|---|---|
+| A1 | HmIP-ESI-IEC | Smartmeter Z3 optisch auslesen | ~6-Min-Takt → nur Statistik, nicht Laderegelung; optisch, kein Kabel |
+| A2 | HM-ES-TX-WM (klassisch, S0) | Z1 und Z2 (S0-Impulse) | 1 Eingang je Gerät, ggf. 2 Stück; RJ12 6P6C, Impulsfaktor (meist 1000 Imp/kWh) korrekt setzen |
+| A3 | HmIP-ESI-IND | Wasserzähler Z5 mit induktivem Target | vorher Kompatibilitätsliste prüfen; sonst Alternative: IMPULSGEBER-W (Opto-S0) + HM-ES-TX-WM |
+| A4 | Shelly Pro 3EM | schnelle Netzleistung fürs PV-Überschussladen | entfällt, falls Sunny Home Manager 2.0 vorhanden ist |
+| A5 | Raspberry Pi 5 + Netzteil/SSD | EVCC + Home Assistant + MQTT-Broker zuhause | EVCC muss lokal regeln; getrennt von RaspberryMatic halten |
+| A6 | Unterzähler je Einheit (Shelly / Wasser-Unterzähler mit Reed) | nur falls Aufteilung nach Verbrauch | siehe „Nebenkosten“ |
+
+### B – PV-Daten (SMA / Sunny Portal)
+
+1. **Lokales Modbus TCP** vom Wechselrichter ist erste Wahl (Sekundentakt, EVCC/HA/RedMatic-fähig).
+2. **Sunny Home Manager 2.0**, falls vorhanden, misst am Netzübergang lokal → ersetzt A4.
+3. **Sunny Portal** nur für historische Erträge/CSV; keine offizielle API, Portal ist zu träge für Steuerung.
+4. Bei Zählertausch (Z3): Falls optische Schnittstelle gesperrt → PV-Erzeugung kommt ohnehin vom Wechselrichter; Zähler nur noch für Abrechnung.
+
+### C – Datenfluss
+
+- RaspberryMatic → MQTT (RedMatic/Node-RED-Addon) → Broker auf Pi (A5) → **WireGuard-Tunnel** zum Contabo-Server → Hermes.
+- Einstiegspunkte je Messpunkt fest vergeben: `strom_eg`, `strom_og`, `wasser_eg`, `wasser_og`, `pv_erzeugung`, `netz_bezug`, `netz_einspeisung`; Felder: Einheit, Impulsfaktor, Flag `geeicht`, Eichdatum, Einbaudatum.
+- Hermes-Cronjob monatlich: Zählerstände, Verbrauch, Eigenverbrauchsquote, interne Abrechnung als PDF.
+
+## Nebenkosten Zweifamilienhaus
+
+- **Aktuell keine eichrechtlich gültige Abrechnung nötig** – DIY-Messung reicht für interne Aufteilung.
+- Werden Unterzähler später nötig: Tausch gegen geeichte Zähler an gleicher Stelle; Datenmodell bleibt, nur `geeicht`/Faktor ändern.
+- Ohne Unterzähler keine verbrauchsgenaue Aufteilung – dann nur nach Fläche/Personen.
+- **Vorbereitung:** Hutschienenplatz (2–3 TE) frei halten, 230-V-Abzweig und Netzwerkkabel in den Verteiler mit einziehen.
+
+## Offene Punkte
+
+- [ ] Wasserzählermodell / Foto (entscheidet A3 vs. Alternative)
+- [ ] SMA-Wechselrichter-Modell + Sunny Home Manager 2.0 vorhanden? (Sunny Portal → Anlageneigenschaften)
+- [ ] Funkmodul RPI-RF-MOD in der RaspberryMatic vorhanden?
+- [ ] Aufteilung nach Verbrauch oder nach Fläche/Personen?
+- [ ] Eigene Zuleitung/Unterverteilung je Wohnung im Verteiler?
+- [ ] Bayernwerk: optische Kundenschnittstelle Z4 frei? Zählertausch-Termin?
+- [ ] Technik/Hinweis: Zählerschrank nur durch Elektrofachkraft öffnen, nichts an offiziellen Zählern verändern
+
+## Verwandt
+
+- [[07_Wohnen]]
+- [[00_Automatisierung]]
+- [[E-Auto-Anforderungsprofil]]
