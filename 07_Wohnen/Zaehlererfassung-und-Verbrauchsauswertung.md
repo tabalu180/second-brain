@@ -44,6 +44,10 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 
 ### B – PV-Daten (SMA / Sunny Portal)
 
+**Vergütung / Ertrag (Portal, 26.12.2026):** Einspeisevergütung **0,2874 €/kWh** (EEG 2011), CO2-Faktor 284 g/kWh (ca. 2,4 t/Jahr), erwarteter Jahresertrag 8.600 kWh (1.000 kWh/kWp; Verteilung Jan 3,93 % … Jul 11,69 % … Dez 3,44 %, Stand 2011). Tatsächliche Monatsverteilung seit Inbetriebnahme: Winter deutlich schwächer (Nov 2,92 %, Dez 1,86 %, Jan 2,29 %), Sommer stärker (Jun 13,88 %, Jul 13,57 %) – für die Ladestrategie die **tatsächliche** Verteilung ansetzen.
+
+**Wirtschaftlichkeit Eigenverbrauch (abgeleitet):** Netzbezugspreis ~37,3 ct/kWh minus Einspeisevergütung 28,74 ct/kWh = **Vorteil Eigenverbrauch nur ~8,6 ct/kWh** (grob 3–4 % des Strompreises als Marge). 10.000 km/Jahr ≈ 1.800 kWh → max. ~155 €/Jahr Vorteil gegenüber Einspeisung. Überschussladen lohnt sich also nur mit Blick auf Komfort/Netzdienlichkeit, nicht als großer Kostentreiber; Wallbox-Investition (<1.000 €) amortisiert sich über diesen Effekt allein nicht.
+
 **Portal (26.12.2026):** Anlage liegt in **SUNNY PORTAL powered by ennexOS** (Anlagenkennung `093d31da-ddd0-0d5a-ac07-fb77175c80b7`, PLZ 93180 Deuerling, 49,0305 / 11,9027, 9 m Höhe). Menüpunkte u. a. Anlagenlogbuch (4 Einträge), String-Konfiguration, Datenfreigaben.
 
 **Weg für Server-seitige Daten (passt zu Hermes):** SMA hat offizielle REST-APIs (developer.sma.de): **SMA Monitoring API** (OAuth2, Pflanzen-/Geräte-/Messdaten aus Sunny Portal und ennexOS, ~5-Min-Takt) und **SMA Live API** (near-realtime EnergyBalance für WebConnect-Anlagen). Voraussetzung: Betreiber-Rolle/Owner-Flag. Für Statistik, Eigenverbrauchsquote und Abrechnung geeignet – **nicht** für die Sekunden-Regelung der Wallbox (dafür Shelly Pro 3EM bzw. lokaler Modbus).
