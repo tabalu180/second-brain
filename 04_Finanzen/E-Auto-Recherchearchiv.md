@@ -18,6 +18,7 @@ Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich An
 - **02.12.2026** – Kaufvergleich, 8 Jahre, 10.000 km/Jahr, PV 40 %, Versicherung Elternvertrag SF15. Ergebnis: Dacia Spring 0,37 €/km, Twingo E-Tech 0,38, Aygo X 0,40, Sandero 0,43, BMW 116 0,58.
 - **23.12.2026** – Leasingangebote E-Kleinwagen. Günstigste Raten: Leapmotor T03 73,49 €, Hyundai Inster 87,44 €, Twingo E-Tech 88,99 €; bei 10.000 km/Jahr realistisch Twingo 228 €, Spring 179 €.
 - **26.12.2026** – Nissan E-Kleinwagen: Micra 26.290–33.190 € (40/52 kWh), Pixo ab 19.990 € (Anfang 2027), Sakura nur Japan. Micra-Leasing 243,30 € (10 Tkm/Jahr), Sonnleitners „126 €" ist eine Finanzierung. Händler: Sonnleitner Regensburg (17 km), Fritsch Prunn (12 km), Parzefall Mallersdorf (37 km). → [[Nissan-E-Kleinwagen-und-Haendler]]
+- **26.12.2026** – BMW i3 Leasing: zwei Autos mit demselben Namen. i3s (I01, gebraucht, 4,01 m) ab 328,58 € (48 M × 5 Tkm) = 354 € bei 10 Tkm/Jahr; i3 Limousine (NA0, 4,76 m, ab 59.900 €) ab 599 € Gewerbe/10 Tkm = 626,78 € effektiv, privat 622 € (5 Tkm) = 638 € effektiv, 50 xDrive ab 699 €. → [[BMW-i3-Leasing]]
 - **26.12.2026** – Tesla: Model 3 ab 36.990 €, Model Y ab 39.990 € (Mittelklasse, kein Kleinwagen). Leasing bei 10 Tkm/Jahr: Model 3 441 € (60 Mon., alles inkl.) bzw. 469 € effektiv (48 Mon.); Model Y 471 € (60 Mon.) bzw. 489 € effektiv (429 € + 2.900 € Sonderzahlung). Portalraten ab 318 € rechnen die Förderung ein. Bericht: `~/.hermes/reports/eauto/2026-12-26_tesla-preise-leasing.md`
 
 ## Anzahlung
