@@ -26,7 +26,7 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 ## Vorhandene Infrastruktur
 
 - **RaspberryMatic** vorhanden (klassisches Homematic + HmIP nutzbar, sofern Funkmodul **RPI-RF-MOD** verbaut – noch prüfen).
-- **PV-Anlage in Sunny Portal** → SMA-Wechselrichter; Modell und evtl. vorhandener **Sunny Home Manager 2.0** noch klären.
+- **PV-Anlage**: SMA, 2 x Sunny Boy 4000TL-20 + Sunny WebBox (Bluetooth), im Portal **SUNNY PORTAL powered by ennexOS** – Details in Abschnitt B.
 - E-Auto-Laden später über 230-V-Steckdose, keine Wallbox (siehe [[E-Auto-Anforderungsprofil]]).
 
 ## Plan
@@ -42,23 +42,25 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 | A5 | Raspberry Pi 5 + Netzteil/SSD | EVCC + Home Assistant + MQTT-Broker zuhause | EVCC muss lokal regeln; getrennt von RaspberryMatic halten |
 | A6 | Unterzähler je Einheit (Shelly / Wasser-Unterzähler mit Reed) | nur falls Aufteilung nach Verbrauch | siehe „Nebenkosten“ |
 
-### B – PV-Daten (SMA / Sunny Portal)
+### B – PV-Anlage (SMA, Sunny Portal ennexOS)
 
-**Vergütung / Ertrag (Portal, 26.12.2026):** Einspeisevergütung **0,2874 €/kWh** (EEG 2011), CO2-Faktor 284 g/kWh (ca. 2,4 t/Jahr), erwarteter Jahresertrag 8.600 kWh (1.000 kWh/kWp; Verteilung Jan 3,93 % … Jul 11,69 % … Dez 3,44 %, Stand 2011). Tatsächliche Monatsverteilung seit Inbetriebnahme: Winter deutlich schwächer (Nov 2,92 %, Dez 1,86 %, Jan 2,29 %), Sommer stärker (Jun 13,88 %, Jul 13,57 %) – für die Ladestrategie die **tatsächliche** Verteilung ansetzen.
+**Steckbrief (26.12.2026):** Standort Deuerling (93180), Inbetriebnahme 30.05.2011, 8,600 kWp, ca. 8.600 kWh/Jahr (1.000 kWh/kWp), CO2-Vermeidung ca. 2,4 t/Jahr; Module Schüco MPE 210 PS 05; **2 x Sunny Boy 4000TL-20**; Kommunikation **Sunny WebBox mit Bluetooth**; **kein Sunny Home Manager 2.0** → Shelly Pro 3EM (A4) bleibt gesetzt. Anlagenkennung `093d31da-ddd0-0d5a-ac07-fb77175c80b7`, Koordinaten 49,0305 / 11,9027, 9 m Höhe.
 
-**Wirtschaftlichkeit Eigenverbrauch (abgeleitet):** Netzbezugspreis ~37,3 ct/kWh minus Einspeisevergütung 28,74 ct/kWh = **Vorteil Eigenverbrauch nur ~8,6 ct/kWh** (das sind 22,9 % des Netzbezugspreises – der Rest ist entgangene Einspeisevergütung). 10.000 km/Jahr ≈ 1.800 kWh → max. ~155 €/Jahr Vorteil gegenüber Einspeisung. Überschussladen lohnt sich also nur mit Blick auf Komfort/Netzdienlichkeit, nicht als großer Kostentreiber; Wallbox-Investition (<1.000 €) amortisiert sich über diesen Effekt allein nicht.
+**Portal (26.12.2026):** Anlage liegt in **SUNNY PORTAL powered by ennexOS**. Menüpunkte u. a. Anlagenlogbuch (4 Einträge), String-Konfiguration, Datenfreigaben (nur Weitergabe an Portale wie sonnenertrag.eu – keine API).
 
-**Portal (26.12.2026):** Anlage liegt in **SUNNY PORTAL powered by ennexOS** (Anlagenkennung `093d31da-ddd0-0d5a-ac07-fb77175c80b7`, PLZ 93180 Deuerling, 49,0305 / 11,9027, 9 m Höhe). Menüpunkte u. a. Anlagenlogbuch (4 Einträge), String-Konfiguration, Datenfreigaben.
+**Vergütung und Ertrag (Portalangaben):**
+- Einspeisevergütung **0,2874 €/kWh** (EEG 2011), CO2-Faktor 284 g/kWh.
+- Erwarteter Jahresertrag 8.600 kWh; Monatsverteilung (Stand 2011): Jan 3,93 %, Jul 11,69 %, Dez 3,44 %.
+- Tatsächliche Verteilung seit IBN: Winter schwächer (Nov 2,92 %, Dez 1,86 %, Jan 2,29 %), Sommer stärker (Jun 13,88 %, Jul 13,57 %) → für Ladestrategie die **tatsächliche** Verteilung ansetzen.
 
-**Weg für Server-seitige Daten (passt zu Hermes):** SMA hat offizielle REST-APIs (developer.sma.de): **SMA Monitoring API** (OAuth2, Pflanzen-/Geräte-/Messdaten aus Sunny Portal und ennexOS, ~5-Min-Takt) und **SMA Live API** (near-realtime EnergyBalance für WebConnect-Anlagen). Voraussetzung: Betreiber-Rolle/Owner-Flag. Für Statistik, Eigenverbrauchsquote und Abrechnung geeignet – **nicht** für die Sekunden-Regelung der Wallbox (dafür Shelly Pro 3EM bzw. lokaler Modbus).
+**Wirtschaftlichkeit Eigenverbrauch (abgeleitet):** Netzbezug 37,3 ct/kWh − Einspeisevergütung 28,74 ct/kWh = **Vorteil nur ~8,56 ct/kWh** (22,9 % des Netzbezugspreises; Rest ist entgangene Vergütung). 10.000 km/Jahr ≈ 1.800 kWh → max. ~154 €/Jahr Vorteil gegenüber Einspeisung. Überschussladen ist daher Komfort-/Netzdienlichkeitsthema; eine Wallbox amortisiert sich darüber allein nicht.
 
-
-**Anlagensteckbrief (Bild 26.12.2026):** Standort Deuerling, Inbetriebnahme 30.05.2011, 8,600 kWp, ca. 8.600 kWh/Jahr (1.000 kWh/kWp), CO2-Vermeidung ca. 2,4 t/Jahr; Module Schüco MPE 210 PS 05; Kommunikation **Sunny WebBox mit Bluetooth**; Wechselrichter **2 x Sunny Boy 4000TL-20** (kein Sunny Home Manager 2.0 → Shelly Pro 3EM bleibt gesetzt).
-
-1. **Lokales Modbus TCP** vom Wechselrichter ist erste Wahl (Sekundentakt, EVCC/HA/RedMatic-fähig).
-2. **Sunny Home Manager 2.0**, falls vorhanden, misst am Netzübergang lokal → ersetzt A4.
-3. **Sunny Portal** nur für historische Erträge/CSV; keine offizielle API, Portal ist zu träge für Steuerung.
-4. Bei Zählertausch (Z3): Falls optische Schnittstelle gesperrt → PV-Erzeugung kommt ohnehin vom Wechselrichter; Zähler nur noch für Abrechnung.
+**Datenwege (Reihenfolge):**
+1. **SMA Monitoring API** (developer.sma.de, REST/OAuth2): offizielle API für Anlagen aus Sunny Portal und ennexOS, ~5-Min-Takt, Betreiber-Rolle nötig → passt zur server-seitigen Auswertung auf Hermes.
+2. **SMA Live API** (near-realtime EnergyBalance für WebConnect-Anlagen) – prüfen, ob die Anlage freigeschaltet ist.
+3. **Lokales Modbus TCP/Speedwire** oder **Sunny WebBox RPC** an den beiden 4000TL-20 – noch offen (Firmware/Ausstattung von 2011).
+4. **Sunny Portal** selbst nur für historische Erträge/CSV; zu träge für Steuerung.
+5. Bei Zählertausch (Z3): Falls optische Schnittstelle gesperrt → PV-Erzeugung kommt vom Wechselrichter/API; Zähler nur noch für Abrechnung.
 
 ### C – Datenfluss
 
@@ -77,7 +79,7 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 
 - [ ] Wasserzählermodell / Foto (entscheidet A3 vs. Alternative)
 - [x] SMA-Wechselrichter-Modell und SHM: 2 x Sunny Boy 4000TL-20, Sunny WebBox mit Bluetooth, kein SHM2 (Steckbrief 26.12.2026)
-- [ ] PV-Zugang lokal prüfen: SMA-Modbus TCP/Speedwire an den beiden 4000TL-20 oder WebBox-RPC auslesbar?
+- [ ] PV-Datenweg festlegen: SMA Monitoring API (OAuth2) beantragen und/oder lokalen Zugang (Modbus TCP/Speedwire bzw. WebBox-RPC) prüfen
 - [ ] Funkmodul RPI-RF-MOD in der RaspberryMatic vorhanden?
 - [ ] Aufteilung nach Verbrauch oder nach Fläche/Personen?
 - [ ] Eigene Zuleitung/Unterverteilung je Wohnung im Verteiler?
