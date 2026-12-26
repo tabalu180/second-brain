@@ -21,6 +21,8 @@ Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich An
 - **26.12.2026** – BMW i3 Leasing: zwei Autos mit demselben Namen. i3s (I01, gebraucht, 4,01 m) ab 328,58 € (48 M × 5 Tkm) = 354 € bei 10 Tkm/Jahr; i3 Limousine (NA0, 4,76 m, ab 59.900 €) ab 599 € Gewerbe/10 Tkm = 626,78 € effektiv, privat 622 € (5 Tkm) = 638 € effektiv, 50 xDrive ab 699 €. → [[BMW-i3-Leasing]]
 - **26.12.2026** – Tesla: Model 3 ab 36.990 €, Model Y ab 39.990 € (Mittelklasse, kein Kleinwagen). Leasing bei 10 Tkm/Jahr: Model 3 441 € (60 Mon., alles inkl.) bzw. 469 € effektiv (48 Mon.); Model Y 471 € (60 Mon.) bzw. 489 € effektiv (429 € + 2.900 € Sonderzahlung). Portalraten ab 318 € rechnen die Förderung ein. Bericht: `~/.hermes/reports/eauto/2026-12-26_tesla-preise-leasing.md`
 
+- **26.12.2026** – Videoanalyse Akkudoktor (11.11.2026) + Nachrechnung 10.000 km/Jahr, 230 V: E-Vorteil 590–794 €/Jahr je nach PV-Anteil (0–40 %), Break-even-Aufpreis 4.100–5.600 € über 7 Jahre. Gebraucht 26.12.: Aygo X 2023 ab 11.990 €, Fiat 500e 2022 ab 13.870 €, Corsa Electric 2022 16.950 €. Tenor: bei 10 Tkm kein klarer E-Sieg, Benziner gleichauf. → [[Benziner-vs-E-Kleinwagen-10Tkm]]
+
 ## Anzahlung
 
 Jede Rate wird mit ihren Bedingungen abgelegt (`laufzeit_monate`, `anzahlung`, `ueberfuehrung`) und auf die effektive Monatsrate umgelegt: (Rate × Monate + Anzahlung + Überführung) ÷ Monate. Beispiel aus dem Lauf vom 23.12.: Fiat 500e 156,88 € mit 1.290 € Überführung über 36 Monate = 192,71 €/Monat; das gleiche Modell bei Dünnes 247,50 € mit 4.500 € Sonderzahlung und 890 € Überführung über 48 Monate = 359,79 €/Monat. Fehlt eine Angabe in der Quelle, steht sie leer – nicht 0.
