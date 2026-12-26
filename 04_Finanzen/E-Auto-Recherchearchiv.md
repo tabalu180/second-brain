@@ -17,6 +17,7 @@ Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich An
 
 - **02.12.2026** – Kaufvergleich, 8 Jahre, 10.000 km/Jahr, PV 40 %, Versicherung Elternvertrag SF15. Ergebnis: Dacia Spring 0,37 €/km, Twingo E-Tech 0,38, Aygo X 0,40, Sandero 0,43, BMW 116 0,58.
 - **23.12.2026** – Leasingangebote E-Kleinwagen. Günstigste Raten: Leapmotor T03 73,49 €, Hyundai Inster 87,44 €, Twingo E-Tech 88,99 €; bei 10.000 km/Jahr realistisch Twingo 228 €, Spring 179 €.
+- **26.12.2026** – Nissan E-Kleinwagen: Micra 26.290–33.190 € (40/52 kWh), Pixo ab 19.990 € (Anfang 2027), Sakura nur Japan. Micra-Leasing 243,30 € (10 Tkm/Jahr), Sonnleitners „126 €" ist eine Finanzierung. Händler: Sonnleitner Regensburg (17 km), Fritsch Prunn (12 km), Parzefall Mallersdorf (37 km). → [[Nissan-E-Kleinwagen-und-Haendler]]
 
 ## Anzahlung
 
