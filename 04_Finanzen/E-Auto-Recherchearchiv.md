@@ -25,6 +25,8 @@ Alle Rechercheberichte zum Kleinwagen der Tochter werden abgelegt, damit sich An
 
 - **26.12.2026** – Benzin-Kleinwagen bei Dörfler Hemau (Renault/Dacia), Ederer Nittendorf und Platzer Regensburg (Toyota): Aygo X Hybrid 189 €/Monat (0 € Anzahlung, 48 M., 10 Tkm, Toyota-Aktion bis 31.12.2026), Yaris Hybrid 199 €, Clio VI ab 19.594 €, Sandero UPE 13.790 € (2★ ausgeschlossen); kein gebrauchter Benziner-Kleinwagen im Bestand. In den Wochen-Cronjob aufgenommen. → [[Benziner-Kleinwagen-Doerfler-Ederer-Platzer]]
 
+- **26.12.2026** – NCAP-Filter ausgesetzt (Nutzerentscheid): Sterne nur noch Bemerkung. Twingo E-Tech, Leapmotor T03, Dacia Spring und Dacia Sandero sind wieder in der Rangfolge (Sicherheitsanker 2★=3, 1★=2, 0★=1); Sandero 6,57, Twingo E-Tech 5,77, T03 5,20, Spring 5,17. Cron-Prompt angepasst (Abschnitt 2b, 4, Ausgabe), Testlauf 13:57 ok. Bericht: `~/.hermes/reports/eauto/2026-12-26_ncap-filter-aus.md` → [[E-Auto-Anforderungsprofil]]
+
 ## Anzahlung
 
 Jede Rate wird mit ihren Bedingungen abgelegt (`laufzeit_monate`, `anzahlung`, `ueberfuehrung`) und auf die effektive Monatsrate umgelegt: (Rate × Monate + Anzahlung + Überführung) ÷ Monate. Beispiel aus dem Lauf vom 23.12.: Fiat 500e 156,88 € mit 1.290 € Überführung über 36 Monate = 192,71 €/Monat; das gleiche Modell bei Dünnes 247,50 € mit 4.500 € Sonderzahlung und 890 € Überführung über 48 Monate = 359,79 €/Monat. Fehlt eine Angabe in der Quelle, steht sie leer – nicht 0.
