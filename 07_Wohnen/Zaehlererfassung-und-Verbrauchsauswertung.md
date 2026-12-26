@@ -36,7 +36,7 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 | Nr. | Gerät | Wofür | Hinweis |
 |---|---|---|---|
 | A1 | HmIP-ESI-IEC | Smartmeter Z3 optisch auslesen | ~6-Min-Takt → nur Statistik, nicht Laderegelung; optisch, kein Kabel |
-| A2 | HM-ES-TX-WM (klassisch, S0) | Z1 und Z2 (S0-Impulse) | 1 Eingang je Gerät, ggf. 2 Stück; RJ12 6P6C, Impulsfaktor (meist 1000 Imp/kWh) korrekt setzen |
+| A2 | PULSECOUNTER2-LAN (stall.biz) **oder** HM-ES-TX-WM + Sensor | Z1 und Z2 (S0-Impulse) | HM-ES-TX-WM ist nur die Sendeeinheit (braucht Sensor ES-LED/ES-Gas/ES-Fer); Impulsfaktor (meist 1000 Imp/kWh) korrekt setzen |
 | A3 | HmIP-ESI-IND | Wasserzähler Z5 mit induktivem Target | vorher Kompatibilitätsliste prüfen; sonst Alternative: IMPULSGEBER-W (Opto-S0) + HM-ES-TX-WM |
 | A4 | Shelly Pro 3EM | schnelle Netzleistung fürs PV-Überschussladen | entfällt, falls Sunny Home Manager 2.0 vorhanden ist |
 | A5 | Raspberry Pi 5 + Netzteil/SSD | EVCC + Home Assistant + MQTT-Broker zuhause | EVCC muss lokal regeln; getrennt von RaspberryMatic halten |
@@ -71,6 +71,20 @@ PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und E
 - [ ] Eigene Zuleitung/Unterverteilung je Wohnung im Verteiler?
 - [ ] Bayernwerk: optische Kundenschnittstelle Z4 frei? Zählertausch-Termin?
 - [ ] Technik/Hinweis: Zählerschrank nur durch Elektrofachkraft öffnen, nichts an offiziellen Zählern verändern
+
+## Links (Hersteller / Bezug)
+
+- HmIP-ESI-IEC: https://homematic-ip.com/de/produkt/schnittstelle-smart-meter
+- HmIP-ESI-IND (Wasser/Gas): https://homematic-ip.com/de/produkt/schnittstelle-fuer-wasser-und-gaszaehler
+- HM-ES-TX-WM Bausatz (ELV): https://de.elv.com/p/elv-homematic-bausatz-zaehlersensor-sendeeinheit-stromgas-hm-es-tx-wm-P140143/
+- Shelly Pro 3EM v2: https://www.shelly.com/products/shelly-pro-3em-v2
+- Shelly Pro 3EM 3CT63: https://www.shelly.com/products/shelly-pro-3em-3ct63
+- PULSECOUNTER2-LAN: https://www.stall.biz/project/verbraeuche-von-strom-wasser-gas-solar-komfortabel-messen-mit-dem-pulsecounter2-lan/
+- IMPULSGEBER-W: https://www.stall.biz/project/intelligenter-impulsgeber-w-mit-s0-schnittstelle-zum-nachruesten-fuer-konventionelle-wasserzaehler/
+- Raspberry Pi 5: https://www.raspberrypi.com/products/raspberry-pi-5/
+- RaspberryMatic: https://raspberrymatic.de
+- EVCC: https://evcc.io
+- Home Assistant: https://www.home-assistant.io
 
 ## Verwandt
 
