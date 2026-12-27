@@ -24,7 +24,7 @@ VIP-7-Jahres-Club-Gruppe auf Facebook. Mailkontakt: coaching@bodoschaefer.de.
 - Start des Programms: ~Mai 2018 (Brief Nr. 222 vom 17.05.2022 = „vierter finanzieller Jahrestag“)
 - Ende: Kündigung am 23.07.2024 gestellt, bestätigt zum **15.11.2024**; letzte Briefe: Nr. 347 (Okt. 2024)
 - Freigeschaltete Inhalte bleiben laut Akademie dauerhaft nutzbar
-- Briefe Nr. 222–347 liegen als Mails in `4_Gespeichert` (Absender coaching@bodoschaefer.de)
+- Briefe Nr. 222–347 wurden am 2026-12-27 kuratiert und die Mails danach aus `4_Gespeichert` gelöscht; hier im Vault stehen Register und Zusammenfassungen
 
 ## Produkte (Freischaltungen)
 
