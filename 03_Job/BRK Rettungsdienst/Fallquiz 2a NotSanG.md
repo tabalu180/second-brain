@@ -13,6 +13,12 @@ Alle Fragen und Lösungen aus dem Online-Kurs (durchgearbeitet 2026-12-27). ✅ 
 richtig bewertet, ❌ = als falsch bewertet. Dosen immer gegen die
 [[Medikamente nach 2a NotSanG - Fassungen|bayerische Liste]] prüfen.
 
+> [!warning] Kursmaterial ist Version 1.4 — die geltende Liste ist 1.5
+> Zwei Antworten des Kurses sind nach der aktuellen ÄLRD-Liste (V 1.5, 22.10.2025) überholt:
+> **Thiamin** wird nicht mehr als Kurzinfusion in 100 ml NaCl gegeben, sondern **100 mg langsam
+> über eine Minute i.v.**; **Glucose 40 %** startet beim Erwachsenen mit **20 g (5 Ampullen)**,
+> nicht mit 12 g. Alles andere deckt sich mit 1.5.
+
 ## Fallbeispiel 1 — COPD-Exazerbation (Erwachsener)
 
 **Szenario:** Dyspnoe, verlängertes Expirium/Giemen, bekannte COPD.
