@@ -39,6 +39,7 @@ SORT created DESC
 
 ### Weiterbildung § 2a NotSanG
 
+- [[Einsatzkarte 2a NotSanG]] — **im Einsatz zuerst**: Leitsymptom → Medikament → Dosis → Wiederholung, plus Kindergewichte und Maßnahmen (2026-12)
 - [[Weiterbildung 2a NotSanG]] — Kurshub: Rechtsgrundlage, Prüfungsstrategie, Dokumentlage, Lernpunkte (2026-12)
 - [[Fallquiz 2a NotSanG]] — vier Fallbeispiele des Online-Kurses mit allen Fragen und Lösungen
 - [[Medikamente nach 2a NotSanG - Fassungen]] — ÄLRD-Liste 1.0 → 1.4 → 1.5 im Vergleich, Dosen zum Auswendiglernen

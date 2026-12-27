@@ -74,6 +74,7 @@ langsam über eine Minute i.v.) und Glucose 40 % (20 g initial statt 12 g). Deta
 
 ## Notizen
 
+- [[Einsatzkarte 2a NotSanG]] — **Einsatz-Schnellzugriff**: nach Leitsymptom sortiert, Dosen, Kindergewichte, Maßnahmen-Kernbedingungen, Druck-PDF
 - [[Fallquiz 2a NotSanG]] — die vier Fallbeispiele mit allen Fragen und Lösungen
 - [[Medikamente nach 2a NotSanG - Fassungen]] — Versionsvergleich 1.0 → 1.4 → 1.5, Dosen zum Auswendiglernen
 - [[Maßnahmenkatalog und Checklisten 2a NotSanG]] — die 21 Maßnahmen und die Viererschritt-Logik der Checklisten
