@@ -37,6 +37,13 @@ SORT created DESC
 - [[corpuls3 Delta-Einweisung 4.0]] — was Software 4.0 gegenüber 3.2 ändert, inkl. corpuls cpr und TM 023
 - [[corpuls1 Fortbildung]] — corpuls1 GA 2.1.3 mit Masimo-Oximetrie: Kernwerte, AED/manuell/Schrittmacher, Funktionstest, TM 031 und corPatch-FSN (2026-12)
 
+### Weiterbildung § 2a NotSanG
+
+- [[Weiterbildung 2a NotSanG]] — Kurshub: Rechtsgrundlage, Prüfungsstrategie, Dokumentlage, Lernpunkte (2026-12)
+- [[Fallquiz 2a NotSanG]] — vier Fallbeispiele des Online-Kurses mit allen Fragen und Lösungen
+- [[Medikamente nach 2a NotSanG - Fassungen]] — ÄLRD-Liste 1.0 → 1.4 im Vergleich, Dosen zum Auswendiglernen
+- [[DBRD Musteralgorithmen 2024]] — Aufbau, Seiten, Medikamentenindex und Abgrenzung zur Bayern-Liste
+
 ## Verwandt
 
 - [[03_Job]]
