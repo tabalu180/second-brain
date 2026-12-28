@@ -61,6 +61,13 @@ nach Wohnrecht, Pflichtteil statt Ausgleich), ist Rechtsfrage → Prüffrage Not
       ausgenommen; bleibt die Auflage (z. B. Wohnrecht), ist deren abziehbarer Wert
       grunderwerbsteuerpflichtig (§ 3 Nr. 2 Satz 2 GrEStG) — vor Wiederverwendung auf
       550.000 € und den neuen Fokus neu rechnen, nicht fortschreiben
+- [ ] **Energie-Nachrüstpflichten nach der Übergabe**: Geschossdecke dämmen (U ≤ 0,24) und
+      Heizleitungen in unbeheizten Räumen; 2 Jahre ab Grundbucheintrag, Bußgeld bis 50.000 €.
+      Befreiung der Mutter bestätigt (Eigentümerin und Selbstnutzerin am 01.02.2002), Pflichten
+      starten erst mit der Schenkung. Details: Repo
+      `2-analysis/gebaeudeenergie/analyse_energiepflichten_nach_uebergabe_2026-12-28.md`
+- [ ] **Energieausweis neu ausstellen lassen** — Ausweis 2008 abgelaufen; für die Schenkung nicht
+      Pflicht, für Bank und spätere Verwertung nötig
 - [ ] **Entscheidungsblatt** für die Familie als Output (die bestehende
       `entscheidungsblatt_A_vs_B_2026-03-07.md` deckt den neuen Fokus nicht ab)
 - [ ] Fokuswechsel im Repo festhalten (nur nach Rückfrage — Repo-Regel: committen nur auf
@@ -91,6 +98,14 @@ nach Wohnrecht, Pflichtteil statt Ausgleich), ist Rechtsfrage → Prüffrage Not
   (`dev`, `4b21228`), Schreibrecht per Test-Branch belegt und wieder entfernt.
 - 2026-12-15 — Fokus auf Schenkung + Anni-Ausgleich gesetzt; Ausgleichsbasen durchgerechnet
   (275.000 / 204.223,50 / 137.500 / ~102.112 €); Analyse vom 03.02.2026 als veraltet markiert.
+- 2026-12-28 — Energiepflichten nach der Übergabe recherchiert und als datierte Analyse im Repo
+  abgelegt (`2-analysis/gebaeudeenergie/analyse_energiepflichten_nach_uebergabe_2026-12-28.md`,
+  mit Fristenplan; Quellen WL43–WL58). Befreiung nach § 35 Abs. 3 / § 69 Abs. 3 GModG bestätigt:
+  Elfriede war am 01.02.2002 Eigentümerin und Selbstnutzerin → Nachrüstpflichten (Geschossdecke,
+  Rohre) erst ab Schenkung, 2 Jahre ab Grundbucheintrag.
+- 2026-12-28 — Klarstellung: 29.01.2027 ist das Erstgespräch Fachanwalt Erbrecht Käsbauer (MTG,
+  Kelheim), **kein Notartermin**; Notartermin offen. Kanban-Karten #53–#55 angelegt, Karte #28
+  kommentiert.
 
 ## Verwandt
 
