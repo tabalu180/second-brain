@@ -72,6 +72,18 @@ Quelle der Details: Betreiberseiten (camping-ocean.fr, campingduvieuxverger.com,
 
 **Empfehlung: B1 Camping de l'Océan** – erfüllt alle Wünsche gleichzeitig: 5 Gehminuten zum Sandstrand ohne Straßenquerung, keine Animationsbeschallung, Hallenbad als Schlechtwetterreserve, Pont-Aven 11 km. Als Rückfalloption B2 (ähnlich ruhig, 800 m zum Strand). **Juli/August ist Hochsaison – Stellplatz früh reservieren, am besten im Januar 2027.**
 
+## Regionenvergleich Bretagne (Stand 30.12.2026)
+
+Kriterien: nah am Wasser, Sandstrand, Sonne, entspannte Menschen, kleine Campingplätze, keine Animation.
+
+1. **Pays de l'Aven / Névez–Pont-Aven (Finistère Sud)** – ★ Empfehlung: breite Sandstrände (Raguénès, Port Manec'h, Trévignon), viele kleine, familiengeführte Campingplätze ohne Animation, Künstlerort Pont-Aven, Dupin-Schauplätze, Küsten-Mikroklima an der Südküste (wärmer/sonniger als der Finistère-Durchschnitt). Genau die Ecke für dieses Profil.
+2. **Pays Bigouden (Lesconil, Le Guilvinec, Plobannalec)** – weite Sandstrände, Fischerorte mit entspanntem Alltag, gute kleine Plätze; etwas offener zur Atlantikbrandung, windiger und im Sommer sehr beliebt.
+3. **Baie d'Audierne (Plozévet bis Audierne)** – wild, große Sandbuchten (La Torche, Surfer), sehr ruhig; dafür mehr Wind und weitere Wege zu Dorf/Infrastruktur.
+4. **Morbihan: Presqu'île de Quiberon / Carnac / Arzon** – höchste Sonnenstunden der Bretagne (≈ 1.950–2.050 h/Jahr, Finistère-Schnitt dagegen ≈ 1.590 h), flaches Wasser, feiner Sand; dafür Juli/August am dichtesten, mehr Resorts und größere Plätze – weniger „klein und gemütlich".
+5. **Nordküste (Crozon, Brest, Léon)** – landschaftlich grandios, aber kühler, windiger und sonnenärmer; passt nicht zum Wunsch nach Sonne.
+
+Nüchtern zur Sonne: Eine Garantie gibt es in der Bretagne nie. Die Südküste (Vannes/Quiberon/Carnac) hat die stabilsten Werte, dicht dahinter folgt der Küstenstreifen Finistère Sud um Concarneau/Fouesnant/Névez. Wassertemperaturen im August liegen bei ca. 18–19 °C.
+
 ## Bretagne: Tagesideen (7 Nächte, 27.07.–03.08.2027)
 
 Grundhaltung: kein Programmzwang, viel Strand und Licht; alles unten ist in ≤ 45 Min. Fahrzeit.
@@ -154,6 +166,7 @@ Keine Buchung, keine Anzahlung – bis zur Campingplatz-Reservierung sind die Po
 
 - 2026-12-30: Projekt angelegt, Reisedaten und Wünsche (Pont-Aven, Camping de l'Océan, Dupin) erfasst. Datumstippfehler 24.7.26/8.8.26 als 2027 identifiziert (Wochentage geprüft). Strecken per Routenplaner berechnet, Campingplatz-Shortlist recherchiert, Tagesideen und Budget erstellt.
 - 2026-12-30: Mitreisende ergänzt – Kathi, Stefan und Theresa (16). Budget auf 3 Personen angepasst (Camping de l'Océan 280–385 €, Paris 150–210 €, Verpflegung 550–800 €, Summe ca. 1.900–2.500 €). Hinweis: Für Theresa Ausweis mitnehmen, viele Museen und Campingplätze in Frankreich haben ermäßigte Jugendtarife. Der Erinnerungsjob für den 08.01.2027 (Campingplätze buchen) wurde nicht bestätigt und ist nicht angelegt.
+- 2026-12-30: Regionenvergleich Bretagne ergänzt (Pays de l'Aven vor Pays Bigouden, Baie d'Audierne, Morbihan, Nordküste) – Empfehlung bleibt Névez/Pont-Aven. GTD-Karte #59 «Campingplätze Bretagne 2027 buchen (Névez und Paris)» auf hermes-priv angelegt.
 
 ## Verwandt
 
