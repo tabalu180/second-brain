@@ -13,6 +13,7 @@ Stand der Planung: 30.12.2026 – noch nichts gebucht.
 ## Eckdaten
 
 - **Anreise:** mit dem eigenen Wohnmobil ab Deuerling (Landkreis Regensburg)
+- **Mitreisende (3 Personen):** Kathi, Stefan und Tochter Theresa (16 Jahre, Stand Juli 2027)
 - **Abfahrt Deuerling:** Sa 24.07.2027
 - **Ankunft Bretagne:** Di 27.07.2027 (3 Nächte unterwegs)
 - **Abfahrt Bretagne:** Di 03.08.2027 → **Ankunft Paris:** Di 03.08.2027 (gleicher Tag, ca. 6 Std. Fahrt)
@@ -115,15 +116,15 @@ So bleibt zwischen Paris und der Rückkehr ein Puffertag – gut, wenn die Fahrt
 
 | Posten | Schätzung |
 |---|---|
-| Camping de l'Océan, 7 Nächte (2 Erw. + Strom) | 245–315 € |
-| Camping Paris, 3 Nächte | 135–180 € |
+| Camping de l'Océan, 7 Nächte (3 Personen, Stellplatz + Strom) | 280–385 € |
+| Camping Paris, 3 Nächte (3 Personen) | 150–210 € |
 | Übernachtungen unterwegs, 5 Nächte (3 Hinreise + 2 Rückreise) | 125–175 € |
 | Diesel ~3.100 km | ca. 560 € |
 | Maut Frankreich hin + zurück | ca. 160–200 € |
 | Crit'Air-Plakette | ca. 5 € |
-| Verpflegung, Einkauf, Abendessen (15 Tage, Schätzung) | 500–750 € |
-| Eintritte (Museum Pont-Aven, Concarneau, Quimper, Paris) | 80–150 € |
-| **Summe grob** | **ca. 1.800–2.350 €** |
+| Verpflegung, Einkauf, Abendessen (15 Tage, 3 Personen, Schätzung) | 550–800 € |
+| Eintritte (Museum Pont-Aven, Concarneau, Quimper, Paris) | 100–180 € |
+| **Summe grob** | **ca. 1.900–2.500 €** |
 
 Keine Buchung, keine Anzahlung – bis zur Campingplatz-Reservierung sind die Posten offen. Schätzungen bewusst als Bandbreite.
 
@@ -140,7 +141,6 @@ Keine Buchung, keine Anzahlung – bis zur Campingplatz-Reservierung sind die Po
 
 ## Offene Fragen
 
-- Mitreisende und deren Zahl stehen nicht in der Notiz (Preise gelten für 2 Erwachsene; jede weitere Person kostet Aufpreis) – bitte ergänzen.
 - Ob Camping de l'Océan Hunde erlaubt und ob ein Stellplatz mit Meerblick reservierbar ist: bei der Anfrage klären.
 - Hat das Wohnmobil eine Französisch-Mautbox (Bip&Go/Télépéage)? Für die Strecke nicht nötig, spart aber an den Péage-Stationen Zeit.
 
@@ -153,6 +153,7 @@ Keine Buchung, keine Anzahlung – bis zur Campingplatz-Reservierung sind die Po
 ## Log
 
 - 2026-12-30: Projekt angelegt, Reisedaten und Wünsche (Pont-Aven, Camping de l'Océan, Dupin) erfasst. Datumstippfehler 24.7.26/8.8.26 als 2027 identifiziert (Wochentage geprüft). Strecken per Routenplaner berechnet, Campingplatz-Shortlist recherchiert, Tagesideen und Budget erstellt.
+- 2026-12-30: Mitreisende ergänzt – Kathi, Stefan und Theresa (16). Budget auf 3 Personen angepasst (Camping de l'Océan 280–385 €, Paris 150–210 €, Verpflegung 550–800 €, Summe ca. 1.900–2.500 €). Hinweis: Für Theresa Ausweis mitnehmen, viele Museen und Campingplätze in Frankreich haben ermäßigte Jugendtarife. Der Erinnerungsjob für den 08.01.2027 (Campingplätze buchen) wurde nicht bestätigt und ist nicht angelegt.
 
 ## Verwandt
 
