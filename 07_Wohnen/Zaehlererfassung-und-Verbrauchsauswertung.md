@@ -15,13 +15,23 @@ Stand: 26.12.2026. Planung, noch keine Hardware bestellt.
 
 | Nr. | Zähler | Typ / Schnittstelle | Rolle |
 |---|---|---|---|
-| Z1 | Einspeise-/Eingenzähler PV-Erzeugung | S0-Impulsausgang | PV-Erzeugung (Impulszählung) |
+| Z1 | Eigenzähler PV-Erzeugung | **ISCO IS-C 35.80 LE** (VOLTCRAFT), S0-Impulsausgang | PV-Erzeugung (Impulszählung) |
 | Z2 | Eingenzähler Gesamtverbrauch | S0-Impulsausgang | Hausverbrauch gesamt |
-| Z3 | Offizieller Stromzähler PV-Erzeugung | Smartmeter (optisch), **soll bald getauscht werden** | Abrechnung PV-Erzeugung; nach Tausch evtl. PIN-gesperrt |
-| Z4 | Zweirichtungszähler neu | Smartmeter mit GSM-Anbindung an Bayernwerk | Netzbezug/Einspeisung, offizielle Abrechnung; optische Kundenschnittstelle prüfen (oft PIN-gesperrt) |
-| Z5 | Wasserzähler | analog | Verbrauch Wasser |
+| Z3 | Offizieller Stromzähler PV-Erzeugung (Netzbetreiber) | **EMH ED300L** (Bj. 2011), optische INFO-Schnittstelle (SML) + RS232 MSB, **wird bald getauscht** | Abrechnung PV-Erzeugung; HmIP-ESI-IEC nur sinnvoll, wenn der neue Zähler wieder eine freigeschaltete Info-Schnittstelle hat |
+| Z4 | Zweirichtungszähler | **ISKRA MT831-0ZA52-…** (AM550-Baureihe, Bj. 2025) mit **PPC LTE Smart Meter Gateway**, optisches Port | Netzbezug/Einspeisung; Kundenschnittstelle/HAN des SMGW bei Bayernwerk erfragen |
+| Z5 | Wasserzähler | **Zenner** (ZR, Bj. 2023), Q3=4, R80, MAP16, T50, Rollenzählwerk, **kein Impulsausgang** | Verbrauch Wasser |
 
 PV-Anlage hat **Eigenverbrauch** → Zweirichtungszähler Z4 erfasst Bezug und Einspeisung.
+
+**Z1 im Detail (Foto 31.12.2026):** VOLTCRAFT ISCO IS-C 35.80 LE, Drehstromzähler, 3 x 230/400 V, 0,25–5(80) A, 50 Hz, MID (DE-08-MI003-PTB003), Schaltung 4600 (DIN 43856), Aufdruck `RL/RA = 1,0 Wh/Imp`, Zählerstand 14075.10 kWh (T1). S0-Ausgang vorhanden: Klemme 20 = S0+, Klemme 21 = S0−, passiv/potentialfrei (EN 62053-31 Kl. A/B), DC Umax 30 V, Imax 30 mA, tmin 30 ms, verpolsicher. Impulskonstante 1000 Imp/kWh (1 Wh/Imp). Für die Auswertung: 1 Impuls = 1 Wh → bei 8,6 kWp ca. 1 Impuls/s bei Volllast, problemlos für PULSECOUNTER2/HM-ES-TX-WM.
+
+**Z5 im Detail (Foto 31.12.2026):** Zenner (Logo „ZR“, Baujahr 2023), Q3 = 4 m³/h, R80, MAP 16, T50, MID-Kennzeichnung **DE-17-MI001-PTB005**, Serien-Nr. 8 ZRI00 7024 0925, Rollenzählwerk 00372.994 m³, Zeiger x0.0001. Kein Impulsausgang sichtbar. Die PTB-Nummer ist die Baumusterprüfbescheinigung, nicht der Modellname – sie deckt die Zenner-Baureihen ETKD/ETWD, MTKD/MTWD und die Messpatronen MNK-P/RTKD-P ab. Für HmIP-ESI-IND braucht der Zähler ein metallisches induktives Target; auf der Homematic-IP-Kompatibilitätsliste stehen **Zenner ETKD und RTKD** als kompatibel. Typ dieses Zählers noch am Gehäuse/Ring ablesen und Sichtprüfung auf das Target.
+
+**Z3 im Detail (Foto 31.12.2026):** EMH **ED300L** (Generation 2011), Typ W2E8-ON-E00-D2-000002-E50/K2, 3 x 230/400 V, 0,25–5(60) A, 50 Hz, Kl. A, CE M11 0102, `RL = 10000 imp/kWh` (IR), Eigentum des Netzbetreibers, Zählernummer 1020 1100 0281 7706 / Nr. 2817706, Anzeige 14092.7 kWh / 0 W. Register: 1.8.0 (+A, tariflos), 1.8.1 (Tarif 1), 1.8.2 (Tarif 2). Schnittstellen: optische INFO-Schnittstelle vorn (unidirektional Push, SML 9600 Bd, 1–4 s Takt, Endkunden-zugänglich) und RS232 (MSB, RJ10) unter dem plombierten Klemmendeckel. **HmIP-ESI-IEC ist für den ED300L freigegeben** (Homematic-IP-Kompatibilitätsliste V1.1 11/2024; ELV-Zählerliste: SML, 9600 Bd, OBIS 1.8.0). Voraussetzung: INFO-Schnittstelle freigeschaltet – zeigt der erste Leseversuch. **Wird laut Stefan bald vom Netzbetreiber getauscht** – HmIP-ESI-IEC für Z3 erst kaufen, wenn Typ und Schnittstelle des Tauschzählers geklärt sind (Anfrage bei Bayernwerk zusammen mit Z4). Z1 (ISCO, 14075.10 kWh) und Z3 messen beide die PV-Erzeugung (Differenz ~17,6 kWh).
+
+**Z4 im Detail (Foto 31.12.2026):** ISKRA (Iskraemeco) Drehstrom-Zweirichtungszähler, Typ **MT831-0ZA52-…** (AM550-Baureihe), Bj. 2025 („Made in EU“), 3 x 230/400 V, 0,25–5(100) A, 50 Hz, Zählernummer `1_ISK00 9523 8477` / Nr. 05.238.477, Anzeige 2.8.0 (Einspeisung) **668,3 kWh**. Oben rechts optisches Port (grün), aufgesetzt ein **PPC LTE Smart Meter Gateway** (SMGW) – der Zähler läuft über das SMGW. Die HmIP-ESI-IEC-Kompatibilitätsliste führt nur Iskra AM550-Varianten für NL (P1) und AT (Idis CII); für dieses deutsche Modell also nicht auf HmIP-ESI-IEC setzen, sondern die Kundenschnittstelle/HAN des SMGW bei Bayernwerk erfragen (#15).
+
+**Bayernwerk-Infomaterial (Flyer 12/2026):** kostenloses Kundenportal `www.bayernwerk-netz.de/kundenportal` – Verbrauchs- und Einspeisedaten, visualisiert ab Folgetag, bis auf Viertelstunden genau, Excel-Download; Display-Erklärung 1.8.0 = Verbrauch, 2.8.0 = Einspeisung; **optische Schnittstelle** dient der optionalen PIN-Eingabe zur Anzeige der aktuellen Leistung (PIN-Freischaltung: `www.bayernwerk-netz.de/imsys`); **Gateway** = Smart Meter Gateway (verschlüsselt, Status-LEDs); **HAN-Anschluss** = Ethernet-Schnittstelle am Gateway, für spätere Zusatzfunktionen (Smart Home) vorgesehen. MsbG-Einbaupflicht, Wahl des Messstellenbetreibers frei.
 
 ## Vorhandene Infrastruktur
 
